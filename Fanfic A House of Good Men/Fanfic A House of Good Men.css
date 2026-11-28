@@ -2560,12 +2560,12 @@
   quotes: none;
 }
 
-#workskin .do-thought:before {
-  content: "“";
-}
-
-#workskin .do-thought:after {
-  content: "”";
+/* Inner thoughts are unquoted; punctuation comes from the author's text. */
+#workskin .do-thought:before,
+#workskin .do-thought:after,
+#workskin .do-thought--quiet:before,
+#workskin .do-thought--quiet:after {
+  content: none !important;
 }
 
 /* A quieter variant for subtle interior reflection. */
