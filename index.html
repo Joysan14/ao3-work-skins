@@ -285,10 +285,10 @@ summary span{color:var(--mute);font-size:.95rem}
       <p>I write under several pseudonyms on AO3. Explore my profiles and find the stories published under each name.</p>
     </div>
     <ul class="pf">
-      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/JuneIsHere">JuneIsHere <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
-      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/Blueberry_muffin">Blueberry_muffin <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
-      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/DuckyDream">DuckyDream <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
-      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/Joysan">Joysan <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
+      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/JuneIsHere" target="_blank" rel="noopener">JuneIsHere <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
+      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/Blueberry_muffin" target="_blank" rel="noopener">Blueberry_muffin <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
+      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/DuckyDream" target="_blank" rel="noopener">DuckyDream <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
+      <li><a href="https://archiveofourown.org/users/Joysan/pseuds/Joysan" target="_blank" rel="noopener">Joysan <span aria-hidden="true">↗</span><span class="vh">(opens AO3 in a new tab)</span></a></li>
     </ul>
     <p class="elsewhere">You can also find me on <a href="https://x.com/discursi_">X (Twitter)</a>.</p>
   </section>
@@ -298,11 +298,11 @@ summary span{color:var(--mute);font-size:.95rem}
     <ol class="steps">
       <li><h3>Choose a design</h3><p>Browse the collection and select the theme you want to use.</p></li>
       <li><h3>Preview the layout</h3><p>Open the HTML preview to see how the design looks in a browser.</p></li>
-      <li><h3>Get the stylesheet</h3><p>Open the CSS file and copy its contents.</p></li>
-      <li><h3>Create your AO3 Site Skin</h3><p>In AO3, go to your Dashboard, select Skins, and open the Site Skins section. Create a new Site Skin and paste the CSS into its CSS field.</p></li>
-      <li><h3>Apply the Work Skin</h3><p>Save the Site Skin and select it as your active skin. Follow the individual installation guide for any theme-specific formatting classes or limitations.</p></li>
+      <li><h3>Get the stylesheet</h3><p>Open the CSS file and copy its full contents, or use the Copy CSS button on the theme’s card.</p></li>
+      <li><h3>Create your Work Skin</h3><p>In AO3, go to your Dashboard, choose Skins, then My Work Skins, and select Create Work Skin. Give it a title, paste the CSS into the CSS field, and submit.</p></li>
+      <li><h3>Apply it to your story</h3><p>Edit your work (or start a New Work), scroll to Associations, and pick your skin under Select Work Skin. Use the HTML editor to add the theme’s custom classes where you want them. Check each theme’s installation guide for its class list.</p></li>
     </ol>
-    <p class="note"><strong>Good to know:</strong> the HTML files are standalone browser previews. They are not uploaded to AO3. The CSS stylesheet is the part used to create the Site Skin.</p>
+    <p class="note"><strong>Good to know:</strong> the HTML files are standalone browser previews. They are not uploaded to AO3. The CSS stylesheet is the part used to create the Work Skin.</p>
     <p class="note"><strong>About downloads:</strong> a skin only styles a story on AO3 itself. According to AO3’s own guidance, CSS formatting does not carry over into downloaded EPUB, MOBI, PDF or HTML files, so a downloaded copy will appear without the skin. See the <a href="#kindle">Kindle guide</a> for ways around this.</p>
   </section>
 </main>
@@ -322,11 +322,14 @@ summary span{color:var(--mute);font-size:.95rem}
 /* Each entry uses the folder name for every file by default:
    <folder>/<folder>.css, .html, " Preview.png", and README.md.
    If a folder uses different names, add an override, e.g.
-   {name:'Cocoa', folder:'Theme cocoa', files:{css:'cocoa.css'}} */
+   {name:'Cocoa', folder:'Theme cocoa', files:{css:'cocoa.css', img:'cocoa.png'}}
+   Optional: alias:'other name' makes a theme findable by a second name in search. */
 const THEMES=[
  {name:'ABOverse',folder:'Theme ABOverse'},
  {name:'Blood Skin',folder:'Theme Blood Skin'},
+ {name:'Bramble & Ink',folder:'Theme_Brumble_Berry',alias:'Brumble Berry',files:{img:'Theme_Brumble_Berry_Preview.png'}},
  {name:'Celestial Golden',folder:'Theme Celestial Golden'},
+ {name:'Cocoa',folder:'Theme cocoa'},
  {name:'Cotton Candy Chaos',folder:'Theme Cotton_candy_chaos'},
  {name:'Cranberries Kiss',folder:'Theme Cranberries Kiss'},
  {name:'Deep Ocean',folder:'Theme Deep Ocean'},
@@ -338,8 +341,7 @@ const THEMES=[
  {name:'Military Classified Files',folder:'Theme MILITARY CLASSIFIED FILES'},
  {name:'Noir Cinema',folder:'Theme Noir Cinema'},
  {name:'Vanilla Rose Sage',folder:'Theme Vanilla_Rose_Sage'},
- {name:'Westerosi',folder:'Theme Westerosi'},
- {name:'Cocoa',folder:'Theme cocoa'}
+ {name:'Westerosi',folder:'Theme Westerosi'}
 ];
 const FANFIC=[
  {name:'A House of Good Men',folder:'Fanfic A House of Good Men'},
@@ -402,7 +404,7 @@ function render(){
   const q=$('search').value.trim().toLowerCase();
   let shown=0;
   [[THEMES,'themes','e-themes',false],[FANFIC,'fanfic','e-fanfic',true]].forEach(([list,gid,eid,story])=>{
-    const hits=list.filter(t=>t.name.toLowerCase().includes(q));
+    const hits=list.filter(t=>(t.name+' '+(t.alias||'')).toLowerCase().includes(q));
     $(gid).replaceChildren(...hits.map(t=>card(t,story)));
     $(eid).style.display=hits.length?'none':'block';
     shown+=hits.length;
