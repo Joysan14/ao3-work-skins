@@ -2,7 +2,7 @@
 
 These are my personal Archive of Our Own (AO3) Work Skins, the ones I use for my own fics. Each design comes with a CSS stylesheet, a standalone HTML preview, a preview image, and an installation guide. You are welcome to download them and use them for your own stories.
 
-Created and maintained by **Joysan14**.
+Created and maintained by **Joy San**.
 
 ## Browse the collection
 
@@ -32,10 +32,10 @@ Each theme lives in its own folder, named after the theme:
 ```
 index.html                  the catalogue website
 README.md                   this file
-Theme_Brumble_Berry/        one folder per theme (Bramble & Ink shown here)
-  Theme_Brumble_Berry.css
-  Theme_Brumble_Berry.html
-  Theme_Brumble_Berry_Preview.png
+Theme Bramble Berry/        Bramble & Ink theme folder
+  Theme Brumble Berry.css
+  Theme Brumble Berry.html
+  Theme Brumble Berry Preview.png
   README.md                 the theme's installation guide
 ```
 
@@ -58,7 +58,7 @@ A skin only styles a story on AO3 itself. According to AO3's own guidance, CSS f
 ## Adding a new theme
 
 1. Create a folder named `Theme_<Name>` containing `<folder>.css`, `<folder>.html`, a preview image, and a `README.md`.
-2. Add one line to the `THEMES` list in `index.html`, for example `{name:'Bramble & Ink',folder:'Theme_Brumble_Berry',files:{img:'Theme_Brumble_Berry_Preview.png'}}`. The `files` override is only needed when a file name differs from the default (`<folder>.css`, `<folder>.html`, `<folder> Preview.png`, `README.md`).
+2. Add one line to the `THEMES` list in `index.html`, for example `{name:'Bramble & Ink',folder:'Theme Bramble Berry',files:{css:'Theme Brumble Berry.css',html:'Theme Brumble Berry.html',img:'Theme Brumble Berry Preview.png'}}`. Use `files` overrides whenever the actual filenames differ from the catalogue's default naming convention.
 
 ## Credits and disclaimer
 
