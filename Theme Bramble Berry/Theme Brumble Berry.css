@@ -4629,3 +4629,149 @@ This is intentionally distinct from the burgundy/forest Omegaverse palette.
   #workskin .afterword { padding: 1.2em .85em; }
   #workskin .do-preview { width: 100%; }
 }
+
+
+/* ================================================================
+   BRAMBLE & INK — INLINE INTERIORITY UPDATE
+   Thoughts and internal monologue sit inside the prose flow.
+   Use <span class="do-thought"> or <span class="do-monologue">.
+   ================================================================ */
+
+#workskin .do-thought,
+#workskin .do-thought--quiet,
+#workskin .do-thought--loud,
+#workskin .do-thought--struck {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+}
+
+#workskin .do-thought {
+  font-style: italic;
+  color: inherit;
+}
+
+#workskin .do-thought--quiet {
+  font-size: .94em;
+  letter-spacing: .015em;
+  opacity: .88;
+}
+
+#workskin .do-thought--loud {
+  font-style: italic;
+  font-variant: normal;
+  font-weight: 600;
+  letter-spacing: .025em;
+}
+
+#workskin .do-thought--struck {
+  font-style: italic;
+  text-decoration: line-through;
+}
+
+/* Internal monologue is an inline span, not a separated block. */
+#workskin .do-monologue {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-style: italic;
+  color: inherit;
+  vertical-align: baseline;
+}
+
+#workskin .do-monologue p {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  text-indent: 0;
+}
+
+/* Prevent paragraph styling from adding a gap around inline interiority. */
+#workskin .do-book p .do-thought,
+#workskin .do-book p .do-monologue {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* ================================================================
+   BRAMBLE & INK — QUOTATION SYSTEM
+   Inline quotations, dialogue excerpts, block quotations and citations.
+   ================================================================ */
+
+/* Inline quote: use inside an ordinary paragraph. */
+#workskin .do-inline-quote {
+  color: #600933;
+  font-style: italic;
+}
+/* Quotation marks are written directly in the HTML for AO3 compatibility. */
+#workskin .do-inline-quote--berry { color: #A64D78; }
+#workskin .do-inline-quote--plum { color: #49345F; }
+#workskin .do-inline-quote--plain { color: inherit; font-style: normal; }
+
+/* Standalone quotation block for longer quoted passages. */
+#workskin blockquote.do-quote {
+  box-sizing: border-box;
+  max-width: 42em;
+  margin: 1.5em auto;
+  padding: .9em 1.2em;
+  border: 0;
+  border-left: .22em solid #A64D78;
+  background: #FAF7FC;
+  color: #49345F;
+  font-family: inherit;
+  font-size: 1em;
+  font-style: italic;
+  line-height: 1.65;
+}
+#workskin .do-quote p {
+  margin: 0 0 .65em;
+  padding: 0;
+  text-indent: 0;
+}
+#workskin .do-quote p:last-child { margin-bottom: 0; }
+#workskin .do-quote .do-quote-attribution {
+  margin-top: .8em;
+  color: #655D78;
+  font-size: .82em;
+  font-style: normal;
+  letter-spacing: .04em;
+  text-align: right;
+}
+#workskin .do-quote--plum {
+  border-left-color: #62436F;
+  background: #F3EDF7;
+  color: #49345F;
+}
+#workskin .do-quote--blueberry {
+  border-left-color: #5574B5;
+  background: #F0F4FC;
+  color: #202B52;
+}
+#workskin .do-quote--center {
+  border-left: 0;
+  border-top: 1px solid #D6CBE2;
+  border-bottom: 1px solid #D6CBE2;
+  padding: 1.1em .8em;
+  text-align: center;
+}
+#workskin .do-quote--center .do-quote-attribution { text-align: center; }
+
+/* Compact quotation used for a short line of dialogue or testimony. */
+#workskin blockquote.do-quote--compact {
+  max-width: 34em;
+  margin: 1em 0 1em 1.25em;
+  padding: .35em .9em;
+  background: transparent;
+  font-size: .96em;
+}
+
+@media (max-width: 600px) {
+  #workskin blockquote.do-quote { padding: .75em .9em; }
+  #workskin blockquote.do-quote--compact { margin-left: .5em; }
+}
