@@ -4922,6 +4922,238 @@ body {
   #workskin blockquote.do-quote--compact { margin-left: .5em; }
 }
 
+
+
+/* ---------- Bramble & Ink: messaging contrast/accessibility fix ---------- */
+/* Light SMS and iMessage headers: use deep plum instead of pale text. */
+#workskin .do-chat--sms .do-chat-head,
+#workskin .do-chat--imsg .do-chat-head {
+  color: #49345F;
+}
+
+#workskin .do-chat--sms .do-chat-name,
+#workskin .do-chat--imsg .do-chat-name,
+#workskin .do-chat--sms .do-chat-who,
+#workskin .do-chat--imsg .do-chat-who {
+  color: #49345F;
+}
+
+#workskin .do-chat--sms .do-chat-status,
+#workskin .do-chat--imsg .do-chat-status {
+  color: #655D78;
+  opacity: 1;
+}
+
+/* Keep the WhatsApp plum header light, but make its text fully legible. */
+#workskin .do-chat--wa .do-chat-head,
+#workskin .do-chat--wa .do-chat-name,
+#workskin .do-chat--wa .do-chat-who {
+  color: #FFFFFF;
+}
+
+#workskin .do-chat--wa .do-chat-status {
+  color: #F1EAF5;
+  opacity: 1;
+}
+
+/* Timestamps: dark on pale/incoming surfaces, light on dark/outgoing surfaces. */
+#workskin .do-chat--sms .do-time,
+#workskin .do-chat--imsg .do-time,
+#workskin .do-chat--wa .do-row--in .do-time,
+#workskin .do-chat--wa .do-row--out .do-time {
+  color: #51445F;
+  opacity: 1;
+}
+
+#workskin .do-chat--sms .do-row--out .do-time,
+#workskin .do-chat--imsg .do-row--out .do-time {
+  color: #F7F1FA;
+}
+
+#workskin .do-chat--wa .do-row--out .do-time {
+  color: #62436F;
+}
+
+/* Read receipts, date stamps, and small metadata should not fade into the background. */
+#workskin .do-chat--sms .do-read,
+#workskin .do-chat--imsg .do-read,
+#workskin .do-chat--wa .do-read {
+  color: #493D5A;
+  opacity: 1;
+}
+
+#workskin .do-chat--wa .do-row--out .do-meta {
+  color: #62436F;
+  opacity: 1;
+}
+
+
+
+/* ---------- 11 Business cards: personal and professional identity ---------- */
+#workskin .do-business-card {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  max-width: 34em;
+  min-height: 13.5em;
+  margin: 1em auto;
+  padding: 1.35em 1.5em;
+  overflow: hidden;
+  border: 1px solid #D6CBE2;
+  border-radius: 12px;
+  background-color: #FAF7FC;
+  color: #29243A;
+  box-shadow: 0 9px 22px rgba(24,18,43,.16);
+  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
+}
+#workskin .do-business-card p { margin: .25em 0; }
+#workskin .do-business-card--front {
+  border-top: 5px solid #A64D78;
+  background-image: linear-gradient(125deg,#FAF7FC 0%,#F3EDF7 68%,#E8D9E9 100%);
+}
+#workskin .do-business-topline {
+  display: block;
+  margin-bottom: 1.2em;
+  color: #62436F;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .68em;
+  font-weight: bold;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+#workskin .do-business-brandrow { display: block; margin: .8em 0 1em; }
+#workskin .do-business-mark {
+  display: inline-block;
+  width: 3.25em;
+  height: 3.25em;
+  margin-right: .8em;
+  border-radius: 50%;
+  background: #49345F;
+  color: #FFFFFF;
+  font-family: Georgia,serif;
+  font-size: 1em;
+  font-weight: bold;
+  line-height: 3.25em;
+  text-align: center;
+  vertical-align: middle;
+}
+#workskin .do-business-identity { display: inline-block; vertical-align: middle; }
+#workskin .do-business-name {
+  color: #302344;
+  font-size: 1.45em;
+  font-weight: bold;
+  line-height: 1.15;
+}
+#workskin .do-business-role {
+  color: #765A83;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .75em;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+#workskin .do-business-tagline {
+  margin-top: 1.2em !important;
+  color: #62556F;
+  font-size: .9em;
+  font-style: italic;
+}
+#workskin .do-business-card--back {
+  border: 1px solid #5B4772;
+  background-color: #30284F;
+  background-image: linear-gradient(135deg,#30284F 0%,#49345F 58%,#62436F 100%);
+  color: #F8F3FA;
+}
+#workskin .do-business-card--back .do-business-topline { color: #E8C8DA; }
+#workskin .do-business-back-name {
+  margin-bottom: .8em !important;
+  color: #FFFFFF;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+#workskin .do-business-contact {
+  margin: .45em 0 !important;
+  color: #F5EDF7;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .82em;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+#workskin .do-business-contact strong {
+  display: inline-block;
+  min-width: 4.8em;
+  color: #E8BBD1;
+  font-size: .9em;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#workskin .do-business-rule {
+  width: 3.5em;
+  height: 2px;
+  margin: 1em 0;
+  background: #D99AB8;
+}
+#workskin .do-business-footer {
+  margin-top: 1.1em !important;
+  color: #E8D9EF;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .68em;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+#workskin .do-business-card--minimal {
+  min-height: 10em;
+  border-left: 5px solid #5574B5;
+  background: #FFFFFF;
+}
+#workskin .do-business-card--minimal .do-business-name { color: #293D70; }
+#workskin .do-business-card--minimal .do-business-role { color: #5574B5; }
+@media (max-width: 600px) {
+  #workskin .do-business-card { min-height: 0; padding: 1.1em; }
+  #workskin .do-business-name { font-size: 1.25em; }
+  #workskin .do-business-contact strong { min-width: 4.2em; }
+}
+
+
+
+/* ---------- Business card contrast fix: light/minimal card ---------- */
+#workskin .do-business-card--minimal {
+  color: #302344;
+}
+
+#workskin .do-business-card--minimal .do-business-topline {
+  color: #62436F;
+  opacity: 1;
+}
+
+#workskin .do-business-card--minimal .do-business-name {
+  color: #293D70;
+}
+
+#workskin .do-business-card--minimal .do-business-role {
+  color: #5574B5;
+  opacity: 1;
+}
+
+#workskin .do-business-card--minimal .do-business-contact {
+  color: #51445F;
+  opacity: 1;
+}
+
+#workskin .do-business-card--minimal .do-business-contact strong {
+  color: #A64D78;
+  opacity: 1;
+}
+
+#workskin .do-business-card--minimal .do-business-contact a {
+  color: #49345F;
+  text-decoration: underline;
+}
+
+#workskin .do-business-card--minimal .do-business-footer {
+  color: #51445F;
+  opacity: 1;
+}
+
 </style>
 </head>
 <body>
@@ -4949,8 +5181,9 @@ body {
     <a href="#social">05 · Social media</a>
     <a href="#web">06 · Web &amp; navigation</a>
     <a href="#documents">07 · Documents</a>
-    <a href="#tickets">08 · Tickets &amp; receipts</a>
-    <a href="#archive">09 · Audio &amp; archive</a>
+    <a href="#business-cards">08 · Business cards</a>
+    <a href="#tickets">09 · Tickets &amp; receipts</a>
+    <a href="#archive">10 · Audio &amp; archive</a>
   </div>
 </nav>
 
@@ -5221,8 +5454,30 @@ body {
       <p class="do-seal">W H</p><p class="do-doc-title">CERTIFICATE OF RECORD</p><p class="do-center">This document certifies that the record listed below has been entered into the official register.</p><table class="do-fields"><tr><th>Name</th><td>Alexander Morgan</td></tr><tr><th>Record No.</th><td>WH-1998-014</td></tr><tr><th>Date</th><td>14 October 1998</td></tr></table><p class="do-center">Issued by the Registrar</p>
     </div></article>
   </div>
-</section><section class="showcase-section" id="tickets">
-  <p class="section-index">08 / TRANSACTIONS &amp; TRAVEL</p><h2>Receipts, invoices &amp; tickets</h2>
+</section><section class="showcase-section" id="business-cards">
+  <p class="section-index">08 / IDENTITY &amp; CONTACT</p><h2>Business cards</h2>
+  <p class="section-intro">Professional identity, introductions and contact details. Use these as a character's business card, a company card, or a small clue found in a wallet.</p>
+  <div class="demo-grid">
+    <article class="demo"><h3>Classic · Front</h3><div class="do-ui do-business-card do-business-card--front">
+      <p class="do-business-topline">Bramble &amp; Ink Studio</p>
+      <div class="do-business-brandrow"><span class="do-business-mark">BI</span><span class="do-business-identity"><span class="do-business-name">Morgan Ellis</span><br><span class="do-business-role">Editorial Director</span></span></div>
+      <p class="do-business-tagline">Words, stories &amp; thoughtful details.</p>
+    </div></article>
+    <article class="demo"><h3>Classic · Reverse</h3><div class="do-ui do-business-card do-business-card--back">
+      <p class="do-business-topline">Get in touch</p><p class="do-business-back-name">Morgan Ellis</p><div class="do-business-rule"></div>
+      <p class="do-business-contact"><strong>Email</strong> morgan@bramble.example</p>
+      <p class="do-business-contact"><strong>Phone</strong> +44 20 7946 0182</p>
+      <p class="do-business-contact"><strong>Web</strong> brambleandink.example</p>
+      <p class="do-business-footer">London · Est. 2018</p>
+    </div></article>
+    <article class="demo"><h3>Minimal personal card</h3><div class="do-ui do-business-card do-business-card--minimal">
+      <p class="do-business-topline">Independent consultant</p><p class="do-business-name">Nina Laurent</p><p class="do-business-role">Translator · Researcher · Writer</p>
+      <div class="do-business-rule"></div><p class="do-business-contact"><strong>Email</strong> nina@laurent.example</p><p class="do-business-contact"><strong>Web</strong> ninalaurent.example</p>
+    </div></article>
+  </div>
+</section>
+<section class="showcase-section" id="tickets">
+  <p class="section-index">09 / TRANSACTIONS &amp; TRAVEL</p><h2>Receipts, invoices &amp; tickets</h2>
   <p class="section-intro">Small objects with useful story information: where someone went, what they bought and when they left.</p>
   <div class="demo-grid">
     <article class="demo"><h3>Store receipt</h3><div class="do-ui do-till">
