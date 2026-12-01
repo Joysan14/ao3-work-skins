@@ -4714,6 +4714,214 @@ body {
   #workskin .preface, #workskin #chapters { padding:1.2em .85em; }
   .demo { padding:.8rem; }
 }
+
+
+/* ---------- POV markers: clear, quiet and consistent ---------- */
+#workskin .do-pov {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 1.8em auto 1.35em;
+  padding: .55em .8em;
+  border-top: 1px solid #D6CBE2;
+  border-bottom: 1px solid #D6CBE2;
+  color: #655D78;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .68em;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .2em;
+  text-align: center;
+  text-transform: uppercase;
+  text-indent: 0;
+}
+#workskin .do-pov:before,
+#workskin .do-pov:after {
+  content: "✦";
+  display: inline-block;
+  padding: 0 .9em;
+  color: #A64D78;
+  font-size: .9em;
+}
+#workskin .do-pov--subtle {
+  max-width: 22em;
+  border: 0;
+  padding: .25em .5em;
+  color: #80758F;
+  font-size: .64em;
+  letter-spacing: .16em;
+}
+#workskin .do-pov--subtle:before,
+#workskin .do-pov--subtle:after { content: "·"; color: #B9A7D0; }
+#workskin .do-pov--chapter {
+  max-width: 26em;
+  margin: 1.2em auto 1.6em;
+  padding: .7em .8em;
+  background: #EEE8F5;
+  border: 1px solid #D6CBE2;
+  border-left: 3px solid #62436F;
+  border-right: 3px solid #A64D78;
+  color: #49345F;
+  letter-spacing: .15em;
+}
+#workskin .do-pov--chapter:before,
+#workskin .do-pov--chapter:after { content: "◆"; color: #A64D78; }
+#workskin .do-pov-note {
+  margin: .65em 0 1em;
+  color: #80758F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .78em;
+  font-style: italic;
+  text-align: center;
+  text-indent: 0;
+}
+
+
+/* ================================================================
+   BRAMBLE & INK — INLINE INTERIORITY UPDATE
+   Thoughts and internal monologue sit inside the prose flow.
+   Use <span class="do-thought"> or <span class="do-monologue">.
+   ================================================================ */
+
+#workskin .do-thought,
+#workskin .do-thought--quiet,
+#workskin .do-thought--loud,
+#workskin .do-thought--struck {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+}
+
+#workskin .do-thought {
+  font-style: italic;
+  color: inherit;
+}
+
+#workskin .do-thought--quiet {
+  font-size: .94em;
+  letter-spacing: .015em;
+  opacity: .88;
+}
+
+#workskin .do-thought--loud {
+  font-style: italic;
+  font-variant: normal;
+  font-weight: 600;
+  letter-spacing: .025em;
+}
+
+#workskin .do-thought--struck {
+  font-style: italic;
+  text-decoration: line-through;
+}
+
+/* Internal monologue is an inline span, not a separated block. */
+#workskin .do-monologue {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-style: italic;
+  color: inherit;
+  vertical-align: baseline;
+}
+
+#workskin .do-monologue p {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  text-indent: 0;
+}
+
+/* Prevent paragraph styling from adding a gap around inline interiority. */
+#workskin .do-book p .do-thought,
+#workskin .do-book p .do-monologue {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* ================================================================
+   BRAMBLE & INK — QUOTATION SYSTEM
+   Inline quotations, dialogue excerpts, block quotations and citations.
+   ================================================================ */
+
+/* Inline quote: use inside an ordinary paragraph. */
+#workskin .do-inline-quote {
+  color: #600933;
+  font-style: italic;
+}
+/* Quotation marks are written directly in the HTML for AO3 compatibility. */
+#workskin .do-inline-quote--berry { color: #A64D78; }
+#workskin .do-inline-quote--plum { color: #49345F; }
+#workskin .do-inline-quote--plain { color: inherit; font-style: normal; }
+
+/* Standalone quotation block for longer quoted passages. */
+#workskin blockquote.do-quote {
+  box-sizing: border-box;
+  max-width: 42em;
+  margin: 1.5em auto;
+  padding: .9em 1.2em;
+  border: 0;
+  border-left: .22em solid #A64D78;
+  background: #FAF7FC;
+  color: #49345F;
+  font-family: inherit;
+  font-size: 1em;
+  font-style: italic;
+  line-height: 1.65;
+}
+#workskin .do-quote p {
+  margin: 0 0 .65em;
+  padding: 0;
+  text-indent: 0;
+}
+#workskin .do-quote p:last-child { margin-bottom: 0; }
+#workskin .do-quote .do-quote-attribution {
+  margin-top: .8em;
+  color: #655D78;
+  font-size: .82em;
+  font-style: normal;
+  letter-spacing: .04em;
+  text-align: right;
+}
+#workskin .do-quote--plum {
+  border-left-color: #62436F;
+  background: #F3EDF7;
+  color: #49345F;
+}
+#workskin .do-quote--blueberry {
+  border-left-color: #5574B5;
+  background: #F0F4FC;
+  color: #202B52;
+}
+#workskin .do-quote--center {
+  border-left: 0;
+  border-top: 1px solid #D6CBE2;
+  border-bottom: 1px solid #D6CBE2;
+  padding: 1.1em .8em;
+  text-align: center;
+}
+#workskin .do-quote--center .do-quote-attribution { text-align: center; }
+
+/* Compact quotation used for a short line of dialogue or testimony. */
+#workskin blockquote.do-quote--compact {
+  max-width: 34em;
+  margin: 1em 0 1em 1.25em;
+  padding: .35em .9em;
+  background: transparent;
+  font-size: .96em;
+}
+
+@media (max-width: 600px) {
+  #workskin blockquote.do-quote { padding: .75em .9em; }
+  #workskin blockquote.do-quote--compact { margin-left: .5em; }
+}
+
 </style>
 </head>
 <body>
@@ -4734,6 +4942,7 @@ body {
   <div class="contents-links">
     <a href="#ao3-preview">AO3 page preview</a>
     <a href="#literary">01 · Literary</a>
+    <a href="#pov-guide">POV markers</a>
     <a href="#paper">02 · Paper &amp; correspondence</a>
     <a href="#messages">03 · Messaging</a>
     <a href="#phone">04 · Phone interfaces</a>
@@ -4807,14 +5016,33 @@ body {
         <p>He preferred it that way.</p>
       </div>
     </article>
-    <article class="demo"><h3>Inner thoughts</h3>
+    <article class="demo"><h3>Inner thoughts &amp; internal monologue</h3>
       <div class="do-book do-book--open">
         <p>He smiled as though nothing had happened. <span class="do-thought">Of course. Pretend that fixes everything.</span></p>
         <p><span class="do-thought do-thought--quiet">Not now. Not here.</span> He folded the letter and slipped it into his coat.</p>
         <p><span class="do-thought do-thought--loud">Don't look back.</span> He looked back anyway.</p>
         <p><span class="do-thought do-thought--struck">I don't miss him.</span> That was a lie, too.</p>
       </div>
-      <div class="do-monologue"><p>There were a thousand things he could have said.</p><p>He chose none of them.</p></div>
+      <p>There were a thousand things he could have said. <span class="do-monologue">He chose none of them.</span> The silence did the speaking for him.</p>
+      <p>He watched Ben turn away. <span class="do-monologue">Don't ask him to stay. Don't make this worse.</span> But the words were already there, pressing against his teeth.</p>
+    </article>
+    <article class="demo" id="pov-guide"><h3>Point of view (POV) markers</h3>
+      <p class="section-intro">Use a marker at the beginning of a chapter or after a clear perspective shift. Keep the label brief so it guides the reader without interrupting the prose.</p>
+      <p class="do-pov do-pov--chapter">POV · TODD STEVENS</p>
+      <div class="do-book do-book--open">
+        <p class="do-first">Todd knew the room was too quiet. Ben had stopped speaking, and the silence was beginning to feel deliberate.</p>
+        <p>He looked towards the window instead of asking what was wrong.</p>
+      </div>
+      <p class="do-pov do-pov--subtle">POV · BEN TAYLOR</p>
+      <div class="do-book do-book--open">
+        <p class="do-first">Ben watched him turn away. He had expected the distance, but that did not make it easier to bear.</p>
+      </div>
+      <p class="do-pov">THIRD-PERSON LIMITED · BEN</p>
+      <p class="do-pov-note">Alternative: use a plain label for a less decorative, more understated transition.</p>
+      <div class="do-book do-book--open">
+        <p class="do-first">The distinction between what Ben knew and what Todd felt remained impossible to cross.</p>
+      </div>
+      <p class="do-pov-note"><strong>Usage:</strong> Replace the character name with the viewpoint character. For alternating POV, add a new marker only when the viewpoint changes. For a single-POV chapter, one marker near the opening is usually enough.</p>
     </article>
     <article class="demo"><h3>Flashback, memory &amp; dream</h3>
       <div class="do-flashback"><p class="do-when">Three years earlier</p><p>The first time they met, the sky was the colour of wet slate.</p><p>He remembered the stranger's red scarf more clearly than his face.</p></div>
@@ -4827,6 +5055,15 @@ body {
       <p class="do-first">The train arrived eleven minutes late.</p>
       <p class="do-ribbon"><span class="do-sw do-sw--1"></span><span class="do-sw do-sw--2"></span><span class="do-sw do-sw--3"></span><span class="do-sw do-sw--4"></span><span class="do-sw do-sw--5"></span><span class="do-sw do-sw--6"></span><span class="do-sw do-sw--7"></span><span class="do-sw do-sw--8"></span><span class="do-sw do-sw--9"></span></p>
       <p class="do-divider">⁂ ⁂ ⁂</p><hr class="do-rule"><p class="do-end">End of excerpt</p>
+    </article>
+    <article class="demo"><h3>Quotation styles</h3>
+      <p>For a line woven into the narration, use an inline quote: <span class="do-inline-quote">“I thought you had forgotten me.”</span> The sentence continues without creating a separate block.</p>
+      <p>Inline quotes can also be <span class="do-inline-quote do-inline-quote--berry">“softly highlighted in berry”</span> or <span class="do-inline-quote do-inline-quote--plum">“styled in plum”</span>. Use <span class="do-inline-quote do-inline-quote--plain">“plain inline styling”</span> when you want quotation marks without the italic treatment.</p>
+      <blockquote class="do-quote"><p>“There are things we remember because they happened, and things we remember because we wished they had.”</p><p class="do-quote-attribution">— From a letter, author unknown</p></blockquote>
+      <blockquote class="do-quote do-quote--plum"><p>“You don't have to tell me everything. Just don't make me guess whether you are leaving.”</p><p class="do-quote-attribution">— A conversation remembered</p></blockquote>
+      <blockquote class="do-quote do-quote--blueberry"><p>“The truth was never that he had nothing to say. It was that every possible answer seemed capable of changing everything.”</p><p class="do-quote-attribution">— Private journal</p></blockquote>
+      <blockquote class="do-quote do-quote--center"><p>“Some houses keep the shape of the people who leave them.”</p><p class="do-quote-attribution">— Pull quote</p></blockquote>
+      <p class="do-pov-note"><strong>Usage:</strong> Put <code>do-inline-quote</code> on a span inside a paragraph. Use <code>blockquote class="do-quote"</code> for a longer passage, then add <code>do-quote--plum</code>, <code>do-quote--blueberry</code>, or <code>do-quote--center</code> for variations. Add <code>do-quote-attribution</code> for the source or speaker.</p>
     </article>
     <article class="demo"><h3>Epigraph &amp; pull quote</h3>
       <blockquote class="do-epigraph"><p>“There is no exquisite beauty without some strangeness in the proportion.”</p><p class="do-cite">— Edgar Allan Poe</p></blockquote>
