@@ -3761,6 +3761,90 @@ This is intentionally distinct from the burgundy/forest Omegaverse palette.
 }
 
 
+/* ---------- News headline flash / mobile news card ---------- */
+#workskin .do-news-flash {
+  box-sizing: border-box;
+  max-width: 34em;
+  margin: 1.25em auto;
+  padding: 1em 1.1em 1.05em;
+  background: #FAF7FC;
+  border: 1px solid #D6CBE2;
+  border-top: 4px solid #24204A;
+  box-shadow: 0 0.25em 0.9em rgba(36, 32, 74, 0.12);
+  color: #29243A;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88em;
+  line-height: 1.5;
+  text-align: left;
+  text-indent: 0;
+}
+#workskin .do-news-flash p { margin: 0; text-indent: 0; }
+#workskin .do-news-flash .do-news-flash-brand {
+  padding-bottom: 0.55em;
+  border-bottom: 1px solid #D6CBE2;
+  color: #62436F;
+  font-size: 0.68em;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-kicker {
+  margin: 0.8em 0 0.35em;
+  color: #A64D78;
+  font-size: 0.68em;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash h3.do-news-flash-headline {
+  margin: 0 0 0.55em;
+  padding: 0;
+  border: 0;
+  color: #24204A;
+  font-family: 'Hoefler Text', Baskerville, 'Libre Baskerville', Georgia, serif;
+  font-size: 1.55em;
+  font-weight: bold;
+  line-height: 1.18;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-meta {
+  margin: 0 0 0.8em;
+  color: #655D78;
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-photo {
+  display: block;
+  box-sizing: border-box;
+  margin: 0 0 0.55em;
+  padding: 2.3em 0.8em;
+  background: linear-gradient(145deg, #EEE8F5 0%, #D6CBE2 48%, #B9A7D0 100%);
+  border: 1px solid #D6CBE2;
+  color: #49345F;
+  font-size: 0.7em;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-caption {
+  margin: 0 0 0.8em;
+  color: #655D78;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 0.82em;
+  font-style: italic;
+}
+#workskin .do-news-flash .do-news-flash-deck {
+  padding-top: 0.7em;
+  border-top: 1px solid #D6CBE2;
+  color: #49345F;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 0.98em;
+  line-height: 1.5;
+}
+
 /* ---------- 17 Browser search and history ---------- */
 
 #workskin .do-browser {
@@ -5154,6 +5238,283 @@ body {
   opacity: 1;
 }
 
+
+
+/* ---------- Author notes, content warnings and reader advisories ---------- */
+#workskin .do-author-note {
+  box-sizing: border-box;
+  max-width: 42em;
+  margin: 1.6em auto;
+  padding: 1em 1.2em;
+  color: #29243A;
+  background: #F4EFF8;
+  border: 1px solid #D6CBE2;
+  border-left: 4px solid #A64D78;
+  box-shadow: 0 5px 16px rgba(36,32,74,.06);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: .88em;
+  line-height: 1.65;
+  text-align: left;
+  text-indent: 0;
+}
+#workskin .do-author-note p { margin: .45em 0; text-indent: 0; }
+#workskin .do-author-note p:last-child { margin-bottom: 0; }
+#workskin .do-author-note-label {
+  display: block;
+  margin: 0 0 .55em;
+  color: #A64D78;
+  font-size: .68em;
+  font-weight: 800;
+  letter-spacing: .17em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+#workskin .do-author-note--opening { border-left-color: #5574B5; }
+#workskin .do-author-note--closing { border-left-color: #62436F; }
+#workskin .do-author-note--soft { background: #FAF7FC; border-left-color: #B9A7D0; }
+#workskin .do-author-note--compact { padding: .7em .95em; font-size: .82em; }
+
+#workskin .do-content-warning {
+  box-sizing: border-box;
+  max-width: 42em;
+  margin: 1.5em auto;
+  padding: 1em 1.15em;
+  color: #29243A;
+  background: #F8EEF3;
+  border: 1px solid #E8BFD0;
+  border-top: 3px solid #A64D78;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: .86em;
+  line-height: 1.6;
+  text-align: left;
+  text-indent: 0;
+}
+#workskin .do-content-warning p { margin: .4em 0; text-indent: 0; }
+#workskin .do-content-warning-title {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  margin: 0 0 .6em;
+  color: #600933;
+  font-size: .72em;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+#workskin .do-content-warning-title:before {
+  content: "!";
+  display: inline-flex;
+  width: 1.55em;
+  height: 1.55em;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #A64D78;
+  border-radius: 50%;
+  font-size: .95em;
+}
+#workskin .do-content-warning ul { margin: .45em 0 .2em 1.25em; padding: 0; }
+#workskin .do-content-warning li { margin: .2em 0; }
+#workskin .do-content-warning--subtle { background: #F4F1F8; border-color: #D6CBE2; border-top-color: #62436F; }
+#workskin .do-content-warning--subtle .do-content-warning-title { color: #49345F; }
+#workskin .do-content-warning--subtle .do-content-warning-title:before { border-color: #62436F; }
+
+#workskin .do-spoiler-note {
+  margin: 1.2em auto;
+  padding: .7em 1em;
+  max-width: 42em;
+  border: 1px dashed #B9A7D0;
+  background: #FAF7FC;
+  color: #655D78;
+  font: italic .84em/1.6 Georgia,serif;
+  text-align: center;
+  text-indent: 0;
+}
+#workskin .do-author-note a,
+#workskin .do-content-warning a { color: #405C9A; text-decoration: underline; }
+@media (max-width: 600px) {
+  #workskin .do-author-note,
+  #workskin .do-content-warning { padding: .8em .9em; }
+}
+
+
+
+/* ==============================================================
+   BRAMBLE & INK — AUTHOR NOTES / READER COMMUNICATION
+   AO3 Work Skin component set
+   Palette: blueberry, plum, lilac, berry and soft pink
+   Paste into Work Skin CSS. All selectors are scoped to #workskin.
+   ============================================================ */
+
+#workskin .do-author-note,
+#workskin .do-content-warning,
+#workskin .do-spoiler-note,
+#workskin .do-update-note {
+  box-sizing: border-box;
+  max-width: 38em;
+  margin: 1.8em auto;
+  padding: 1.15em 1.35em;
+  color: #29243A;
+  background: #FAF7FC;
+  border: 1px solid #D6CBE2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .88em;
+  line-height: 1.65;
+  text-align: left;
+  text-indent: 0;
+  overflow-wrap: break-word;
+}
+
+#workskin .do-author-note p,
+#workskin .do-content-warning p,
+#workskin .do-spoiler-note p,
+#workskin .do-update-note p {
+  margin: 0 0 .75em;
+  padding: 0;
+  text-indent: 0;
+}
+
+#workskin .do-author-note p:last-child,
+#workskin .do-content-warning p:last-child,
+#workskin .do-spoiler-note p:last-child,
+#workskin .do-update-note p:last-child {
+  margin-bottom: 0;
+}
+
+#workskin .do-author-note-label,
+#workskin .do-content-warning-title,
+#workskin .do-spoiler-note-label,
+#workskin .do-update-note-label {
+  display: block;
+  margin: 0 0 .65em;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .74em;
+  font-weight: bold;
+  letter-spacing: .19em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* Opening note: a calm editorial panel */
+#workskin .do-author-note--opening {
+  border-top: 3px solid #62436F;
+  background: #FAF7FC;
+  box-shadow: inset 0 0 0 3px #FAF7FC, inset 0 0 0 4px #EEE8F5;
+}
+
+/* Closing note: warmer, more personal */
+#workskin .do-author-note--closing {
+  border-top: 3px double #A64D78;
+  background: #F8EFF5;
+}
+
+#workskin .do-author-note--closing .do-author-note-label {
+  color: #A64D78;
+}
+
+/* Brief chapter note */
+#workskin .do-author-note--compact {
+  margin: 1.1em auto;
+  padding: .8em 1em;
+  font-size: .83em;
+}
+
+/* Soft note for context, process notes or reading guidance */
+#workskin .do-author-note--soft {
+  background: #EEE8F5;
+  border-left: 4px solid #B9A7D0;
+  border-top: 0;
+}
+
+/* Content warnings should be visually distinct and explicit */
+#workskin .do-content-warning {
+  background: #FFF8FA;
+  border: 1px solid #E8BFD0;
+  border-left: 5px solid #A64D78;
+}
+
+#workskin .do-content-warning-title {
+  color: #A64D78;
+}
+
+#workskin .do-content-warning ul,
+#workskin .do-content-warning ol {
+  margin: .45em 0 0;
+  padding-left: 1.5em;
+}
+
+#workskin .do-content-warning li {
+  margin: .25em 0;
+  padding: 0;
+}
+
+/* Spoiler advisory: understated, not a substitute for hiding spoilers */
+#workskin .do-spoiler-note {
+  padding: .8em 1em;
+  background: #EEE8F5;
+  border: 1px dashed #B9A7D0;
+  color: #49345F;
+  font-size: .82em;
+}
+
+#workskin .do-spoiler-note-label {
+  display: inline;
+  margin-right: .45em;
+  color: #62436F;
+}
+
+/* Update / schedule / chapter-status note */
+#workskin .do-update-note {
+  padding: .9em 1.1em;
+  background: #F1F4FB;
+  border: 1px solid #D6CBE2;
+  border-left: 4px solid #5574B5;
+  font-size: .83em;
+}
+
+#workskin .do-update-note-label {
+  color: #405C9A;
+}
+
+/* Optional author signature */
+#workskin .do-author-signature {
+  display: block;
+  margin-top: .85em;
+  color: #655D78;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 1.05em;
+  font-style: italic;
+  text-align: right;
+}
+
+/* Links remain readable in the pale note panels */
+#workskin .do-author-note a,
+#workskin .do-content-warning a,
+#workskin .do-spoiler-note a,
+#workskin .do-update-note a {
+  color: #62436F;
+  text-decoration: underline;
+  text-decoration-color: #B9A7D0;
+}
+
+#workskin .do-author-note a:hover,
+#workskin .do-content-warning a:hover,
+#workskin .do-spoiler-note a:hover,
+#workskin .do-update-note a:hover {
+  color: #A64D78;
+}
+
+/* Mobile-friendly spacing */
+@media screen and (max-width: 600px) {
+  #workskin .do-author-note,
+  #workskin .do-content-warning,
+  #workskin .do-spoiler-note,
+  #workskin .do-update-note {
+    margin: 1.25em .15em;
+    padding: .95em 1em;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -5173,6 +5534,7 @@ body {
   <div class="contents-heading"><span>FIELD GUIDE</span><strong>Explore the skin</strong></div>
   <div class="contents-links">
     <a href="#ao3-preview">AO3 page preview</a>
+    <a href="#notes-guide">Author notes &amp; warnings</a>
     <a href="#literary">01 · Literary</a>
     <a href="#pov-guide">POV markers</a>
     <a href="#paper">02 · Paper &amp; correspondence</a>
@@ -5230,6 +5592,55 @@ body {
     <div class="component-library">
       <h2 class="preview-heading">Part II · Component field guide</h2>
       <p class="preview-caption">Examples are grouped by storytelling purpose. Each card demonstrates a reusable HTML pattern styled by the Work Skin.</p>
+      <section class="showcase-section" id="notes-guide">
+  <p class="section-index">00 / READER COMMUNICATION</p>
+  <h2>Author notes &amp; content warnings</h2>
+  <p class="section-intro">Reusable opening and closing author notes, content advisories, chapter-specific warnings and spoiler notices. These are story components, separate from AO3's own native archive warning and notes fields.</p>
+  <div class="demo-grid">
+    <article class="demo"><h3>Opening author note</h3>
+      <div class="do-author-note do-author-note--opening">
+        <span class="do-author-note-label">A note from the author</span>
+        <p>This chapter deals with social pressure, coercive expectations and unequal power dynamics. Please take care while reading.</p>
+        <p>Thank you for being here. I hope you enjoy the chapter.</p>
+        <span class="do-author-signature">— Joy San</span>
+      </div>
+    </article>
+    <article class="demo"><h3>Content warning</h3>
+      <div class="do-content-warning">
+        <p class="do-content-warning-title">Content advisory</p>
+        <p>This chapter contains material some readers may prefer to avoid:</p>
+        <ul>
+          <li>Institutional discrimination</li>
+          <li>Coercive relationship dynamics</li>
+          <li>References to emotional distress</li>
+        </ul>
+      </div>
+    </article>
+    <article class="demo"><h3>Chapter-specific note</h3>
+      <div class="do-author-note do-author-note--soft do-author-note--compact">
+        <span class="do-author-note-label">Chapter note · Before you read</span>
+        <p>This chapter switches between present events and a memory. The transition is marked in the prose.</p>
+      </div>
+    </article>
+    <article class="demo"><h3>Closing author note</h3>
+      <div class="do-author-note do-author-note--closing">
+        <span class="do-author-note-label">End note</span>
+        <p>Thank you for reading. If you have thoughts about the chapter, feel free to leave a comment. I read them all, even when I am slow to reply.</p>
+        <span class="do-author-signature">Until next time,<br>Joy San</span>
+      </div>
+    </article>
+    <article class="demo"><h3>Spoiler advisory</h3>
+      <div class="do-spoiler-note"><span class="do-spoiler-note-label">Spoiler note:</span> The note below discusses a plot detail from this chapter. You may want to finish reading before continuing.</div>
+    </article>
+    <article class="demo"><h3>Update / schedule note</h3>
+      <div class="do-update-note">
+        <span class="do-update-note-label">Story update</span>
+        <p>The next chapter is in progress. I do not have a confirmed posting date yet, but I will update the work when it is ready.</p>
+      </div>
+    </article>
+  </div>
+  <p class="preview-caption">Use only the elements you need. For sensitive material, keep warnings clear and specific, and retain AO3's native archive warnings and tags where applicable.</p>
+</section>
       <section class="showcase-section" id="literary">
   <p class="section-index">01 / THE WRITTEN PAGE</p><h2>Literary elements</h2>
   <p class="section-intro">The story itself: chapter openings, prose treatments, interiority, memory and transitions.</p>
@@ -5420,6 +5831,21 @@ body {
   <p class="section-index">06 / THE DIGITAL TRAIL</p><h2>Browser, map &amp; calendar</h2>
   <p class="section-intro">Useful for showing searches, location clues, plans, reminders and system prompts inside a story.</p>
   <div class="demo-grid">
+    <article class="demo"><h3>News headline · mobile feed</h3>
+      <div class="do-book do-book--open">
+        <p>Sky scrolled through the news on his phone.</p>
+        <p>A headline stopped him.</p>
+        <div class="do-news-flash">
+          <p class="do-news-flash-brand">The Plaza Chronicle · Society</p>
+          <p class="do-news-flash-kicker">Exclusive · Matching ceremony</p>
+          <h3 class="do-news-flash-headline">Grand matching ceremony at the Plaza: thirty omegas find partners.</h3>
+          <p class="do-news-flash-meta">Society desk · 12 October · 4 min read</p>
+          <div class="do-news-flash-photo">Photograph · The Plaza ballroom</div>
+          <p class="do-news-flash-caption">A ballroom hung with white orchids. Rows of men in black tie stood around a raised platform. On it, a young omega stood in an ivory suit, hands clasped, face pale under the lights. A collar circled the omega's throat. The stones threw white sparks across the camera lens.</p>
+          <p class="do-news-flash-deck">The caption called it <em>a triumph of compatibility.</em></p>
+        </div>
+      </div>
+    </article>
     <article class="demo"><h3>Browser search results</h3><div class="do-ui do-browser">
       <div class="do-browser-bar"><p class="do-url">⌕ &nbsp; old theatre fire 1998</p></div><p class="do-tabs"><span class="do-tab do-tab--on">All</span><span class="do-tab">Images</span><span class="do-tab">News</span><span class="do-tab">Maps</span></p>
       <div class="do-results"><div class="do-result"><p class="do-result-site">archive.cityrecords.example</p><p class="do-result-title">The Regent Theatre: incident report, 1998</p><p class="do-result-text">A brief history of the building and the events that led to its closure.</p></div><div class="do-result"><p class="do-result-site">localhistory.example</p><p class="do-result-title">Remembering the old Regent</p><p class="do-result-text">Photographs, newspaper clippings and witness accounts.</p></div></div>
