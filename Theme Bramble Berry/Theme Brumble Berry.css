@@ -3752,6 +3752,90 @@ This is intentionally distinct from the burgundy/forest Omegaverse palette.
 }
 
 
+/* ---------- News headline flash / mobile news card ---------- */
+#workskin .do-news-flash {
+  box-sizing: border-box;
+  max-width: 34em;
+  margin: 1.25em auto;
+  padding: 1em 1.1em 1.05em;
+  background: #FAF7FC;
+  border: 1px solid #D6CBE2;
+  border-top: 4px solid #24204A;
+  box-shadow: 0 0.25em 0.9em rgba(36, 32, 74, 0.12);
+  color: #29243A;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88em;
+  line-height: 1.5;
+  text-align: left;
+  text-indent: 0;
+}
+#workskin .do-news-flash p { margin: 0; text-indent: 0; }
+#workskin .do-news-flash .do-news-flash-brand {
+  padding-bottom: 0.55em;
+  border-bottom: 1px solid #D6CBE2;
+  color: #62436F;
+  font-size: 0.68em;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-kicker {
+  margin: 0.8em 0 0.35em;
+  color: #A64D78;
+  font-size: 0.68em;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash h3.do-news-flash-headline {
+  margin: 0 0 0.55em;
+  padding: 0;
+  border: 0;
+  color: #24204A;
+  font-family: 'Hoefler Text', Baskerville, 'Libre Baskerville', Georgia, serif;
+  font-size: 1.55em;
+  font-weight: bold;
+  line-height: 1.18;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-meta {
+  margin: 0 0 0.8em;
+  color: #655D78;
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-photo {
+  display: block;
+  box-sizing: border-box;
+  margin: 0 0 0.55em;
+  padding: 2.3em 0.8em;
+  background: linear-gradient(145deg, #EEE8F5 0%, #D6CBE2 48%, #B9A7D0 100%);
+  border: 1px solid #D6CBE2;
+  color: #49345F;
+  font-size: 0.7em;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+#workskin .do-news-flash .do-news-flash-caption {
+  margin: 0 0 0.8em;
+  color: #655D78;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 0.82em;
+  font-style: italic;
+}
+#workskin .do-news-flash .do-news-flash-deck {
+  padding-top: 0.7em;
+  border-top: 1px solid #D6CBE2;
+  color: #49345F;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 0.98em;
+  line-height: 1.5;
+}
+
 /* ---------- 17 Browser search and history ---------- */
 
 #workskin .do-browser {
@@ -5003,4 +5087,182 @@ This is intentionally distinct from the burgundy/forest Omegaverse palette.
 #workskin .do-business-card--minimal .do-business-footer {
   color: #51445F;
   opacity: 1;
+}
+
+
+/* ==============================================================
+   BRAMBLE & INK — AUTHOR NOTES / READER COMMUNICATION
+   AO3 Work Skin component set
+   Palette: blueberry, plum, lilac, berry and soft pink
+   Paste into Work Skin CSS. All selectors are scoped to #workskin.
+   ============================================================ */
+
+#workskin .do-author-note,
+#workskin .do-content-warning,
+#workskin .do-spoiler-note,
+#workskin .do-update-note {
+  box-sizing: border-box;
+  max-width: 38em;
+  margin: 1.8em auto;
+  padding: 1.15em 1.35em;
+  color: #29243A;
+  background: #FAF7FC;
+  border: 1px solid #D6CBE2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .88em;
+  line-height: 1.65;
+  text-align: left;
+  text-indent: 0;
+  overflow-wrap: break-word;
+}
+
+#workskin .do-author-note p,
+#workskin .do-content-warning p,
+#workskin .do-spoiler-note p,
+#workskin .do-update-note p {
+  margin: 0 0 .75em;
+  padding: 0;
+  text-indent: 0;
+}
+
+#workskin .do-author-note p:last-child,
+#workskin .do-content-warning p:last-child,
+#workskin .do-spoiler-note p:last-child,
+#workskin .do-update-note p:last-child {
+  margin-bottom: 0;
+}
+
+#workskin .do-author-note-label,
+#workskin .do-content-warning-title,
+#workskin .do-spoiler-note-label,
+#workskin .do-update-note-label {
+  display: block;
+  margin: 0 0 .65em;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .74em;
+  font-weight: bold;
+  letter-spacing: .19em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* Opening note: a calm editorial panel */
+#workskin .do-author-note--opening {
+  border-top: 3px solid #62436F;
+  background: #FAF7FC;
+  box-shadow: inset 0 0 0 3px #FAF7FC, inset 0 0 0 4px #EEE8F5;
+}
+
+/* Closing note: warmer, more personal */
+#workskin .do-author-note--closing {
+  border-top: 3px double #A64D78;
+  background: #F8EFF5;
+}
+
+#workskin .do-author-note--closing .do-author-note-label {
+  color: #A64D78;
+}
+
+/* Brief chapter note */
+#workskin .do-author-note--compact {
+  margin: 1.1em auto;
+  padding: .8em 1em;
+  font-size: .83em;
+}
+
+/* Soft note for context, process notes or reading guidance */
+#workskin .do-author-note--soft {
+  background: #EEE8F5;
+  border-left: 4px solid #B9A7D0;
+  border-top: 0;
+}
+
+/* Content warnings should be visually distinct and explicit */
+#workskin .do-content-warning {
+  background: #FFF8FA;
+  border: 1px solid #E8BFD0;
+  border-left: 5px solid #A64D78;
+}
+
+#workskin .do-content-warning-title {
+  color: #A64D78;
+}
+
+#workskin .do-content-warning ul,
+#workskin .do-content-warning ol {
+  margin: .45em 0 0;
+  padding-left: 1.5em;
+}
+
+#workskin .do-content-warning li {
+  margin: .25em 0;
+  padding: 0;
+}
+
+/* Spoiler advisory: understated, not a substitute for hiding spoilers */
+#workskin .do-spoiler-note {
+  padding: .8em 1em;
+  background: #EEE8F5;
+  border: 1px dashed #B9A7D0;
+  color: #49345F;
+  font-size: .82em;
+}
+
+#workskin .do-spoiler-note-label {
+  display: inline;
+  margin-right: .45em;
+  color: #62436F;
+}
+
+/* Update / schedule / chapter-status note */
+#workskin .do-update-note {
+  padding: .9em 1.1em;
+  background: #F1F4FB;
+  border: 1px solid #D6CBE2;
+  border-left: 4px solid #5574B5;
+  font-size: .83em;
+}
+
+#workskin .do-update-note-label {
+  color: #405C9A;
+}
+
+/* Optional author signature */
+#workskin .do-author-signature {
+  display: block;
+  margin-top: .85em;
+  color: #655D78;
+  font-family: Georgia, 'Palatino Linotype', Palatino, serif;
+  font-size: 1.05em;
+  font-style: italic;
+  text-align: right;
+}
+
+/* Links remain readable in the pale note panels */
+#workskin .do-author-note a,
+#workskin .do-content-warning a,
+#workskin .do-spoiler-note a,
+#workskin .do-update-note a {
+  color: #62436F;
+  text-decoration: underline;
+  text-decoration-color: #B9A7D0;
+}
+
+#workskin .do-author-note a:hover,
+#workskin .do-content-warning a:hover,
+#workskin .do-spoiler-note a:hover,
+#workskin .do-update-note a:hover {
+  color: #A64D78;
+}
+
+/* Mobile-friendly spacing */
+@media screen and (max-width: 600px) {
+  #workskin .do-author-note,
+  #workskin .do-content-warning,
+  #workskin .do-spoiler-note,
+  #workskin .do-update-note {
+    margin: 1.25em .15em;
+    padding: .95em 1em;
+  }
 }
