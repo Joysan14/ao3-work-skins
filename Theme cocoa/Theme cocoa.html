@@ -6,7 +6,8 @@
   <title>
    Warm Cocoa &mdash; AO3 Work Skin Preview
   </title>
-  <link href="Theme Cocoa.css" rel="stylesheet"/>
+  <link href="Theme%20Cocoa.css" rel="stylesheet"/>
+  <link href="Theme_Cocoa.css" rel="stylesheet"/>
  </head>
  <body>
   <div id="workskin">
@@ -307,18 +308,22 @@
        </span>
       </p>
      </div>
-     <span class="thought">
-      &hellip;
-     </span>
-     puts a thought inside a normal paragraph. It is italic in a slightly cooler teal.
+     <p>
+      <code>&lt;span class="thought"&gt;&hellip;&lt;/span&gt;</code> puts a thought inside a normal paragraph.
+      <span class="thought">Like this one.</span>
+     </p>
+     <p>
+      <code>&lt;p class="thought"&gt;&hellip;&lt;/p&gt;</code> makes a whole paragraph of thought, indented and italic with a thin rule on the left:
+     </p>
      <p class="thought">
-      &hellip;
+      A whole paragraph of thought.
      </p>
-     makes a whole paragraph of thought. It is indented, italic, and has a thin rule on the left.
+     <p>
+      <code>&lt;p class="thought-plain"&gt;&hellip;&lt;/p&gt;</code> is the same paragraph without the rule:
+     </p>
      <p class="thought-plain">
-      &hellip;
+      A thought without the rule.
      </p>
-     is the same indented italic paragraph without the rule.
      <p class="do-center">
       <span class="do-label">
        .do-flashback &middot; .do-memory &middot; .do-dream
@@ -480,6 +485,7 @@
         </span>
        </div>
        <div class="do-msg do-out">
+        <span class="do-sender">You</span>
         Found it. Don't touch anything.
         <span class="do-time">
          09:20
@@ -510,12 +516,14 @@
         Today
        </div>
        <div class="do-msg">
+        <span class="do-sender">Mum</span>
         Are you eating properly?
         <span class="do-time">
          18:01
         </span>
        </div>
        <div class="do-msg do-out">
+        <span class="do-sender">You</span>
         Yes. Soup.
         <span class="do-time">
          18:03
@@ -552,6 +560,7 @@
         </span>
        </div>
        <div class="do-msg do-out">
+        <span class="do-sender">You</span>
         Who is this?
         <span class="do-time">
          23:42
@@ -2092,6 +2101,55 @@
      <div class="demo-grid">
       <article class="demo">
        <h3>
+        Text from a new contact
+       </h3>
+       <div class="do-ui do-phone do-phone--message">
+        <div class="do-screen do-screen--dusk do-phone-content">
+         <div class="do-ui do-chat do-chat--wa">
+          <div class="do-chat-head">
+           <p class="do-chat-who">
+            <span class="do-avatar">O</span>
+            <span class="do-chat-name">Oscar</span>
+            <span class="do-chat-status">last seen recently</span>
+           </p>
+          </div>
+          <div class="do-chat-body">
+           <p class="do-stamp">TODAY</p>
+           <div class="do-row do-row--in">
+            <p class="do-bubble">
+             <span class="do-sender">Oscar</span>
+             Need to talk. Free tomorrow around 2? There's a burger place on 5th and Union. Good fries.
+             <span class="do-meta">8:42 PM</span>
+            </p>
+           </div>
+           <div class="do-row do-row--out">
+            <p class="do-bubble">
+             <span class="do-sender">You</span>
+             Yeah I can do that. See you there.
+             <span class="do-meta">8:43 PM <span class="do-ticks">&check;&check;</span></span>
+            </p>
+           </div>
+           <div class="do-row do-row--in">
+            <p class="do-bubble">
+             <span class="do-sender">Oscar</span>
+             Don't be late.
+             <span class="do-meta">8:43 PM</span>
+            </p>
+           </div>
+           <div class="do-row do-row--in">
+            <p class="do-bubble">
+             <span class="do-sender">Oscar</span>
+             This is Oscar btw
+             <span class="do-meta">8:44 PM</span>
+            </p>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </article>
+      <article class="demo">
+       <h3>
         SMS
        </h3>
        <div class="do-ui do-phone do-phone--message">
@@ -2116,21 +2174,25 @@
            </p>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">James</span>
              Are you still coming tonight?
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              I said I would, didn't I?
             </p>
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">James</span>
              You also said that last time.
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              Fair point.
             </p>
            </div>
@@ -2165,26 +2227,31 @@
            </p>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Leon</span>
              You awake?
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              Unfortunately.
             </p>
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Leon</span>
              Can I call?
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              Give me a minute.
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble do-bubble--sms">
+             <span class="do-sender">You</span>
              Actually, call now.
             </p>
            </div>
@@ -2222,6 +2289,7 @@
            </p>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Alex Morgan</span>
              I left your book at reception.
              <span class="do-meta">
               11:18
@@ -2230,6 +2298,7 @@
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              The blue one?
              <span class="do-meta">
               11:19
@@ -2241,6 +2310,7 @@
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Alex Morgan</span>
              No, the one you pretended not to care about.
              <span class="do-meta">
               11:20
@@ -2249,6 +2319,7 @@
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              That's all of them.
              <span class="do-meta">
               11:21 &checkmark;&checkmark;
@@ -2316,6 +2387,7 @@
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              I'll bring actual food.
             </p>
            </div>
@@ -2350,26 +2422,31 @@
            </p>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">rowan.jpg</span>
              You shouldn't have come back.
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              You say that every time.
             </p>
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">rowan.jpg</span>
              And you never listen.
             </p>
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              I listen. I just don't obey.
             </p>
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble do-bubble--deleted">
+             <span class="do-sender">rowan.jpg</span>
              This message was deleted.
             </p>
            </div>
@@ -2404,6 +2481,7 @@
           <div class="do-chat-body">
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Sam</span>
              <span class="do-reply">
               You: I'll be there in ten.
              </span>
@@ -2417,11 +2495,13 @@
            </div>
            <div class="do-row do-row--out">
             <p class="do-bubble">
+             <span class="do-sender">You</span>
              I'm already outside.
             </p>
            </div>
            <div class="do-row do-row--in">
             <p class="do-bubble do-bubble--typing">
+             <span class="do-sender">Sam</span>
              <span class="do-dot">
              </span>
              <span class="do-dot do-dot--2">
@@ -2458,6 +2538,7 @@
           <div class="do-chat-body">
            <div class="do-row do-row--in">
             <p class="do-bubble">
+             <span class="do-sender">Mum</span>
              <span class="do-play">
               ▶
              </span>
@@ -2484,6 +2565,7 @@
            </div>
            <div class="do-row do-row--out">
             <div class="do-bubble">
+             <span class="do-sender">You</span>
              <div class="do-preview">
               <div class="do-image">
                ▧
@@ -2633,7 +2715,7 @@
        <h3>
         Lock screen
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen do-screen--dusk">
          <p class="do-status">
           <span class="do-status-time">
@@ -2675,7 +2757,7 @@
        <h3>
         Home screen
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen do-screen--bramble">
          <p class="do-status">
           <span class="do-status-time">
@@ -2804,7 +2886,7 @@
        <h3>
         Notification stack
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen do-screen--dusk">
          <p class="do-status">
           <span class="do-status-time">
@@ -2874,7 +2956,7 @@
        <h3>
         Incoming call
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen do-screen--bramble do-call">
          <p class="do-status">
           <span class="do-status-time">
@@ -2926,7 +3008,7 @@
        <h3>
         Missed call
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen do-screen--dusk do-call do-call--missed">
          <p class="do-status">
           <span class="do-status-time">
@@ -3012,7 +3094,7 @@
        <h3>
         Video call
        </h3>
-       <div class="do-ui do-phone">
+       <div class="do-ui do-phone do-phone--tall">
         <div class="do-screen">
          <p class="do-status">
           <span class="do-status-time">
@@ -3185,7 +3267,7 @@
        <h3>
         Full-screen story
        </h3>
-       <div class="do-ui do-phone do-phone--story">
+       <div class="do-ui do-phone do-phone--tall do-phone--story">
         <div class="do-screen do-screen--bramble do-phone-content">
          <div class="do-ui do-story">
           <p class="do-story-progress">
@@ -4082,6 +4164,118 @@
         </table>
         <p class="do-flag">
          WARNING: CONTENT MAY BE INCOMPLETE
+        </p>
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="showcase-section" id="pamphlets">
+     <p class="section-index">
+      10 / PUBLIC INFORMATION
+     </p>
+     <h2>
+      Pamphlets &amp; information leaflets
+     </h2>
+     <p class="section-intro">
+      Printed guidance for patients, residents or the public. The hierarchy runs from the uppercase cover title, to section headings, to subsection headings. Inside the text, bold marks medical terms and critical instructions, italics mark advisory notes, and two panels carry cautions and emergency information. The sample wording is illustrative only.
+     </p>
+     <div class="demo-grid">
+      <article class="demo">
+       <h3>
+        Health information pamphlet
+       </h3>
+       <div class="do-pamphlet">
+        <p class="do-pamphlet-title">
+         Caring for a minor burn at home
+        </p>
+        <p class="do-pamphlet-subtitle">
+         A practical guide for patients and carers
+        </p>
+        <p class="do-pamphlet-heading">
+         About minor burns
+        </p>
+        <p>
+         A <strong>superficial burn</strong> affects only the outer layer of skin. It is usually red, dry and painful, with no blisters. Most heal within about a week without scarring. <em>Small burns from hot water, steam or a hot pan often fall into this group.</em>
+        </p>
+        <p class="do-pamphlet-heading">
+         First aid
+        </p>
+        <p class="do-pamphlet-subheading">
+         Cool the burn
+        </p>
+        <ol>
+         <li>Hold the burn under cool running water for <strong>20 minutes</strong>.</li>
+         <li>Remove rings, watches and tight clothing near the area <strong>before swelling starts</strong>.</li>
+         <li>Cover the burn loosely with clean cling film or a non-fluffy dressing.</li>
+        </ol>
+        <p class="do-pamphlet-warning">
+         <strong>Caution:</strong> do not use ice or very cold water. It can cause further damage to the skin.
+        </p>
+        <p class="do-pamphlet-subheading">
+         What not to do
+        </p>
+        <ul>
+         <li>Do not apply butter, toothpaste or creams.</li>
+         <li>Do not burst blisters.</li>
+         <li>Do not pull off clothing that has stuck to the burn.</li>
+        </ul>
+        <p class="do-pamphlet-heading">
+         Pain and healing
+        </p>
+        <p>
+         Over-the-counter pain relief may help in the first few days. <em>Follow the instructions on the packet, and ask a pharmacist if you are unsure which product is suitable.</em>
+        </p>
+        <div class="do-pamphlet-emergency">
+         <p>
+          <strong>Call emergency services: 911</strong>
+         </p>
+         <p>
+          Call at once if the burn is <strong>larger than the person's hand</strong>, is on the face, hands, feet or a joint, looks deep, white or charred, or was caused by chemicals or electricity. <em>Also call if the person is struggling to breathe after smoke.</em>
+         </p>
+        </div>
+        <p class="do-pamphlet-footer">
+         Raccoon City Public Health Office &middot; Leaflet PH-12 &middot; Reviewed October 2026
+        </p>
+       </div>
+      </article>
+      <article class="demo">
+       <h3>
+        Safety notice leaflet
+       </h3>
+       <div class="do-pamphlet">
+        <p class="do-pamphlet-title">
+         If the fire alarm sounds
+        </p>
+        <p class="do-pamphlet-subtitle">
+         Westbridge House &middot; Residents' safety leaflet
+        </p>
+        <p class="do-pamphlet-heading">
+         Leave the building
+        </p>
+        <ol>
+         <li>Stop what you are doing and <strong>leave immediately</strong> by the nearest stairwell.</li>
+         <li>Close doors behind you. Do not stop to collect belongings.</li>
+         <li>Go to the assembly point in the <strong>east car park</strong>.</li>
+        </ol>
+        <p class="do-pamphlet-warning">
+         <strong>Caution:</strong> never use the lifts during an evacuation.
+        </p>
+        <p class="do-pamphlet-subheading">
+         If you need help to leave
+        </p>
+        <p>
+         <em>Tell the duty manager when you arrive, or ask a neighbour to do so. A personal evacuation plan can be arranged in advance.</em>
+        </p>
+        <div class="do-pamphlet-emergency">
+         <p>
+          <strong>Fire or smoke: call 911</strong>
+         </p>
+         <p>
+          Give the address, <strong>Westbridge House</strong>, and say which floor you are on.
+         </p>
+        </div>
+        <p class="do-pamphlet-footer">
+         Westbridge House Management &middot; Notice WB-07
         </p>
        </div>
       </article>
