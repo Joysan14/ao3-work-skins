@@ -1,2037 +1,663 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AO3 Work Skin — Standalone Preview</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
-<style>
-#workskin {
-  background-color: #4A171F;
-  background-image: repeating-linear-gradient(90deg,rgba(179,154,112,.06) 0,rgba(179,154,112,.06) 1px,transparent 1px,transparent 140px),repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0,rgba(0,0,0,.08) 1px,transparent 1px,transparent 96px),radial-gradient(ellipse at 50% 0,rgba(132,61,72,.4),transparent 62%);
-  box-shadow: inset 0 0 0 1px rgba(179,154,112,.28),inset 0 120px 140px -70px rgba(132,61,72,.3),inset 0 -120px 140px -70px rgba(0,0,0,.7),inset 0 0 120px rgba(0,0,0,.5);
-  border: 1px solid #843D48;
-  border-radius: 0;
-  padding: 1em .4em .6em;
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-}
-
-#workskin .preface,
-#workskin #chapters,
-#workskin .afterword {
-  box-sizing: border-box;
-  max-width: 760px;
-  margin: 0 auto .9em;
-  background-color: #F3F1EC;
-  background-image: linear-gradient(180deg,rgba(252,251,249,.5),transparent 12%,transparent 88%,rgba(74,23,31,.06));
-  color: #242124;
-  border: 1px solid #B8BBC0;
-  box-shadow: 0 12px 32px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.4),inset 0 0 0 4px #F3F1EC,inset 0 0 0 5px #B8BBC0;
-  padding: 2em 1.4em;
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: 1.0625em;
-  line-height: 1.75;
-  letter-spacing: .004em;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
-}
-
-#workskin #chapters .preface,
-#workskin #chapters .afterword {
-  max-width: none;
-  margin: 0;
-  background: none;
-  border: 0;
-  box-shadow: none;
-  padding: 0;
-}
-
-#workskin .userstuff {
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-}
-
-#workskin .userstuff p {
-  margin: 0 0 .95em;
-  text-indent: 0;
-}
-
-#workskin .userstuff p+p {
-  margin-top: 0;
-}
-
-#workskin .do-book p+p {
-  text-indent: 1.5em;
-  margin-top: -.2em;
-}
-
-#workskin .do-justify p {
-  text-align: justify;
-}
-
-#workskin .userstuff em,
-#workskin .userstuff i {
-  font-style: italic;
-}
-
-#workskin .userstuff img,
-#workskin .userstuff table {
-  max-width: 100%;
-}
-
-#workskin .userstuff a,
-#workskin .preface a,
-#workskin .afterword a {
-  color: #783B42;
-  text-decoration: underline;
-  text-decoration-color: #B39A70;
-}
-
-#workskin .userstuff a:hover,
-#workskin .preface a:hover,
-#workskin .afterword a:hover {
-  color: #242124;
-}
-
-#workskin .userstuff a:focus,
-#workskin .preface a:focus,
-#workskin .afterword a:focus {
-  outline: 2px solid #783B42;
-  outline-offset: 2px;
-}
-
-#workskin .preface {
-  text-align: center;
-}
-
-#workskin .preface .title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-weight: 600;
-  font-size: 2.2em;
-  line-height: 1.1;
-  color: #242124;
-  letter-spacing: .01em;
-  margin: .1em 0 .25em;
-  text-align: center;
-}
-
-#workskin .preface .title:after {
-  content: "";
-  display: block;
-  width: 3.2em;
-  height: 2px;
-  background: #B39A70;
-  margin: .35em auto 0;
-}
-
-#workskin .preface .byline {
-  font-family: Arial,Helvetica,sans-serif;
-  font-weight: 400;
-  font-size: .74em;
-  letter-spacing: .22em;
-  text-transform: uppercase;
-  color: #4F565D;
-  text-align: center;
-  margin: 0 0 1.8em;
-}
-
-#workskin .preface .byline a {
-  color: #4F565D;
-}
-
-#workskin .preface .module {
-  text-align: left;
-  border-top: 1px solid #B8BBC0;
-  margin-top: 1.5em;
-  padding-top: 1.1em;
-}
-
-#workskin .preface .module h3.heading,
-#workskin .afterword .module h3.heading {
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
-  font-weight: bold;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-  margin: 0 0 .6em;
-}
-
-#workskin .preface blockquote.userstuff {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-style: italic;
-}
-
-#workskin .preface .notes,
-#workskin .preface .summary {
-  font-size: .95em;
-}
-
-#workskin #chapters .preface {
-  text-align: center;
-  margin-bottom: 1.6em;
-}
-
-#workskin #chapters .preface .title {
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-weight: bold;
-  font-size: 1.45em;
-  line-height: 1.3;
-  letter-spacing: 0;
-  margin: 0 0 .3em;
-}
-
-#workskin #chapters .preface .title:after {
-  display: none;
-}
-
-#workskin .do-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2.2em;
-  font-weight: 600;
-  line-height: 1.1;
-  color: #242124;
-  text-align: center;
-  margin: 0 0 .15em;
-}
-
-#workskin .do-subtitle {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-style: italic;
-  font-size: 1.3em;
-  color: #4F565D;
-  text-align: center;
-  margin: 0 0 1.2em;
-}
-
-#workskin .do-epigraph {
-  max-width: 26em;
-  margin: 1.6em auto;
-  text-align: center;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-style: italic;
-  font-size: 1.12em;
-  color: #4F565D;
-}
-
-#workskin .do-epigraph cite {
-  display: block;
-  margin-top: .4em;
-  font-family: Arial,Helvetica,sans-serif;
-  font-style: normal;
-  font-size: .68em;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-meta {
-  margin: 1.8em 0;
-  padding: 1.1em 1.2em;
-  background: #E7E1D9;
-  border: 1px solid #B8BBC0;
-  border-top: 3px solid #242124;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  line-height: 1.6;
-  overflow: hidden;
-  text-align: left;
-}
-
-#workskin .do-meta dt {
-  font-weight: bold;
-  font-size: .8em;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: #4F565D;
-  padding-top: .2em;
-}
-
-#workskin .do-meta dd {
-  margin: 0 0 .5em;
-}
-
-#workskin .do-chip {
-  display: inline-block;
-  border: 1px solid #B8BBC0;
-  background: #FBFAF8;
-  padding: .04em .6em;
-  margin: .1em .25em .1em 0;
-  border-radius: 2px;
-}
-
-#workskin .do-chapter {
-  text-align: center;
-  margin: 2.2em 0;
-  padding: .9em 0 .8em;
-  border-top: 1px solid #46564B;
-  border-bottom: 1px solid #B8BBC0;
-}
-
-#workskin .do-chapter-num {
-  display: block;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .34em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-chapter-title {
-  display: block;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-weight: bold;
-  font-size: 1.5em;
-  line-height: 1.25;
-  color: #242124;
-  margin: .3em 0 .15em;
-}
-
-#workskin .do-chapter-sub {
-  display: block;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-style: italic;
-  font-size: 1.2em;
-  color: #4F565D;
-}
-
-#workskin .do-chapter-orn {
-  display: block;
-  margin-top: .7em;
-  color: #B39A70;
-  letter-spacing: .7em;
-  padding-left: .7em;
-}
-
-#workskin .do-dialogue {
-  margin-bottom: .8em;
-}
-
-#workskin .do-thought {
-  font-style: italic;
-  color: #4F565D;
-  padding: 0 .8em;
-}
-
-#workskin .do-dropcap {
-  float: left;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-weight: 600;
-  font-size: 3.8em;
-  line-height: .78;
-  padding: .06em .1em 0 0;
-  color: #242124;
-}
-
-#workskin .do-lead {
-  font-variant: small-caps;
-  letter-spacing: .08em;
-}
-
-#workskin .do-pov {
-  text-align: center;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .3em;
-  text-transform: uppercase;
-  color: #4F565D;
-  margin: 1.6em 0 1.2em;
-}
-
-#workskin .do-pov:before,
-#workskin .do-pov:after {
-  content: "\2014";
-  color: #B39A70;
-  padding: 0 .9em;
-}
-
-#workskin .do-tag {
-  display: block;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-  margin-bottom: .5em;
-}
-
-#workskin .do-flashback {
-  margin: 1.8em 0;
-  padding: .6em 0 .4em 1.4em;
-  background: rgba(184,187,192,.18);
-  border-left: 3px solid #B8BBC0;
-}
-
-#workskin .do-memory {
-  margin: 1.8em 0;
-  padding: 1em 1.4em;
-  background: #E7E1D9;
-  border-left: 3px solid #747B83;
-  font-style: italic;
-}
-
-#workskin .do-dream {
-  margin: 1.8em 0;
-  padding: 1.1em 1.5em;
-  background: #E7E1D9;
-  border: 1px dashed #4F565D;
-  font-style: italic;
-  color: #4F565D;
-}
-
-#workskin .do-pull {
-  margin: 1.6em 0;
-  padding: 1em 0;
-  border-top: 3px double #747B83;
-  border-bottom: 3px double #747B83;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-style: italic;
-  font-size: 1.4em;
-  line-height: 1.3;
-  text-align: center;
-  color: #242124;
-}
-
-#workskin .do-pull cite {
-  display: block;
-  margin-top: .5em;
-  font-family: Arial,Helvetica,sans-serif;
-  font-style: normal;
-  font-size: .5em;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin hr.do-break {
-  border: 0;
-  height: auto;
-  overflow: visible;
-  margin: 2.2em 0;
-  text-align: center;
-  background: none;
-  color: #B39A70;
-  font-size: 1.1em;
-  line-height: 1;
-}
-
-#workskin hr.do-break:after {
-  content: "\2500\2500\00a0\00a0\25A0\00a0\00a0\2500\2500";
-}
-
-#workskin hr.do-break-dots:after {
-  content: "\00B7\00a0\00a0\00B7\00a0\00a0\00B7";
-}
-
-#workskin hr.do-break-tide:after {
-  content: "\2550\2550\2550\00a0\25AA\00a0\2550\2550\2550";
-}
-
-#workskin hr.do-break-line {
-  border-top: 1px solid #46564B;
-  width: 30%;
-  margin: 2.2em auto;
-}
-
-#workskin hr.do-break-line:after {
-  content: "";
-}
-
-#workskin .do-note,
-#workskin .do-endnotes {
-  margin: 2em 0;
-  padding: 1.2em 1.4em;
-  background: #E7E1D9;
-  border: 1px solid #B8BBC0;
-  border-top: 3px solid #46564B;
-  font-size: .92em;
-  line-height: 1.65;
-  text-align: left;
-}
-
-#workskin .do-note-title {
-  display: block;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .76em;
-  font-weight: bold;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-  margin-bottom: .6em;
-}
-
-#workskin .do-endnotes ol {
-  margin: .4em 0 0;
-  padding-left: 1.4em;
-}
-
-#workskin .do-endnotes li {
-  margin-bottom: .45em;
-}
-
-#workskin .do-warn {
-  margin: 1.6em 0;
-  padding: 1em 1.2em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-left: 6px solid #843D48;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
-  line-height: 1.6;
-  text-align: left;
-}
-
-#workskin .do-warn-title {
-  display: block;
-  font-weight: bold;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: #843D48;
-  margin-bottom: .3em;
-}
-
-#workskin .do-disclaimer {
-  margin: 1.6em 0;
-  padding-top: .9em;
-  border-top: 1px solid #B8BBC0;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #4F565D;
-  line-height: 1.7;
-}
-
-#workskin .do-center {
-  text-align: center;
-}
-
-#workskin .do-label {
-  display: inline-block;
-  padding: .1em .7em;
-  background: #E7E1D9;
-  border: 1px solid #B8BBC0;
-  color: #242124;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-}
-
-#workskin .do-hl {
-  background-color: #E3D3D4;
-  padding: 0 .15em;
-}
-
-#workskin .do-hl-sea {
-  background-color: #D9D9D6;
-  padding: 0 .15em;
-}
-
-#workskin .do-fnref {
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
-  vertical-align: super;
-  line-height: 0;
-  color: #783B42;
-}
-
-#workskin .do-footnotes {
-  margin-top: 2em;
-  padding-top: .8em;
-  border-top: 1px solid #B8BBC0;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  line-height: 1.6;
-  color: #4F565D;
-}
-
-#workskin .do-frame {
-  margin: 2em 0;
-  padding: 1.4em;
-  border: 1px solid #747B83;
-  box-shadow: 0 0 0 4px #F3F1EC,0 0 0 5px #B8BBC0;
-}
-
-#workskin .do-letter {
-  max-width: 34em;
-  margin: 2em auto;
-  padding: 1.6em 1.3em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  box-shadow: 0 1px 4px rgba(23,25,28,.3),0 8px 18px -10px rgba(23,25,28,.4),inset 0 0 44px rgba(116,123,131,.14);
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 1.18em;
-  line-height: 1.65;
-}
-
-#workskin .do-letter p {
-  margin-bottom: .9em;
-}
-
-#workskin .do-sig {
-  text-align: right;
-  font-style: italic;
-}
-
-#workskin .do-diary {
-  margin: 2em 0;
-  padding: 1.2em 1.4em;
-  background: #E7E1D9;
-  border: 1px solid #B8BBC0;
-  border-left: 6px double #46564B;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 1.12em;
-  font-style: italic;
-}
-
-#workskin .do-date {
-  display: block;
-  font-family: "Courier New",Courier,monospace;
-  font-style: normal;
-  font-size: .7em;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: #4F565D;
-  margin-bottom: .6em;
-}
-
-#workskin .do-poem {
-  max-width: 28em;
-  margin: 2em 0;
-  padding-left: 1.5em;
-  border-left: 1px solid #B39A70;
-  font-style: italic;
-  line-height: 1.9;
-}
-
-#workskin .do-poem p {
-  margin: 0 0 1.2em;
-}
-
-#workskin .do-poem-title {
-  display: block;
-  font-style: normal;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-size: .9em;
-  margin-bottom: .6em;
-  color: #242124;
-}
-
-#workskin .do-chat {
-  max-width: 420px;
-  margin: 2em auto;
-  background: #E7E1D9;
-  border: 1px solid #B8BBC0;
-  border-radius: 6px;
-  overflow: hidden;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .86em;
-  line-height: 1.45;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-chat-head {
-  background: #242124;
-  color: #FBFAF8;
-  padding: .75em 1em;
-  font-weight: bold;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-
-#workskin .do-chat-head small {
-  display: block;
-  font-weight: normal;
-  font-size: .82em;
-  letter-spacing: .04em;
-  text-transform: none;
-  color: #B8BBC0;
-}
-
-#workskin .do-chat-body {
-  padding: 1em .8em .5em;
-}
-
-#workskin .do-day {
-  display: table;
-  margin: 0 auto .8em;
-  padding: .15em .8em;
-  background: #B8BBC0;
-  color: #242124;
-  border-radius: 2px;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .78em;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-
-#workskin .do-msg {
-  display: table;
-  max-width: 92%;
-  margin: 0 0 .55em;
-  padding: .5em .8em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-radius: 8px 8px 8px 2px;
-  color: #242124;
-}
-
-#workskin .do-out {
-  margin-left: auto;
-  background: #3A3437;
-  border-color: #3A3437;
-  border-radius: 8px 8px 2px 8px;
-  color: #FBFAF8;
-}
-
-#workskin .do-sender {
-  display: block;
-  font-size: .76em;
-  font-weight: bold;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-s2 {
-  color: #46564B;
-}
-
-#workskin .do-s3 {
-  color: #6E6254;
-}
-
-#workskin .do-out .do-sender {
-  color: #B8BBC0;
-}
-
-#workskin .do-time {
-  display: block;
-  margin-top: .15em;
-  text-align: right;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .72em;
-  color: #4F565D;
-}
-
-#workskin .do-out .do-time {
-  color: #B8BBC0;
-}
-
-#workskin .do-tick {
-  letter-spacing: .05em;
-}
-
-#workskin .do-wa {
-  background: #D9D9D6;
-}
-
-#workskin .do-wa .do-out {
-  background: #46564B;
-  border-color: #46564B;
-  color: #FBFAF8;
-}
-
-#workskin .do-wa .do-out .do-time,
-#workskin .do-wa .do-out .do-sender {
-  color: #E7E1D9;
-}
-
-#workskin .do-wa .do-chat-head {
-  background: #3A3437;
-}
-
-#workskin .do-typing {
-  font-family: "Courier New",Courier,monospace;
-  font-size: .78em;
-  color: #4F565D;
-  font-style: italic;
-  padding: 0 .3em .6em;
-}
-
-#workskin .do-secure {
-  font-family: "Courier New",Courier,monospace;
-  background: #242124;
-  border-color: #46564B;
-}
-
-#workskin .do-secure .do-chat-head {
-  background: #242124;
-  border-bottom: 1px solid #46564B;
-  color: #F3F1EC;
-}
-
-#workskin .do-secure .do-chat-body {
-  background: #242124;
-}
-
-#workskin .do-secure .do-msg {
-  background: #3A3437;
-  border-color: #46564B;
-  color: #F3F1EC;
-}
-
-#workskin .do-secure .do-out {
-  background: #46564B;
-  border-color: #46564B;
-  color: #FBFAF8;
-}
-
-#workskin .do-secure .do-sender,
-#workskin .do-secure .do-time,
-#workskin .do-secure .do-typing {
-  color: #B8BBC0;
-}
-
-#workskin .do-secure .do-out .do-sender,
-#workskin .do-secure .do-out .do-time {
-  color: #E7E1D9;
-}
-
-#workskin .do-secure .do-day {
-  background: #46564B;
-  color: #F3F1EC;
-}
-
-#workskin .do-post {
-  max-width: 470px;
-  margin: 2em auto;
-  padding: 1.1em 1.2em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-top: 3px solid #46564B;
-  border-radius: 2px;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .88em;
-  line-height: 1.5;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-avatar {
-  display: inline-block;
-  width: 2.4em;
-  height: 2.4em;
-  line-height: 2.4em;
-  margin-right: .6em;
-  border-radius: 50%;
-  background: #3A3437;
-  color: #FBFAF8;
-  text-align: center;
-  font-weight: bold;
-  vertical-align: middle;
-}
-
-#workskin .do-name {
-  font-weight: bold;
-  color: #242124;
-}
-
-#workskin .do-handle {
-  font-family: "Courier New",Courier,monospace;
-  color: #4F565D;
-}
-
-#workskin .do-post-body {
-  margin: .7em 0 .2em;
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: 1.08em;
-}
-
-#workskin .do-post-stats {
-  margin-top: .8em;
-  padding-top: .5em;
-  border-top: 1px solid #B8BBC0;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
-  letter-spacing: .04em;
-  color: #4F565D;
-}
-
-#workskin .do-email {
-  margin: 2em 0;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .88em;
-  line-height: 1.55;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-email-head {
-  padding: .8em 1.2em;
-  background: #3A3437;
-  color: #F3F1EC;
-  border-bottom: 1px solid #B8BBC0;
-  border-top: 3px solid #242124;
-  overflow: hidden;
-}
-
-#workskin .do-k {
-  display: block;
-  font-weight: bold;
-  font-size: .8em;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: #B8BBC0;
-  padding-top: .15em;
-}
-
-#workskin .do-v {
-  display: block;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .94em;
-}
-
-#workskin .do-email-subject {
-  display: block;
-  font-weight: bold;
-  color: #FBFAF8;
-}
-
-#workskin .do-email-body {
-  padding: 1em 1.2em;
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: 1.04em;
-  color: #242124;
-}
-
-#workskin .do-email-body p {
-  margin-bottom: .8em;
-}
-
-#workskin .do-email .do-email {
-  margin: 1em 0 0 .4em;
-  border: 0;
-  border-left: 3px solid #46564B;
-  font-size: .94em;
-  background: #E7E1D9;
-}
-
-#workskin .do-notify {
-  max-width: 430px;
-  margin: 1.8em auto;
-  padding: .8em 1.1em;
-  background: #242124;
-  border: 1px solid #46564B;
-  border-left: 4px solid #B39A70;
-  border-radius: 2px;
-  color: #E7E1D9;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
-  line-height: 1.5;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-notify b {
-  display: block;
-  color: #FBFAF8;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-
-#workskin .do-system {
-  max-width: 430px;
-  margin: 1.8em auto;
-  padding: .9em 1.2em;
-  background: #242124;
-  border: 1px solid #46564B;
-  border-left: 4px solid #843D48;
-  color: #B8BBC0;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .82em;
-  line-height: 1.6;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-system b {
-  color: #F3F1EC;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
-#workskin .do-call {
-  max-width: 380px;
-  margin: 1.8em auto;
-  padding: .9em 1.2em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-radius: 4px;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .86em;
-  line-height: 1.5;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-call b {
-  display: block;
-  font-size: 1.05em;
-  color: #242124;
-}
-
-#workskin .do-missed {
-  color: #843D48;
-  font-weight: bold;
-}
-
-#workskin .do-voice {
-  max-width: 380px;
-  margin: 1.8em auto;
-  padding: .8em 1.1em;
-  background: #3A3437;
-  border-radius: 24px;
-  color: #F3F1EC;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-wave {
-  letter-spacing: .12em;
-  color: #B8BBC0;
-  font-size: 1.15em;
-}
-
-#workskin .do-radio {
-  margin: 2em 0;
-  padding: 1.2em 1.1em;
-  background: #242124;
-  border: 1px solid #46564B;
-  border-top: 3px solid #747B83;
-  color: #E7E1D9;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
-  line-height: 1.65;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-radio p {
-  margin: 0 0 .55em;
-}
-
-#workskin .do-radio .do-ts {
-  color: #B8BBC0;
-  margin-right: .6em;
-}
-
-#workskin .do-radio .do-cs {
-  font-weight: bold;
-  color: #FBFAF8;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-
-#workskin .do-ts {
-  font-family: "Courier New",Courier,monospace;
-  font-size: .92em;
-  color: #4F565D;
-}
-
-#workskin .do-doc {
-  margin: 2.2em 0;
-  padding: 1.4em 1.1em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-top: 4px double #242124;
-  box-shadow: 0 1px 3px rgba(23,25,28,.25),0 10px 18px -12px rgba(23,25,28,.45);
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
-  line-height: 1.65;
-  color: #242124;
-  text-indent: 0;
-  text-align: left;
-  overflow-wrap: break-word;
-}
-
-#workskin .do-doc p {
-  margin-bottom: .8em;
-}
-
-#workskin .do-doc-label {
-  margin-bottom: 1.1em;
-  padding-bottom: .6em;
-  border-bottom: 1px solid #B8BBC0;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-doc-title {
-  display: block;
-  margin: 0 0 .8em;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-size: 1.25em;
-  line-height: 1.3;
-  color: #242124;
-}
-
-#workskin .do-doc table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: .8em 0;
-  table-layout: fixed;
-}
-
-#workskin .do-doc th,
-#workskin .do-doc td {
-  padding: .3em .4em;
-  border: 1px solid #B8BBC0;
-  text-align: left;
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-
-#workskin .do-doc th {
-  background: #E7E1D9;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-doc hr {
-  border: 0;
-  border-top: 1px solid #B8BBC0;
-  margin: 1em 0;
-}
-
-#workskin .do-ref {
-  display: block;
-  margin-bottom: .5em;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .76em;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-docmeta {
-  margin: 0 0 1.2em;
-  padding: .55em 0;
-  border-top: 1px solid #242124;
-  border-bottom: 1px solid #242124;
-  font-size: .94em;
-}
-
-#workskin .do-docmeta span {
-  display: block;
-}
-
-#workskin .do-docmeta b {
-  margin-right: .4em;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-sect {
-  margin: 1.4em 0 .6em;
-  padding-bottom: .25em;
-  border-bottom: 1px solid #747B83;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  font-weight: bold;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: #242124;
-}
-
-#workskin .do-sigline {
-  display: block;
-  margin: 1.8em 0 0;
-  padding-top: .3em;
-  border-top: 1px solid #242124;
-  font-size: .88em;
-}
-
-#workskin .do-d-personnel {
-  border-left: 6px solid #46564B;
-}
-
-#workskin .do-d-service {
-  border-left: 6px double #46564B;
-}
-
-#workskin .do-d-intel {
-  border-top-color: #242124;
-}
-
-#workskin .do-d-brief {
-  border-top: 4px solid #46564B;
-}
-
-#workskin .do-d-field {
-  border-left: 6px solid #B8BBC0;
-}
-
-#workskin .do-d-incident {
-  border-top-color: #843D48;
-}
-
-#workskin .do-d-medical {
-  border-top: 4px solid #46564B;
-  border-left: 1px solid #46564B;
-}
-
-#workskin .do-d-inv {
-  border-left: 6px solid #4F565D;
-}
-
-#workskin .do-d-interrog {
-  border-top: 4px solid #4F565D;
-}
-
-#workskin .do-d-casualty {
-  border-top: 4px solid #843D48;
-  border-left: 6px solid #843D48;
-}
-
-#workskin .do-d-chain {
-  border-left: 6px double #46564B;
-}
-
-#workskin .do-d-corr {
-  border-top: 4px double #B39A70;
-}
-
-#workskin .do-lh {
-  text-align: center;
-  margin: 0 0 1.2em;
-  padding-bottom: .7em;
-  border-bottom: 3px double #242124;
-  font-family: Arial,Helvetica,sans-serif;
-  text-transform: uppercase;
-  letter-spacing: .18em;
-  font-size: .86em;
-  font-weight: bold;
-  color: #242124;
-}
-
-#workskin .do-lh small {
-  display: block;
-  margin-top: .25em;
-  font-weight: normal;
-  font-size: .82em;
-  letter-spacing: .14em;
-  color: #4F565D;
-}
-
-#workskin .do-photo {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  margin: 0 0 1em;
-  padding: 1em 0;
-  text-align: center;
-  background: #E7E1D9;
-  border: 1px solid #4F565D;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .66em;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-dossier {
-  margin: 1em 0;
-  overflow: hidden;
-}
-
-#workskin .do-dossier dt {
-  padding-top: .3em;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .74em;
-  font-weight: bold;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-dossier dd {
-  margin: 0 0 .35em;
-  padding-bottom: .3em;
-  border-bottom: 1px dotted #B8BBC0;
-}
-
-#workskin .do-status {
-  display: inline-block;
-  padding: .05em .7em;
-  border: 1px solid #46564B;
-  color: #46564B;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .76em;
-  font-weight: bold;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-}
-
-#workskin .do-status-open {
-  background: #46564B;
-  color: #FBFAF8;
-}
-
-#workskin .do-status-closed {
-  background: #242124;
-  border-color: #242124;
-  color: #FBFAF8;
-}
-
-#workskin .do-status-hold {
-  border-color: #843D48;
-  color: #843D48;
-}
-
-#workskin .do-dist {
-  margin-top: 1.4em;
-  padding-top: .7em;
-  border-top: 1px solid #B8BBC0;
-  font-size: .9em;
-}
-
-#workskin .do-dist b {
-  display: block;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-chainlist {
-  list-style: none;
-  margin: .8em 0;
-  padding: 0;
-}
-
-#workskin .do-chainlist li {
-  margin: 0;
-  padding: .3em 0 .3em 1.2em;
-  border-left: 2px solid #46564B;
-}
-
-#workskin .do-chainlist li:before {
-  content: "\25AA\00a0";
-  color: #46564B;
-  margin-left: -1.2em;
-}
-
-#workskin .do-class {
-  display: block;
-  box-sizing: border-box;
-  margin: 0 0 1.2em;
-  padding: .25em .8em;
-  background: #3A3437;
-  border: 2px solid #3A3437;
-  color: #F3F1EC;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .76em;
-  font-weight: bold;
-  letter-spacing: .2em;
-  text-align: center;
-  text-transform: uppercase;
-  white-space: normal;
-}
-
-#workskin .do-stamp {
-  display: inline-block;
-  box-sizing: border-box;
-  max-width: 100%;
-  padding: .1em .8em;
-  background: #242124;
-  border: 2px solid #242124;
-  color: #F3F1EC;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  font-weight: bold;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  white-space: normal;
-}
-
-#workskin .do-stamp-y {
-  background: #B39A70;
-  border-color: #B39A70;
-  color: #242124;
-}
-
-#workskin .do-stamp-r {
-  background: transparent;
-  border-color: #843D48;
-  color: #843D48;
-}
-
-#workskin .do-class-ts,
-#workskin .do-stamp-ts {
-  background: #843D48;
-  border-color: #843D48;
-  color: #FBFAF8;
-}
-
-#workskin .do-class-s,
-#workskin .do-stamp-s {
-  background: transparent;
-  border: 3px double #843D48;
-  color: #843D48;
-}
-
-#workskin .do-class-c,
-#workskin .do-stamp-c {
-  background: #46564B;
-  border-color: #46564B;
-  color: #F3F1EC;
-}
-
-#workskin .do-class-rs,
-#workskin .do-stamp-rs {
-  background: #4F565D;
-  border-color: #4F565D;
-  color: #F3F1EC;
-}
-
-#workskin .do-class-dc,
-#workskin .do-stamp-dc {
-  background: transparent;
-  border-color: #46564B;
-  color: #46564B;
-}
-
-#workskin .do-class-fouo,
-#workskin .do-stamp-fouo {
-  background: transparent;
-  border: 2px dashed #4F565D;
-  color: #4F565D;
-}
-
-#workskin .do-class-conf,
-#workskin .do-stamp-conf {
-  background: transparent;
-  border: 2px solid #4A171F;
-  color: #4A171F;
-}
-
-#workskin .do-class-restr,
-#workskin .do-stamp-restr {
-  background: #843D48;
-  border-color: #843D48;
-  color: #FBFAF8;
-}
-
-#workskin .do-class-arch,
-#workskin .do-stamp-arch {
-  background: transparent;
-  border: 2px solid #46564B;
-  color: #46564B;
-}
-
-#workskin .do-class-unv,
-#workskin .do-stamp-unv {
-  background: transparent;
-  border: 2px dashed #4F565D;
-  color: #4F565D;
-}
-
-#workskin .do-redact {
-  padding: 0 .25em;
-  background: #242124;
-  color: #242124;
-  border-radius: 1px;
-  text-shadow: none;
-}
-
-#workskin .do-redact-name {
-  display: inline-block;
-  min-width: 5em;
-  padding: 0 .25em;
-  background: #242124;
-  color: #242124;
-  vertical-align: bottom;
-  line-height: 1.2;
-}
-
-#workskin .do-redact-block {
-  display: block;
-  margin: .2em 0 .6em;
-  padding: 0 .25em;
-  background: #242124;
-  color: #242124;
-  line-height: 1.3;
-  overflow: hidden;
-}
-
-#workskin .do-missing {
-  display: inline-block;
-  padding: 0 .6em;
-  border: 1px solid #242124;
-  background: #E7E1D9;
-  color: #242124;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-
-#workskin .do-news {
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: .95em;
-  background: #FCFBF9;
-}
-
-#workskin .do-news .do-doc-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2em;
-  font-weight: 600;
-  line-height: 1.1;
-  text-transform: uppercase;
-  letter-spacing: .02em;
-}
-
-#workskin .do-dateline {
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-transcript p {
-  margin-bottom: .5em;
-}
-
-#workskin .do-spk {
-  font-weight: bold;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #242124;
-}
-
-#workskin .do-receipt {
-  max-width: 320px;
-  margin: 2em auto;
-  padding: 1.4em;
-  background: #FCFBF9;
-  border: 1px dashed #4F565D;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
-  line-height: 1.6;
-  text-indent: 0;
-  text-align: left;
-}
-
-#workskin .do-receipt table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-#workskin .do-receipt td {
-  padding: .1em 0;
-  border: 0;
-}
-
-#workskin .do-receipt td+td {
-  text-align: right;
-}
-
-#workskin .do-cert {
-  margin: 2.2em 0;
-  padding: 1.6em 1.1em;
-  background: #FBFAF8;
-  border: 6px double #747B83;
-  text-align: center;
-  text-indent: 0;
-}
-
-#workskin .do-cert .do-doc-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2em;
-  font-weight: 600;
-}
-
-#workskin .do-card {
-  margin: 2em 0;
-  padding: 1.2em 1.1em;
-  background: #FBFAF8;
-  border: 1px solid #B8BBC0;
-  border-top: 3px solid #46564B;
-  box-shadow: inset 0 0 0 3px #FBFAF8,inset 0 0 0 4px #E7E1D9;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .86em;
-  line-height: 1.6;
-  color: #242124;
-  text-indent: 0;
-  text-align: left;
-  overflow-wrap: break-word;
-}
-
-#workskin .do-card-head {
-  display: block;
-  margin: 0 0 .9em;
-  padding-bottom: .6em;
-  border-bottom: 1px solid #B8BBC0;
-  font-size: .8em;
-  font-weight: bold;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-card-title {
-  display: block;
-  margin: 0 0 .5em;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-size: 1.3em;
-  line-height: 1.3;
-  color: #242124;
-}
-
-#workskin .do-card dl {
-  margin: 0;
-}
-
-#workskin .do-card dt {
-  margin: .8em 0 .1em;
-  font-size: .74em;
-  font-weight: bold;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: #4F565D;
-}
-
-#workskin .do-card dd {
-  margin: 0 0 .3em;
-  padding-bottom: .3em;
-  border-bottom: 1px dotted #B8BBC0;
-}
-
-#workskin .do-regno {
-  display: block;
-  margin-top: .4em;
-  font-family: "Courier New",Courier,monospace;
-  font-weight: normal;
-  letter-spacing: .1em;
-}
-
-#workskin .do-mono {
-  font-family: "Courier New",Courier,monospace;
-}
-
-#workskin .do-fiction {
-  display: block;
-  margin-top: 1em;
-  font-size: .82em;
-  font-style: italic;
-  color: #4F565D;
-}
-
-#workskin .do-bio-note {
-  margin: 1em 0 0;
-  padding: .7em .9em;
-  background: #E3D3D4;
-  border-left: 3px solid #843D48;
-}
-
-#workskin .do-acc-burgundy {
-  border-top-color: #843D48;
-}
-
-#workskin .do-acc-forest {
-  border-top-color: #46564B;
-}
-
-#workskin .do-acc-taupe {
-  border-top-color: #B39A70;
-}
-
-#workskin .do-acc-slate {
-  border-top-color: #747B83;
-}
-
-#workskin .do-acc-rose {
-  border-top: 6px solid #E3D3D4;
-}
-
-#workskin .do-pack-members {
-  list-style: none;
-  margin: .5em 0;
-  padding: 0;
-}
-
-#workskin .do-pack-members li {
-  margin: 0;
-  padding: .3em 0 .3em 1.1em;
-  border-left: 2px solid #46564B;
-}
-
-#workskin .do-pack-members li:before {
-  content: "\25AA\00a0";
-  color: #46564B;
-  margin-left: -1.1em;
-}
-
-#workskin .do-pack-members i {
-  color: #4F565D;
-  font-size: .9em;
-}
-
-#workskin .do-bond-consensual {
-  border-top: 3px solid #46564B;
-}
-
-#workskin .do-bond-unconfirmed {
-  border-top: 3px dashed #747B83;
-}
-
-#workskin .do-bond-disputed {
-  border-top: 3px solid #843D48;
-  border-left: 6px double #843D48;
-}
-
-#workskin .do-bond-recognized {
-  border-top: 3px double #242124;
-}
-
-#workskin .do-status-consent {
-  background: #46564B;
-  color: #FBFAF8;
-}
-
-#workskin .do-status-unconf {
-  border-style: dashed;
-  border-color: #4F565D;
-  color: #4F565D;
-}
-
-#workskin .do-status-disp {
-  border-color: #843D48;
-  color: #843D48;
-}
-
-#workskin .do-status-legal {
-  border: 3px double #242124;
-  color: #242124;
-}
-
-#workskin .do-cycle {
-  margin: 2.2em 0;
-  text-align: center;
-  text-indent: 0;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .28em;
-  text-transform: uppercase;
-  color: #843D48;
-  line-height: 1.8;
-}
-
-#workskin .do-cycle-label:before,
-#workskin .do-cycle-label:after {
-  content: "";
-  display: inline-block;
-  width: 12%;
-  border-top: 1px solid #B39A70;
-  vertical-align: middle;
-  margin: 0 .9em;
-}
-
-#workskin .do-cycle-rut .do-cycle-label:before,
-#workskin .do-cycle-rut .do-cycle-label:after {
-  border-top: 3px double #B39A70;
-}
-
-#workskin .do-cycle-note {
-  display: block;
-  margin-top: .3em;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 1.5em;
-  font-style: italic;
-  letter-spacing: 0;
-  text-transform: none;
-  color: #4F565D;
-}
-
-#workskin .do-narrative {
-  margin: .6em 0 1em;
-  padding-left: 1em;
-  border-left: 2px solid #B8BBC0;
-  font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: 1.12em;
-  line-height: 1.7;
-}
-
-#workskin .do-seal {
-  display: inline-block;
-  box-sizing: border-box;
-  width: 6.2em;
-  height: 6.2em;
-  padding-top: 1.7em;
-  border: 1px solid #747B83;
-  border-radius: 50%;
-  box-shadow: inset 0 0 0 3px #FBFAF8,inset 0 0 0 4px #747B83;
-  font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .12em;
-  line-height: 1.3;
-  text-align: center;
-  text-transform: uppercase;
-  color: #4F565D;
-  vertical-align: middle;
-}
-
-#workskin .do-chapter {
-  margin: 1.5em 0;
-  padding: .65em 0 .6em;
-}
-
-#workskin .do-chapter-num {
-  font-size: .68em;
-  letter-spacing: .28em;
-}
-
-#workskin .do-chapter-title {
-  font-size: 1.3em;
-  line-height: 1.2;
-  margin: .2em 0 .1em;
-}
-
-#workskin .do-chapter-sub {
-  font-size: 1.08em;
-}
-
-#workskin .do-chapter-orn {
-  margin-top: .45em;
-  letter-spacing: .5em;
-  padding-left: .5em;
-}
-
-#workskin .do-chapter {
-  margin: 1.1em 0;
-  padding: .5em 0 .45em;
-}
-
-#workskin .do-chapter-num {
-  font-size: .62em;
-  letter-spacing: .2em;
-}
-
-#workskin .do-chapter-title {
-  font-size: 1.12em;
-  line-height: 1.25;
-}
-
-#workskin .do-chapter-sub {
-  font-size: .98em;
-}
-
-#workskin .do-chapter-orn {
-  margin-top: .35em;
-}
-
-/* Standalone browser preview helpers (not part of the original Work Skin). */
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>ABOverse — Complete Narrative &amp; Digital Work Skin Preview</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Libre+Baskerville:wght@400;700&amp;display=swap" rel="stylesheet"/>
+
+<link href="Theme ABOverse.css" rel="stylesheet"/><meta content="ABOverse complete AO3 Work Skin preview with incoming calls, correspondence, social media, browser, maps, calendar, reports, case files, contracts, receipts, invoices, tickets and archive components." name="description"/><style>
 * { box-sizing: border-box; }
 html { background: #211b1d; }
 body { margin: 0; padding: 24px 12px; background: #211b1d; }
 #workskin { max-width: 1000px; margin: 0 auto; }
 #workskin .do-chat p, #workskin .do-post p, #workskin .do-email p,
 #workskin .do-doc p, #workskin .do-letter p, #workskin .do-diary p,
-#workskin .do-radio p, #workskin .do-voice p, #workskin .do-warn p { text-indent: 0; }
+#workskin .do-radio p, #workskin .do-voice p, #workskin .do-warn p,
+#workskin .do-author-note p, #workskin .do-content-warning p,
+#workskin .do-update-note p, #workskin .do-overheard-prose p { text-indent: 0; }
 #workskin .do-chat-body::after { content: ""; display: block; clear: both; }
+#workskin .component-library { max-width: 760px; margin: 0 auto .9em; padding: 2em 1.4em; background: #F3F1EC; color: #242124; border: 1px solid #B8BBC0; box-shadow: 0 12px 32px rgba(0,0,0,.6), inset 0 0 0 4px #F3F1EC, inset 0 0 0 5px #B8BBC0; }
+#workskin .preview-heading { margin: 0 0 .4em; text-align: center; font-family: Georgia,Palatino,serif; color: #242124; font-size: 1.7em; }
+#workskin .preview-caption, #workskin .section-intro { color: #4F565D; text-align: center; font-size: .9em; }
+#workskin .showcase-section { margin-top: 2em; padding-top: 1.2em; border-top: 1px solid #B8BBC0; }
+#workskin .showcase-section h2 { text-align: center; color: #242124; font-family: Georgia,Palatino,serif; }
+#workskin .section-index { text-align: center; color: #843D48; font: bold .7em Arial,sans-serif; letter-spacing: .2em; }
+#workskin .demo-grid { display: block; }
+#workskin .demo { margin: 1.3em 0; padding: 1em; border: 1px solid #B8BBC0; background: #FBFAF8; }
+#workskin .demo h3 { margin: 0 0 .8em; color: #783B42; font: bold .72em Arial,sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 @media (max-width: 600px) {
   body { padding: 8px 4px; }
   #workskin { padding: .5em .25em .4em; }
-  #workskin .preface, #workskin #chapters, #workskin .afterword { padding: 1.25em .9em; }
+  #workskin .preface, #workskin #chapters, #workskin .afterword, #workskin .component-library { padding: 1.25em .9em; }
   #workskin .preface .title, #workskin .do-title { font-size: 1.8em; }
   #workskin .do-chat { max-width: 100%; }
 }
-</style>
-</head>
+
+/* Preview-only layout for the imported component guide */
+#workskin #bramble-digital-library { margin-top: 2em; }
+#workskin #bramble-digital-library .showcase-section { margin-top: 2em; padding-top: 1.2em; border-top: 1px solid #B8BBC0; }
+#workskin #bramble-digital-library .showcase-section > h2 { color: #242124; font-family: Georgia,Palatino,serif; }
+#workskin #bramble-digital-library .section-index { color: #843D48; }
+#workskin #bramble-digital-library .section-intro { color: #4F565D; }
+#workskin #bramble-digital-library .demo-grid { display: block; }
+#workskin #bramble-digital-library .demo { margin: 1.3em 0; padding: 1em; border: 1px solid #B8BBC0; background: #FBFAF8; }
+#workskin #bramble-digital-library .demo > h3 { margin: 0 0 .8em; color: #783B42; font: bold .72em Arial,sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+@media (max-width: 600px) {
+  #workskin #bramble-digital-library { padding: 1.25em .9em; }
+  #workskin #bramble-digital-library .do-ui { max-width: 100%; }
+}
+
+</style></head>
 <body>
-
 <div id="workskin">
-  <section class="preface">
-    <h1 class="title">The House Beneath the Ashes</h1>
-    <p class="byline">A sample work skin preview · by the author</p>
-    <div class="module">
-      <h3 class="heading">Summary</h3>
-      <blockquote class="userstuff summary">
-        <p>In a city that remembers everything, two people discover that the past is not always finished with them.</p>
-      </blockquote>
-    </div>
-    <div class="module">
-      <h3 class="heading">Author's Notes</h3>
-      <div class="userstuff notes"><p>This is placeholder text to demonstrate the preface and metadata styling.</p></div>
-    </div>
-  </section>
-
-  <section id="chapters">
-    <div class="preface">
-      <h2 class="title">Chapter One: The Quiet Hour</h2>
-    </div>
-    <article class="userstuff do-book">
-      <p><span class="do-dropcap">T</span>he rain had stopped before dawn, leaving the streets polished black beneath the old lamps. Somewhere beyond the square, a clock struck six.</p>
-      <p>He had not slept. The letter lay open on the desk, its paper creased where his fingers had worried the same sentence all night.</p>
-
-      <div class="do-pov">Austin</div>
-      <p>There were things a person could explain, and things that became less true each time they were spoken aloud.</p>
-
-      <p class="do-thought">I should have burned the letter. I should have burned it the moment it arrived.</p>
-      <p>He turned the envelope over once more, searching for a detail he had somehow missed. There was nothing. No signature. No address. Only the seal.</p>
-
-      <blockquote class="do-thought">
-        <p>What if it was not a warning?</p>
-        <p>What if someone was asking him to come back?</p>
-      </blockquote>
-
-      <p>He closed his eyes. For one brief moment, he could almost hear his sister's voice again.</p>
-      <p class="do-thought">Don't go back there, Austin. Whatever you remember, leave it buried.</p>
-      <p>But memory had never been something he could leave where it was.</p>
-
-      <blockquote class="do-epigraph">
+<section class="preface">
+<h1 class="title">The House Beneath the Ashes</h1>
+<p class="byline">A sample work skin preview · by the author</p>
+<div class="module">
+<h3 class="heading">Summary</h3>
+<blockquote class="userstuff summary">
+<p>In a city that remembers everything, two people discover that the past is not always finished with them.</p>
+</blockquote>
+</div>
+<div class="module">
+<h3 class="heading">Author's Notes</h3>
+<div class="userstuff notes"><p>This is placeholder text to demonstrate the preface and metadata styling.</p></div>
+</div>
+</section>
+<section id="chapters">
+<div class="preface">
+<h2 class="title">Chapter One: The Quiet Hour</h2>
+</div>
+<article class="userstuff do-book">
+<p><span class="do-dropcap">T</span>he rain had stopped before dawn, leaving the streets polished black beneath the old lamps. Somewhere beyond the square, a clock struck six.</p>
+<p>He had not slept. The letter lay open on the desk, its paper creased where his fingers had worried the same sentence all night.</p>
+<div class="do-pov">Austin</div>
+<p>There were things a person could explain, and things that became less true each time they were spoken aloud.</p>
+<p class="do-thought">I should have burned the letter. I should have burned it the moment it arrived.</p>
+<p>He turned the envelope over once more, searching for a detail he had somehow missed. There was nothing. No signature. No address. Only the seal.</p>
+<blockquote class="do-thought">
+<p>What if it was not a warning?</p>
+<p>What if someone was asking him to come back?</p>
+</blockquote>
+<p>He closed his eyes. For one brief moment, he could almost hear his sister's voice again.</p>
+<p class="do-thought">Don't go back there, Austin. Whatever you remember, leave it buried.</p>
+<p>But memory had never been something he could leave where it was.</p>
+<blockquote class="do-epigraph">
         “Memory is a room that does not always keep its doors.”
         <cite>From the private journal</cite>
-      </blockquote>
-
-      <div class="do-pull">Some secrets survive because everyone agrees not to name them.<cite>Excerpt from the archive</cite></div>
-
-      <hr class="do-break">
-      <p>The envelope bore no return address. Only a small mark pressed into the wax: three lines crossing beneath a crown.</p>
-
-      <div class="do-flashback">
-        <p>Years earlier, he had seen the same mark on the door of the house at the end of the lane.</p>
-      </div>
-
-      <div class="do-memory">
-        <p>He remembered the smell of wet wool, the fire burning low, and a voice telling him not to look back.</p>
-      </div>
-
-      <div class="do-dream">
-        <p>In the dream, the hallway stretched farther each time he tried to reach the door.</p>
-      </div>
-
-      <div class="do-cycle">
-        <span class="do-cycle-label">The turning of the season</span>
-        <span class="do-cycle-note">The long night returns</span>
-      </div>
-
-      <div class="do-chat">
-        <div class="do-chat-head">Unknown Number<small>active now</small></div>
-        <div class="do-chat-body">
-          <div class="do-day">Tuesday · 8:42 PM</div>
-          <div class="do-msg"><span class="do-sender">Unknown</span><p>Are you home?</p><span class="do-time">8:42 PM</span></div>
-          <div class="do-msg do-out"><span class="do-sender">You</span><p>Who is this?</p><span class="do-time">8:43 PM <span class="do-tick">✓✓</span></span></div>
-          <div class="do-msg"><span class="do-sender do-s2">Unknown</span><p>Don't open the front door.</p><span class="do-time">8:43 PM</span></div>
-          <div class="do-typing">Unknown is typing…</div>
-        </div>
-      </div>
-
-      <div class="do-chat do-wa">
-        <div class="do-chat-head">Mara<small>WhatsApp · online</small></div>
-        <div class="do-chat-body">
-          <div class="do-day">Wednesday</div>
-          <div class="do-msg"><span class="do-sender">Mara</span><p>I found the photograph.</p><span class="do-time">9:14 AM</span></div>
-          <div class="do-msg do-out"><p>Where?</p><span class="do-time">9:15 AM ✓✓</span></div>
-        </div>
-      </div>
-
-      <div class="do-post">
-        <div><span class="do-avatar">M</span><span class="do-name">Mara Vale</span> <span class="do-handle">@maravale</span></div>
-        <div class="do-post-body">Some places should stay forgotten. Some histories refuse.</div>
-        <div class="do-post-stats">♡ 248　↻ 36　◯ 19 replies</div>
-      </div>
-
-      <div class="do-email">
-        <div class="do-email-head">
-          <span class="do-k">From</span><span class="do-v">archive@northhouse.example</span>
-          <span class="do-k">Subject</span><span class="do-email-subject">Regarding the sealed records</span>
-        </div>
-        <div class="do-email-body">
-          <p>Dear Mr. Vale,</p>
-          <p>The records you requested are no longer held in the public archive. Their transfer was authorised under an order dated 14 October.</p>
-          <p>Regards,<br>Records Office</p>
-        </div>
-      </div>
-
-      <div class="do-notify"><b>North House Security</b>Motion detected at the east entrance.<br><span class="do-ts">Today · 11:38 PM</span></div>
-      <div class="do-system"><b>SECURITY NOTICE</b><br>Access attempt logged. Door remains locked.</div>
-
-      <div class="do-call"><b>Incoming call</b><p>Mara Vale</p><span class="do-ts">Mobile · Unknown location</span></div>
-      <div class="do-voice"><span class="do-wave">▶　▮▮▮▮▮▮▮▮▮</span><p>Voice message · 0:18</p></div>
-
-      <div class="do-radio">
-        <p><span class="do-ts">23:41:08</span> <span class="do-cs">DISPATCH:</span> Unit four, report to the north gate.</p>
-        <p><span class="do-ts">23:41:16</span> <span class="do-cs">UNIT FOUR:</span> We have visual confirmation.</p>
-      </div>
-
-      <div class="do-doc do-d-intel">
-        <div class="do-doc-label">Confidential · Internal record</div>
-        <span class="do-doc-title">Incident Report 04-118</span>
-        <div class="do-docmeta"><span><b>Date:</b> 14 October</span><span><b>Location:</b> North House</span><span><b>Status:</b> Under review</span></div>
-        <p class="do-sect">Summary</p>
-        <p>At approximately 23:38, an unauthorised access attempt was recorded at the east entrance.</p>
-        <table><tr><th>Item</th><th>Finding</th></tr><tr><td>Entry point</td><td>East entrance</td></tr><tr><td>Access</td><td>Denied</td></tr></table>
-        <span class="do-stamp do-stamp-ts">Restricted</span>
-      </div>
-
-      <div class="do-receipt">
-        <strong>NORTH HOUSE SUPPLY</strong><br>
-        ------------------------------<br>
-        Lamp oil ................ 4.50<br>
-        Paper .................. 2.00<br>
-        Sealing wax ............ 1.25<br>
-        ------------------------------<br>
+</blockquote>
+<div class="do-pull">Some secrets survive because everyone agrees not to name them.<cite>Excerpt from the archive</cite></div>
+<hr class="do-break"/>
+<p>The envelope bore no return address. Only a small mark pressed into the wax: three lines crossing beneath a crown.</p>
+<div class="do-flashback">
+<p>Years earlier, he had seen the same mark on the door of the house at the end of the lane.</p>
+</div>
+<div class="do-memory">
+<p>He remembered the smell of wet wool, the fire burning low, and a voice telling him not to look back.</p>
+</div>
+<div class="do-dream">
+<p>In the dream, the hallway stretched farther each time he tried to reach the door.</p>
+</div>
+<div class="do-cycle">
+<span class="do-cycle-label">The turning of the season</span>
+<span class="do-cycle-note">The long night returns</span>
+</div>
+<div class="do-chat">
+<div class="do-chat-head">Unknown Number<small>active now</small></div>
+<div class="do-chat-body">
+<div class="do-day">Tuesday · 8:42 PM</div>
+<div class="do-msg"><span class="do-sender">Unknown</span><p>Are you home?</p><span class="do-time">8:42 PM</span></div>
+<div class="do-msg do-out"><span class="do-sender">You</span><p>Who is this?</p><span class="do-time">8:43 PM <span class="do-tick">✓✓</span></span></div>
+<div class="do-msg"><span class="do-sender do-s2">Unknown</span><p>Don't open the front door.</p><span class="do-time">8:43 PM</span></div>
+<div class="do-typing">Unknown is typing…</div>
+</div>
+</div>
+<div class="do-chat do-wa">
+<div class="do-chat-head">Mara<small>WhatsApp · online</small></div>
+<div class="do-chat-body">
+<div class="do-day">Wednesday</div>
+<div class="do-msg"><span class="do-sender">Mara</span><p>I found the photograph.</p><span class="do-time">9:14 AM</span></div>
+<div class="do-msg do-out"><p>Where?</p><span class="do-time">9:15 AM ✓✓</span></div>
+</div>
+</div>
+<div class="do-post">
+<div><span class="do-avatar">M</span><span class="do-name">Mara Vale</span> <span class="do-handle">@maravale</span></div>
+<div class="do-post-body">Some places should stay forgotten. Some histories refuse.</div>
+<div class="do-post-stats">♡ 248　↻ 36　◯ 19 replies</div>
+</div>
+<div class="do-email">
+<div class="do-email-head">
+<span class="do-k">From</span><span class="do-v">archive@northhouse.example</span>
+<span class="do-k">Subject</span><span class="do-email-subject">Regarding the sealed records</span>
+</div>
+<div class="do-email-body">
+<p>Dear Mr. Vale,</p>
+<p>The records you requested are no longer held in the public archive. Their transfer was authorised under an order dated 14 October.</p>
+<p>Regards,<br/>Records Office</p>
+</div>
+</div>
+<div class="do-notify"><b>North House Security</b>Motion detected at the east entrance.<br/><span class="do-ts">Today · 11:38 PM</span></div>
+<div class="do-system"><b>SECURITY NOTICE</b><br/>Access attempt logged. Door remains locked.</div>
+<div class="do-call"><b>Incoming call</b><p>Mara Vale</p><span class="do-ts">Mobile · Unknown location</span></div>
+<div class="do-voice"><span class="do-wave">▶　▮▮▮▮▮▮▮▮▮</span><p>Voice message · 0:18</p></div>
+<div class="do-radio">
+<p><span class="do-ts">23:41:08</span> <span class="do-cs">DISPATCH:</span> Unit four, report to the north gate.</p>
+<p><span class="do-ts">23:41:16</span> <span class="do-cs">UNIT FOUR:</span> We have visual confirmation.</p>
+</div>
+<div class="do-doc do-d-intel">
+<div class="do-doc-label">Confidential · Internal record</div>
+<span class="do-doc-title">Incident Report 04-118</span>
+<div class="do-docmeta"><span><b>Date:</b> 14 October</span><span><b>Location:</b> North House</span><span><b>Status:</b> Under review</span></div>
+<p class="do-sect">Summary</p>
+<p>At approximately 23:38, an unauthorised access attempt was recorded at the east entrance.</p>
+<table><tr><th>Item</th><th>Finding</th></tr><tr><td>Entry point</td><td>East entrance</td></tr><tr><td>Access</td><td>Denied</td></tr></table>
+<span class="do-stamp do-stamp-ts">Restricted</span>
+</div>
+<div class="do-receipt">
+<strong>NORTH HOUSE SUPPLY</strong><br/>
+        ------------------------------<br/>
+        Lamp oil ................ 4.50<br/>
+        Paper .................. 2.00<br/>
+        Sealing wax ............ 1.25<br/>
+        ------------------------------<br/>
         TOTAL .................. 7.75
       </div>
-
-      <div class="do-card">
-        <span class="do-card-head">Personnel record</span>
-        <span class="do-card-title">Mara Vale</span>
-        <dl><dt>Department</dt><dd>Historical Records</dd><dt>Clearance</dt><dd><span class="do-status do-status-open">Active</span></dd><dt>Assignment</dt><dd>North House archive</dd></dl>
-      </div>
-
-      <div class="do-letter">
-        <p>My dearest Mara,</p>
-        <p>If this letter reaches you, then I have failed to return before the bells. Do not trust the account they give you. The house has never been empty.</p>
-        <p class="do-sig">Yours,<br>A.</p>
-      </div>
-
-      <div class="do-diary">
-        <span class="do-date">14 October · 1:20 AM</span>
-        <p>I heard the gate again. Three knocks, then silence. I am beginning to think the house is waiting for someone.</p>
-      </div>
-
-      <div class="do-poem">
-        <span class="do-poem-title">A Small Winter</span>
-        <p>The lamps go out along the square,<br>the river keeps the names we gave it.</p>
-        <p>And somewhere in the sleeping house,<br>a door remembers how to open.</p>
-      </div>
-
-      <div class="do-warn"><span class="do-warn-title">Content notice</span>This sample section demonstrates a warning or disclaimer panel.</div>
-      <p class="do-disclaimer">The documents and correspondence shown here are fictional.</p>
-      <p>He folded the letter carefully and placed it beside the photograph. Outside, the first bell began to ring.</p>
-    </article>
-  </section>
-
-  <section class="afterword">
-    <div class="module">
-      <h3 class="heading">End Notes</h3>
-      <div class="userstuff"><p>Thank you for reading. This preview demonstrates the supplied burgundy, charcoal, parchment, slate, and muted-gold work skin.</p></div>
-    </div>
-  </section>
+<div class="do-card">
+<span class="do-card-head">Personnel record</span>
+<span class="do-card-title">Mara Vale</span>
+<dl><dt>Department</dt><dd>Historical Records</dd><dt>Clearance</dt><dd><span class="do-status do-status-open">Active</span></dd><dt>Assignment</dt><dd>North House archive</dd></dl>
 </div>
+<div class="do-letter">
+<p>My dearest Mara,</p>
+<p>If this letter reaches you, then I have failed to return before the bells. Do not trust the account they give you. The house has never been empty.</p>
+<p class="do-sig">Yours,<br/>A.</p>
+</div>
+<div class="do-diary">
+<span class="do-date">14 October · 1:20 AM</span>
+<p>I heard the gate again. Three knocks, then silence. I am beginning to think the house is waiting for someone.</p>
+</div>
+<div class="do-poem">
+<span class="do-poem-title">A Small Winter</span>
+<p>The lamps go out along the square,<br/>the river keeps the names we gave it.</p>
+<p>And somewhere in the sleeping house,<br/>a door remembers how to open.</p>
+</div>
+<div class="do-warn"><span class="do-warn-title">Content notice</span>This sample section demonstrates a warning or disclaimer panel.</div>
+<p class="do-disclaimer">The documents and correspondence shown here are fictional.</p>
+<p>He folded the letter carefully and placed it beside the photograph. Outside, the first bell began to ring.</p>
+</article>
+</section>
 
+<section class="component-library" id="expanded-components">
+<h2 class="preview-heading">Part II · Expanded component field guide</h2>
+<p class="preview-caption">New reader-communication and narrative components adapted from the Bramble &amp; Ink library. The original ABOverse colour palette and existing examples remain intact.</p>
+<section class="showcase-section" id="reader-communication">
+<p class="section-index">01 / READER COMMUNICATION</p>
+<h2>Author notes &amp; content advisories</h2>
+<div class="demo-grid">
+<article class="demo">
+<h3>Opening author note</h3>
+<div class="do-author-note do-author-note--opening">
+<span class="do-author-note-label">A note from the author</span>
+<p>This chapter explores difficult relationship dynamics and emotional distress. Please take care while reading.</p>
+<p>Thank you for being here. I hope you enjoy the chapter.</p>
+<span class="do-author-signature">— Joy San</span>
+</div>
+</article>
+<article class="demo">
+<h3>Content warning</h3>
+<div class="do-content-warning">
+<p class="do-content-warning-title">Content advisory</p>
+<p>This chapter contains material some readers may prefer to avoid:</p>
+<ul><li>Institutional discrimination</li><li>Coercive relationship dynamics</li><li>References to emotional distress</li></ul>
+</div>
+</article>
+<article class="demo">
+<h3>Compact chapter note</h3>
+<div class="do-author-note do-author-note--soft do-author-note--compact">
+<span class="do-author-note-label">Chapter note · Before you read</span>
+<p>This chapter shifts between the present and a memory. The transition is marked in the prose.</p>
+</div>
+</article>
+<article class="demo">
+<h3>Closing author note</h3>
+<div class="do-author-note do-author-note--closing">
+<span class="do-author-note-label">End note</span>
+<p>Thank you for reading. If you have thoughts about the chapter, feel free to leave a comment.</p>
+<span class="do-author-signature">Until next time,<br/>Joy San</span>
+</div>
+</article>
+<article class="demo">
+<h3>Spoiler advisory</h3>
+<div class="do-spoiler-note"><span class="do-spoiler-note-label">Spoiler note:</span> The note below discusses a plot detail from this chapter. You may want to finish reading before continuing.</div>
+</article>
+<article class="demo">
+<h3>Update note</h3>
+<div class="do-update-note">
+<span class="do-update-note-label">Story update</span>
+<p>The next chapter is in progress. The schedule will be announced when the draft is ready.</p>
+</div>
+</article>
+</div>
+</section>
+<section class="showcase-section" id="narrative-extras">
+<p class="section-index">02 / NARRATIVE DETAILS</p>
+<h2>Overheard speech, locations &amp; in-world media</h2>
+<div class="demo-grid">
+<article class="demo">
+<h3>Overheard statements in prose</h3>
+<div class="do-overheard-prose">
+<span class="do-overheard-kicker">Overheard · East corridor</span>
+<p>“Did you hear what happened at the council meeting?”</p>
+<p>“Keep your voice down. They are still looking for witnesses.”</p>
+<p class="do-overheard-narration">The conversation faded as someone approached from the other end of the hall.</p>
+<p>“I heard the Alpha Council has already made its decision.”</p>
+</div>
+</article>
+<article class="demo">
+<h3>Location marker</h3>
+<div class="do-location"><strong>North House</strong> · East corridor · 11:42 PM</div>
+<p>A simple scene marker for changes in place, time or setting.</p>
+</article>
+<article class="demo">
+<h3>News flash</h3>
+<div class="do-news-flash">
+<span class="do-news-kicker">The City Gazette · Special report</span>
+<span class="do-news-headline">New Registration Measures Announced</span>
+<span class="do-news-meta">YORK DISTRICT · 14 OCTOBER · 08:30</span>
+<p class="do-news-deck">The council confirmed a new series of registration requirements following last night's emergency session.</p>
+</div>
+</article>
+<article class="demo">
+<h3>Business / identity card</h3>
+<div class="do-business-card">
+<span class="do-business-name">Mara Vale</span>
+<span class="do-business-role">Historical Records · Senior Archivist</span>
+<div class="do-business-contact"><strong>Office</strong> North House Archive<br/><strong>Registry</strong> NH-04-118<br/><strong>Contact</strong> archive@northhouse.example</div>
+</div>
+</article>
+</div>
+</section>
+</section>
+
+<section class="component-library" id="bramble-digital-library">
+  <h2 class="preview-heading">Part III · Complete narrative &amp; digital component library</h2>
+  <p class="preview-caption">Expanded from Bramble &amp; Ink and recoloured to match the original ABOverse burgundy, charcoal, parchment, slate and muted-gold palette. Each example is a reusable AO3 work-skin component.</p>
+<section class="showcase-section" id="notes-guide">
+<p class="section-index">00 / READER COMMUNICATION</p>
+<h2>Author notes &amp; content warnings</h2>
+<p class="section-intro">Reusable opening and closing author notes, content advisories, chapter-specific warnings and spoiler notices. These are story components, separate from AO3's own native archive warning and notes fields.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Opening author note</h3>
+<div class="do-author-note do-author-note--opening">
+<span class="do-author-note-label">A note from the author</span>
+<p>This chapter deals with social pressure, coercive expectations and unequal power dynamics. Please take care while reading.</p>
+<p>Thank you for being here. I hope you enjoy the chapter.</p>
+<span class="do-author-signature">— Joy San</span>
+</div>
+</article>
+<article class="demo"><h3>Content warning</h3>
+<div class="do-content-warning">
+<p class="do-content-warning-title">Content advisory</p>
+<p>This chapter contains material some readers may prefer to avoid:</p>
+<ul>
+<li>Institutional discrimination</li>
+<li>Coercive relationship dynamics</li>
+<li>References to emotional distress</li>
+</ul>
+</div>
+</article>
+<article class="demo"><h3>Chapter-specific note</h3>
+<div class="do-author-note do-author-note--soft do-author-note--compact">
+<span class="do-author-note-label">Chapter note · Before you read</span>
+<p>This chapter switches between present events and a memory. The transition is marked in the prose.</p>
+</div>
+</article>
+<article class="demo"><h3>Closing author note</h3>
+<div class="do-author-note do-author-note--closing">
+<span class="do-author-note-label">End note</span>
+<p>Thank you for reading. If you have thoughts about the chapter, feel free to leave a comment. I read them all, even when I am slow to reply.</p>
+<span class="do-author-signature">Until next time,<br/>Joy San</span>
+</div>
+</article>
+<article class="demo"><h3>Spoiler advisory</h3>
+<div class="do-spoiler-note"><span class="do-spoiler-note-label">Spoiler note:</span> The note below discusses a plot detail from this chapter. You may want to finish reading before continuing.</div>
+</article>
+<article class="demo"><h3>Update / schedule note</h3>
+<div class="do-update-note">
+<span class="do-update-note-label">Story update</span>
+<p>The next chapter is in progress. I do not have a confirmed posting date yet, but I will update the work when it is ready.</p>
+</div>
+</article>
+</div>
+<p class="preview-caption">Use only the elements you need. For sensitive material, keep warnings clear and specific, and retain AO3's native archive warnings and tags where applicable.</p>
+</section>
+
+<section class="showcase-section" id="literary">
+<p class="section-index">01 / THE WRITTEN PAGE</p><h2>Literary elements</h2>
+<p class="section-intro">The story itself: chapter openings, prose treatments, interiority, memory and transitions.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Chapter heading &amp; prose</h3>
+<div class="do-book">
+<div class="do-chapter"><p class="do-chapter-number">Chapter One</p><h2 class="do-chapter-title">A House of Quiet Things</h2><p class="do-chapter-sub">The things we leave unsaid</p></div>
+<p class="do-first"><span class="do-dropcap">T</span>he house had been quiet for three days. Not peaceful, exactly, but quiet in the way a room becomes quiet after an argument, when every object seems to remember what was said.</p>
+<p>He stood by the window, watching rain gather along the sill. <span class="do-thought">I could still leave.</span> The thought arrived with the familiar weight of a promise he had never managed to keep.</p>
+<p class="do-first">Outside, the streetlights came on one by one.</p>
+</div>
+</article>
+<article class="demo"><h3>Open paragraph style</h3>
+<div class="do-book do-book--open">
+<p><span class="do-dropcap do-dropcap--plain">S</span>ome mornings began with the sound of the kettle and the smell of old paper.</p>
+<p>The curtains were never quite wide enough to let the whole room in.</p>
+<p>He preferred it that way.</p>
+</div>
+</article>
+<article class="demo"><h3>Inner thoughts &amp; internal monologue</h3>
+<div class="do-book do-book--open">
+<p>He smiled as though nothing had happened. <span class="do-thought">Of course. Pretend that fixes everything.</span></p>
+<p><span class="do-thought do-thought--quiet">Not now. Not here.</span> He folded the letter and slipped it into his coat.</p>
+<p><span class="do-thought do-thought--loud">Don't look back.</span> He looked back anyway.</p>
+<p><span class="do-thought do-thought--struck">I don't miss him.</span> That was a lie, too.</p>
+</div>
+<p>There were a thousand things he could have said. <span class="do-monologue">He chose none of them.</span> The silence did the speaking for him.</p>
+<p>He watched Ben turn away. <span class="do-monologue">Don't ask him to stay. Don't make this worse.</span> But the words were already there, pressing against his teeth.</p>
+</article>
+<article class="demo" id="pov-guide"><h3>Point of view (POV) markers</h3>
+<p class="section-intro">Use a marker at the beginning of a chapter or after a clear perspective shift. Keep the label brief so it guides the reader without interrupting the prose.</p>
+<p class="do-pov do-pov--chapter">POV · TODD STEVENS</p>
+<div class="do-book do-book--open">
+<p class="do-first">Todd knew the room was too quiet. Ben had stopped speaking, and the silence was beginning to feel deliberate.</p>
+<p>He looked towards the window instead of asking what was wrong.</p>
+</div>
+<p class="do-pov do-pov--subtle">POV · BEN TAYLOR</p>
+<div class="do-book do-book--open">
+<p class="do-first">Ben watched him turn away. He had expected the distance, but that did not make it easier to bear.</p>
+</div>
+<p class="do-pov">THIRD-PERSON LIMITED · BEN</p>
+<p class="do-pov-note">Alternative: use a plain label for a less decorative, more understated transition.</p>
+<div class="do-book do-book--open">
+<p class="do-first">The distinction between what Ben knew and what Todd felt remained impossible to cross.</p>
+</div>
+<p class="do-pov-note"><strong>Usage:</strong> Replace the character name with the viewpoint character. For alternating POV, add a new marker only when the viewpoint changes. For a single-POV chapter, one marker near the opening is usually enough.</p>
+</article>
+<article class="demo"><h3>Flashback, memory &amp; dream</h3>
+<div class="do-flashback"><p class="do-when">Three years earlier</p><p>The first time they met, the sky was the colour of wet slate.</p><p>He remembered the stranger's red scarf more clearly than his face.</p></div>
+<div class="do-memory"><p class="do-when">A remembered afternoon</p><p>Warm bread on the kitchen table. A radio playing softly. Someone laughing in the next room.</p></div>
+<div class="do-dream"><p class="do-when">That night</p><p>The corridor stretched on forever. At the far end, a door stood open, spilling blue light across the floor.</p></div>
+</article>
+<article class="demo"><h3>Transitions &amp; alignment</h3>
+<p class="do-center">✦ ✦ ✦</p>
+<p class="do-transition">Later that evening</p>
+<p class="do-first">The train arrived eleven minutes late.</p>
+<p class="do-ribbon"><span class="do-sw do-sw--1"></span><span class="do-sw do-sw--2"></span><span class="do-sw do-sw--3"></span><span class="do-sw do-sw--4"></span><span class="do-sw do-sw--5"></span><span class="do-sw do-sw--6"></span><span class="do-sw do-sw--7"></span><span class="do-sw do-sw--8"></span><span class="do-sw do-sw--9"></span></p>
+<p class="do-divider">⁂ ⁂ ⁂</p><hr class="do-rule"/><p class="do-end">End of excerpt</p>
+</article>
+<article class="demo"><h3>Quotation styles</h3>
+<p>For a line woven into the narration, use an inline quote: <span class="do-inline-quote">“I thought you had forgotten me.”</span> The sentence continues without creating a separate block.</p>
+<p>Inline quotes can also be <span class="do-inline-quote do-inline-quote--berry">“softly highlighted in berry”</span> or <span class="do-inline-quote do-inline-quote--plum">“styled in plum”</span>. Use <span class="do-inline-quote do-inline-quote--plain">“plain inline styling”</span> when you want quotation marks without the italic treatment.</p>
+<blockquote class="do-quote"><p>“There are things we remember because they happened, and things we remember because we wished they had.”</p><p class="do-quote-attribution">— From a letter, author unknown</p></blockquote>
+<blockquote class="do-quote do-quote--plum"><p>“You don't have to tell me everything. Just don't make me guess whether you are leaving.”</p><p class="do-quote-attribution">— A conversation remembered</p></blockquote>
+<blockquote class="do-quote do-quote--blueberry"><p>“The truth was never that he had nothing to say. It was that every possible answer seemed capable of changing everything.”</p><p class="do-quote-attribution">— Private journal</p></blockquote>
+<blockquote class="do-quote do-quote--center"><p>“Some houses keep the shape of the people who leave them.”</p><p class="do-quote-attribution">— Pull quote</p></blockquote>
+<p class="do-pov-note"><strong>Usage:</strong> Put <code>do-inline-quote</code> on a span inside a paragraph. Use <code>blockquote class="do-quote"</code> for a longer passage, then add <code>do-quote--plum</code>, <code>do-quote--blueberry</code>, or <code>do-quote--center</code> for variations. Add <code>do-quote-attribution</code> for the source or speaker.</p>
+</article>
+<article class="demo"><h3>Epigraph &amp; pull quote</h3>
+<blockquote class="do-epigraph"><p>“There is no exquisite beauty without some strangeness in the proportion.”</p><p class="do-cite">— Edgar Allan Poe</p></blockquote>
+<blockquote class="do-pullquote"><p>Some houses keep the shape of the people who leave them.</p></blockquote>
+</article>
+</div>
+</section>
+
+<section class="showcase-section" id="paper">
+<p class="section-index">02 / THINGS LEFT BEHIND</p><h2>Paper &amp; correspondence</h2>
+<p class="section-intro">Letters, postcards, quick notes, formal correspondence and private writing.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Handwritten letter</h3><div class="do-ui do-letter">
+<p class="do-letter-date">October 14, 1998</p><p>My dearest,</p><p>I found your photograph tucked inside the old book. I had forgotten how young we looked, and how certain we were that the world would wait for us.</p><p>I hope the sea is kinder to you than this city has been to me.</p><p class="do-letter-close">Always,</p><p class="do-letter-sign">E.</p><p class="do-letter-ps">P.S. I kept the blue ribbon.</p>
+</div></article>
+<article class="demo"><h3>Aged letter</h3><div class="do-ui do-letter do-letter--aged">
+<p class="do-letter-date">12 May 1942</p><p>Dear Margaret,</p><p>The post has been unreliable. I am writing anyway, because the act of writing to you makes the distance feel smaller.</p><p class="do-letter-close">Yours,</p><p class="do-letter-sign">Arthur</p>
+</div></article>
+<article class="demo"><h3>Plain letter</h3><div class="do-ui do-letter do-letter--plain do-letter--wine">
+<p class="do-letter-date">Sunday, 8:40 p.m.</p><p>Dear you,</p><p>I don't know how to begin this without making it sound like an apology. Perhaps it is one. Perhaps it is only an attempt to tell the truth before I lose my nerve.</p><p class="do-letter-close">With affection,</p><p class="do-letter-sign">M.</p>
+</div></article>
+<article class="demo"><h3>Postcard</h3><div class="do-ui do-postcard">
+<div class="do-postcard-front"><span class="do-postcard-sun"></span><p class="do-postcard-caption">Greetings from the coast</p></div>
+<div class="do-postcard-back"><div class="do-postcard-message">The water is impossibly blue. I wish you were here to see it.<br/><br/>— A</div><div class="do-postcard-address"><p class="do-postage">POSTAGE</p><p>For: James<br/>17 Willow Lane<br/>London</p></div></div>
+</div></article>
+<article class="demo"><h3>Sticky note</h3><div class="do-ui do-note"><span class="do-tape"></span><p>Don't forget to water the plants.</p><p>And please eat something.</p><p class="do-note-sign">— R</p></div></article>
+<article class="demo"><h3>Blue note</h3><div class="do-ui do-note do-note--blue"><span class="do-tape"></span><p>Key is under the flowerpot.</p><p>Back before midnight?</p><p class="do-note-sign">x</p></div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="messages">
+<p class="section-index">03 / CONVERSATIONS</p><h2>Messaging &amp; email</h2>
+<p class="section-intro">Different platforms have distinct visual languages. Each example uses the theme's own message classes.</p>
+<div class="demo-grid">
+<article class="demo"><h3>SMS</h3><div class="do-ui do-chat do-chat--sms">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">J</span><span class="do-chat-name">James</span><span class="do-chat-status">Text message</span></p></div>
+<div class="do-chat-body"><p class="do-stamp">Today 9:14 AM</p><div class="do-row do-row--in"><p class="do-bubble">Are you still coming tonight?</p></div><div class="do-row do-row--out"><p class="do-bubble">I said I would, didn't I?</p></div><div class="do-row do-row--in"><p class="do-bubble">You also said that last time.</p></div><div class="do-row do-row--out"><p class="do-bubble">Fair point.</p></div></div>
+</div></article>
+<article class="demo"><h3>iMessage</h3><div class="do-ui do-chat do-chat--imsg">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">L</span><span class="do-chat-name">Leon</span><span class="do-chat-status">iMessage</span></p></div>
+<div class="do-chat-body"><p class="do-stamp">Today 10:02 PM</p><div class="do-row do-row--in"><p class="do-bubble">You awake?</p></div><div class="do-row do-row--out"><p class="do-bubble">Unfortunately.</p></div><div class="do-row do-row--in"><p class="do-bubble">Can I call?</p></div><div class="do-row do-row--out"><p class="do-bubble">Give me a minute.</p></div><div class="do-row do-row--out"><p class="do-bubble do-bubble--sms">Actually, call now.</p></div><p class="do-read">Read 10:04 PM</p></div>
+</div></article>
+<article class="demo"><h3>WhatsApp</h3><div class="do-ui do-chat do-chat--wa">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">A</span><span class="do-chat-name">Alex Morgan</span><span class="do-chat-status">last seen today at 11:32</span></p></div>
+<div class="do-chat-body"><p class="do-stamp">TODAY</p><div class="do-row do-row--in"><p class="do-bubble">I left your book at reception.<span class="do-meta"> 11:18</span></p></div><div class="do-row do-row--out"><p class="do-bubble">The blue one?<span class="do-meta"> 11:19 <span class="do-ticks do-ticks--read">✓✓</span></span></p></div><div class="do-row do-row--in"><p class="do-bubble">No, the one you pretended not to care about.<span class="do-meta"> 11:20</span></p></div><div class="do-row do-row--out"><p class="do-bubble">That's all of them.<span class="do-meta"> 11:21 ✓✓</span></p></div><p class="do-read">2 messages unread</p></div><p class="do-composer">Message</p>
+</div></article>
+<article class="demo"><h3>Group chat</h3><div class="do-ui do-chat do-chat--wa">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">G</span><span class="do-chat-name">The Usual Suspects</span><span class="do-chat-status">4 participants</span></p></div>
+<div class="do-chat-body"><p class="do-stamp">FRIDAY</p><div class="do-row do-row--in"><p class="do-bubble"><span class="do-sender do-sender--1">Nina</span>Who's bringing snacks?</p></div><div class="do-row do-row--in"><p class="do-bubble"><span class="do-sender do-sender--2">Theo</span>I can bring crisps.</p></div><div class="do-row do-row--in"><p class="do-bubble"><span class="do-sender do-sender--3">Maya</span>That is not a snack plan.</p></div><div class="do-row do-row--out"><p class="do-bubble">I'll bring actual food.</p></div></div>
+</div></article>
+<article class="demo"><h3>Social direct message</h3><div class="do-ui do-chat do-chat--dm">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">R</span><span class="do-chat-name">rowan.jpg</span><span class="do-chat-status">Active now</span></p></div>
+<div class="do-chat-body"><p class="do-stamp">11:47 PM</p><div class="do-row do-row--in"><p class="do-bubble">You shouldn't have come back.</p></div><div class="do-row do-row--out"><p class="do-bubble">You say that every time.</p></div><div class="do-row do-row--in"><p class="do-bubble">And you never listen.</p></div><div class="do-row do-row--out"><p class="do-bubble">I listen. I just don't obey.</p></div><div class="do-row do-row--in"><p class="do-bubble do-bubble--deleted">This message was deleted.</p></div><p class="do-composer">Message...</p></div>
+</div></article>
+<article class="demo"><h3>Typing, reply &amp; reactions</h3><div class="do-ui do-chat do-chat--wa">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">S</span><span class="do-chat-name">Sam</span><span class="do-chat-status">online</span></p></div>
+<div class="do-chat-body"><div class="do-row do-row--in"><p class="do-bubble"><span class="do-reply">You: I'll be there in ten.</span>Take your time. It's raining.</p><p class="do-react"><span class="do-react-chip">❤️ 1</span></p></div><div class="do-row do-row--out"><p class="do-bubble">I'm already outside.</p></div><div class="do-row do-row--in"><p class="do-bubble do-bubble--typing"><span class="do-dot"></span><span class="do-dot do-dot--2"></span><span class="do-dot do-dot--3"></span></p></div></div>
+</div></article>
+<article class="demo"><h3>Voice message &amp; attachment</h3><div class="do-ui do-chat do-chat--wa">
+<div class="do-chat-head"><p class="do-chat-who"><span class="do-avatar">M</span><span class="do-chat-name">Mum</span><span class="do-chat-status">WhatsApp</span></p></div>
+<div class="do-chat-body"><div class="do-row do-row--in"><p class="do-bubble"><span class="do-play">▶</span><span class="do-wave"><i class="do-bar do-bar--2"></i><i class="do-bar do-bar--4"></i><i class="do-bar do-bar--3"></i><i class="do-bar do-bar--5"></i><i class="do-bar do-bar--2"></i><i class="do-bar do-bar--3"></i><i class="do-bar do-bar--1"></i></span><span class="do-duration">0:18</span></p></div><div class="do-row do-row--out"><div class="do-bubble"><div class="do-preview"><div class="do-image">▧<br/>PHOTO</div><p class="do-preview-title">IMG_2048.jpg</p><p class="do-preview-sub">Image · 2.4 MB</p></div></div></div></div>
+</div></article>
+<article class="demo"><h3>Email</h3><div class="do-ui do-email">
+<div class="do-email-head"><p class="do-email-subject">Re: Thursday evening</p><p class="do-email-line"><span class="do-email-key">From</span> Daniel Price</p><p class="do-email-line"><span class="do-email-key">To</span> Morgan Ellis</p><p class="do-email-line"><span class="do-email-key">Date</span> 14 October, 08:42</p></div>
+<div class="do-email-body"><p>Hi Morgan,</p><p>I've attached the documents you asked for. There is one thing I'd rather discuss in person, if you have time this week.</p><p>Let me know what works.</p><p class="do-email-sig">Daniel<br/>Sent from my laptop</p></div>
+<details class="do-thread-item"><summary>Earlier message · 13 October</summary><div class="do-email-body"><p>Could you send the updated version before Thursday?</p></div></details>
+<div class="do-attach"><p class="do-attach-item"><span class="do-file-type">PDF</span>contract-final.pdf <span class="do-file-size">248 KB</span></p><p class="do-attach-item"><span class="do-file-type">DOC</span>notes.docx <span class="do-file-size">36 KB</span></p></div>
+</div></article>
+<article class="demo"><h3>Formal letter</h3><div class="do-ui do-formal">
+<p class="do-formal-head">THE OFFICE OF THE REGISTRAR</p><p class="do-formal-address">14 October 2026<br/>Private &amp; Confidential</p><p>Dear Mr. Ellis,</p><p>We are writing to confirm receipt of your correspondence dated 9 October. The matter has been referred to the appropriate department for review.</p><p>We will contact you once the review has been completed.</p><p>Yours sincerely,</p><p class="do-formal-sign">A. Whitmore<br/>Registrar</p>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="phone">
+<p class="section-index">04 / THE DEVICE</p><h2>Phone interfaces &amp; calls</h2>
+<p class="section-intro">A phone can become a complete narrative stage: lock screen, app grid, notification stack and incoming call.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Lock screen</h3><div class="do-ui do-phone"><div class="do-screen do-screen--dusk">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right"><span class="do-signal"><i class="do-sig do-sig--1"></i><i class="do-sig do-sig--2"></i><i class="do-sig do-sig--3"></i><i class="do-sig do-sig--4"></i></span> Wi-Fi <span class="do-batt"><i class="do-batt-fill"></i></span></span></p>
+<p class="do-lock-date">Tuesday, October 14</p><p class="do-lock-clock">9:41</p>
+<p class="do-lock-hint">Swipe up to unlock</p><p class="do-home-bar"></p>
+</div></div></article>
+<article class="demo"><h3>Home screen</h3><div class="do-ui do-phone"><div class="do-screen do-screen--bramble">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right">▮▮▮ ▰</span></p><p class="do-lock-date">Tuesday, October 14</p><p class="do-lock-clock">9:41</p>
+<div class="do-widget"><strong>Good evening</strong><br/>It's a quiet night. Take a breath.</div>
+<div class="do-apps"><p class="do-app-row"><span class="do-app"><i class="do-app-icon">✉<b class="do-badge">2</b></i><span class="do-app-name">Mail</span></span><span class="do-app"><i class="do-app-icon do-app-icon--blue">◉</i><span class="do-app-name">Photos</span></span><span class="do-app"><i class="do-app-icon do-app-icon--teal">☎</i><span class="do-app-name">Phone</span></span><span class="do-app"><i class="do-app-icon do-app-icon--plum">♫</i><span class="do-app-name">Music</span></span></p>
+<p class="do-app-row"><span class="do-app"><i class="do-app-icon do-app-icon--pale">▣</i><span class="do-app-name">Calendar</span></span><span class="do-app"><i class="do-app-icon">✉</i><span class="do-app-name">Messages</span></span><span class="do-app"><i class="do-app-icon do-app-icon--blue">⌕</i><span class="do-app-name">Browser</span></span><span class="do-app"><i class="do-app-icon do-app-icon--teal">⚙</i><span class="do-app-name">Settings</span></span></p></div>
+<div class="do-dock"><p class="do-app-row"><span class="do-app"><i class="do-app-icon do-app-icon--teal">☎</i></span><span class="do-app"><i class="do-app-icon do-app-icon--pale">✉</i></span><span class="do-app"><i class="do-app-icon do-app-icon--blue">◎</i></span><span class="do-app"><i class="do-app-icon do-app-icon--plum">♫</i></span></p></div><p class="do-home-bar"></p>
+</div></div></article>
+<article class="demo"><h3>Notification stack</h3><div class="do-ui do-phone"><div class="do-screen do-screen--dusk">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right">▮▮▮ ▰</span></p><p class="do-notif-heading">Notification Centre</p>
+<div class="do-notif"><p class="do-notif-top"><i class="do-notif-mark"></i>MESSAGES <span class="do-notif-time">now</span></p><p class="do-notif-title">Leon</p><p class="do-notif-text">Are you awake? I need to talk to you.</p></div>
+<div class="do-notif"><p class="do-notif-top"><i class="do-notif-mark do-notif-mark--blue"></i>MAIL <span class="do-notif-time">5m ago</span></p><p class="do-notif-title">New message</p><p class="do-notif-text">Your reservation has been confirmed.</p></div>
+<div class="do-notif"><p class="do-notif-top"><i class="do-notif-mark do-notif-mark--teal"></i>CALENDAR <span class="do-notif-time">1h ago</span></p><p class="do-notif-title">Appointment reminder</p><p class="do-notif-text">Meeting with Dr. Harris at 11:30 AM.</p></div><p class="do-home-bar"></p>
+</div></div></article>
+<article class="demo"><h3>Incoming call</h3><div class="do-ui do-phone"><div class="do-screen do-screen--bramble do-call">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right">▮▮▮ ▰</span></p><p class="do-call-state">Incoming call</p><p class="do-call-face">◉</p><p class="do-call-name">Leon</p><p class="do-call-sub">mobile</p>
+<p class="do-call-actions do-call-actions--low"><span class="do-btn do-btn--decline"><i class="do-btn-icon">✕</i><span class="do-btn-label">Decline</span></span><span class="do-btn do-btn--accept"><i class="do-btn-icon">✓</i><span class="do-btn-label">Accept</span></span></p><p class="do-home-bar"></p>
+</div></div></article>
+<article class="demo"><h3>Missed call</h3><div class="do-ui do-phone"><div class="do-screen do-screen--dusk do-call do-call--missed">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right">▮▮▮ ▰</span></p><p class="do-call-state">Missed call</p><p class="do-call-face">◉</p><p class="do-call-name">Unknown Number</p><p class="do-call-sub">2 attempts</p><p class="do-call-actions"><span class="do-btn"><i class="do-btn-icon">✉</i><span class="do-btn-label">Message</span></span><span class="do-btn"><i class="do-btn-icon">☎</i><span class="do-btn-label">Call back</span></span></p><p class="do-home-bar"></p>
+</div></div></article>
+<article class="demo"><h3>Call history</h3><div class="do-ui do-calllog"><p class="do-log-title">Recents</p><p class="do-log-row">Leon Price <span class="do-log-time">9:41 PM</span><span class="do-log-kind">Incoming · 12 min</span></p><p class="do-log-row do-log-row--missed">Unknown Number <span class="do-log-time">8:16 PM</span><span class="do-log-kind">Missed call</span></p><p class="do-log-row">Mum <span class="do-log-time">Yesterday</span><span class="do-log-kind">Outgoing · 4 min</span></p></div></article>
+<article class="demo"><h3>Video call</h3><div class="do-ui do-phone"><div class="do-screen">
+<p class="do-status"><span class="do-status-time">9:41</span><span class="do-status-right">▮▮▮ ▰</span></p><div class="do-video-main"><div class="do-video-self">You</div><p class="do-video-scene">A dimly lit room, rain against the window.</p><p class="do-video-name">Leon</p></div><p class="do-call-actions"><span class="do-btn"><i class="do-btn-icon">◉</i><span class="do-btn-label">Mute</span></span><span class="do-btn"><i class="do-btn-icon">▣</i><span class="do-btn-label">Camera</span></span><span class="do-btn do-btn--decline"><i class="do-btn-icon">✕</i><span class="do-btn-label">End</span></span></p><p class="do-home-bar"></p>
+</div></div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="social">
+<p class="section-index">05 / THE PUBLIC SELF</p><h2>Social media</h2>
+<p class="section-intro">Posts, comments, story rings and full-screen story cards for contemporary narrative inserts.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Social post &amp; comments</h3><div class="do-ui do-post">
+<p class="do-post-head"><span class="do-avatar">M</span><span class="do-post-name">Morgan Ellis</span><span class="do-post-handle">@morganellis · 2h</span></p>
+<p class="do-post-text">Some places keep a version of you that no longer exists. Went back today. <span class="do-tag">#oldcity #memories</span></p>
+<p class="do-post-stats"><span class="do-stat">♡ 248</span><span class="do-stat">↻ 32</span><span class="do-stat">▢ 18</span></p>
+<div class="do-comments"><p class="do-comment"><span class="do-comment-name">j.price</span> You didn't tell me you went.</p><p class="do-comment do-comment--reply"><span class="do-comment-name">morganellis</span> I wasn't sure I would.</p><p class="do-comment"><span class="do-comment-name">nina.jpg</span> This is beautiful.</p></div>
+</div></article>
+<article class="demo"><h3>Story tray</h3><div class="do-ui do-stories">
+<p class="do-story-row"><span class="do-story-pick"><i class="do-ring"><i class="do-avatar">+</i></i><span class="do-story-label">Your story</span></span><span class="do-story-pick"><i class="do-ring"><i class="do-avatar">J</i></i><span class="do-story-label">James</span></span><span class="do-story-pick"><i class="do-ring do-ring--seen"><i class="do-avatar">N</i></i><span class="do-story-label">Nina</span></span><span class="do-story-pick"><i class="do-ring"><i class="do-avatar">L</i></i><span class="do-story-label">Leon</span></span></p>
+</div></article>
+<article class="demo"><h3>Full-screen story</h3><div class="do-ui do-story">
+<p class="do-story-progress"><i class="do-seg do-seg--on"></i><i class="do-seg do-seg--on"></i><i class="do-seg"></i></p><p class="do-story-by">◉ Nina · 18m</p><p class="do-story-text">Some nights are made for getting lost.</p><p class="do-story-reply">Send message</p>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="web">
+<p class="section-index">06 / THE DIGITAL TRAIL</p><h2>Browser, map &amp; calendar</h2>
+<p class="section-intro">Useful for showing searches, location clues, plans, reminders and system prompts inside a story.</p>
+<div class="demo-grid">
+<article class="demo"><h3>News headline · mobile feed</h3>
+<div class="do-book do-book--open">
+<p>Sky scrolled through the news on his phone.</p>
+<p>A headline stopped him.</p>
+<div class="do-news-flash">
+<p class="do-news-flash-brand">The Plaza Chronicle · Society</p>
+<p class="do-news-flash-kicker">Exclusive · Matching ceremony</p>
+<h3 class="do-news-flash-headline">Grand matching ceremony at the Plaza: thirty omegas find partners.</h3>
+<p class="do-news-flash-meta">Society desk · 12 October · 4 min read</p>
+<div class="do-news-flash-photo">Photograph · The Plaza ballroom</div>
+<p class="do-news-flash-caption">A ballroom hung with white orchids. Rows of men in black tie stood around a raised platform. On it, a young omega stood in an ivory suit, hands clasped, face pale under the lights. A collar circled the omega's throat. The stones threw white sparks across the camera lens.</p>
+<p class="do-news-flash-deck">The caption called it <em>a triumph of compatibility.</em></p>
+</div>
+</div>
+</article>
+<article class="demo"><h3>Browser search results</h3><div class="do-ui do-browser">
+<div class="do-browser-bar"><p class="do-url">⌕   old theatre fire 1998</p></div><p class="do-tabs"><span class="do-tab do-tab--on">All</span><span class="do-tab">Images</span><span class="do-tab">News</span><span class="do-tab">Maps</span></p>
+<div class="do-results"><div class="do-result"><p class="do-result-site">archive.cityrecords.example</p><p class="do-result-title">The Regent Theatre: incident report, 1998</p><p class="do-result-text">A brief history of the building and the events that led to its closure.</p></div><div class="do-result"><p class="do-result-site">localhistory.example</p><p class="do-result-title">Remembering the old Regent</p><p class="do-result-text">Photographs, newspaper clippings and witness accounts.</p></div></div>
+<p class="do-history-day">Recent history</p><p class="do-history-row">old theatre fire 1998 <span class="do-float-right">9:32 PM</span></p><p class="do-history-row">Regent Theatre address <span class="do-float-right">9:28 PM</span></p>
+</div></article>
+<article class="demo"><h3>Map card</h3><div class="do-ui do-map">
+<div class="do-map-canvas"><i class="do-park"></i><i class="do-water"></i><i class="do-road-h"></i><i class="do-road-v"></i><i class="do-pin"></i></div>
+<div class="do-map-info"><p class="do-map-title">The old boathouse</p><p class="do-map-sub">Riverside Road · 12 min walk</p></div><p class="do-map-action">↗ Directions</p>
+</div></article>
+<article class="demo"><h3>Calendar event</h3><div class="do-ui do-event">
+<p class="do-event-date"><span class="do-event-day">14</span>OCT</p><div class="do-event-detail"><p class="do-event-title">Dinner with Leon</p><p class="do-event-meta">Tuesday · 7:30 PM</p><p class="do-event-meta">The little restaurant by the station</p></div>
+</div></article>
+<article class="demo"><h3>System alert</h3><div class="do-ui do-alert">
+<p class="do-alert-title">Delete this conversation?</p><p class="do-alert-text">This action cannot be undone. The conversation will be removed from this device.</p><p class="do-alert-actions"><span class="do-choice">Cancel</span><span class="do-choice do-choice--danger">Delete</span></p>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="documents">
+<p class="section-index">07 / OFFICIAL RECORDS</p><h2>Reports, case files &amp; contracts</h2>
+<p class="section-intro">Structured documents add evidence, bureaucracy, stakes and world-building details.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Report / case file</h3><div class="do-ui do-doc">
+<p class="do-doc-title">INCIDENT REPORT · 00481</p><p class="do-stampmark">CONFIDENTIAL</p>
+<table class="do-fields"><tr><th>Reference</th><td>00481-B</td></tr><tr><th>Filed</th><td>14 October 2026</td></tr><tr><th>Location</th><td>Westbridge House</td></tr><tr><th>Officer</th><td>J. Mercer</td></tr></table>
+<p class="do-doc-heading">SUMMARY</p><p>At approximately 22:15, the reporting party contacted the desk to request a welfare check. No forced entry was observed.</p>
+<p class="do-doc-heading">NOTES</p><p>Further statements pending. <span class="do-redact">withheld name</span> was present at the scene.</p>
+</div></article>
+<article class="demo"><h3>Case folder</h3><div class="do-ui do-case"><p class="do-tab-label">CASE 09 / ELLIS</p><div class="do-folder"><div class="do-doc"><p class="do-doc-title">EVIDENCE SUMMARY</p><p>Three photographs recovered from the property.</p><p>One handwritten note, undated.</p><p>Interview scheduled for Friday.</p></div></div></div></article>
+<article class="demo"><h3>Contract</h3><div class="do-ui do-doc do-contract">
+<p class="do-doc-title">AGREEMENT OF CONFIDENTIALITY</p><p>This agreement is entered into by and between the undersigned parties.</p><p class="do-doc-heading">TERMS</p><ol><li>The receiving party shall not disclose confidential information to any third party.</li><li>All documents remain the property of the issuing party.</li><li>This agreement shall remain in effect for a period of two years.</li></ol><p class="do-doc-heading">SIGNATURES</p><p class="do-sign-row"><span class="do-sign">First party</span><span class="do-sign">Second party</span></p>
+</div></article>
+<article class="demo"><h3>Official document</h3><div class="do-ui do-doc do-official">
+<p class="do-seal">W H</p><p class="do-doc-title">CERTIFICATE OF RECORD</p><p class="do-center">This document certifies that the record listed below has been entered into the official register.</p><table class="do-fields"><tr><th>Name</th><td>Alexander Morgan</td></tr><tr><th>Record No.</th><td>WH-1998-014</td></tr><tr><th>Date</th><td>14 October 1998</td></tr></table><p class="do-center">Issued by the Registrar</p>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="business-cards">
+<p class="section-index">08 / IDENTITY &amp; CONTACT</p><h2>Business cards</h2>
+<p class="section-intro">Professional identity, introductions and contact details. Use these as a character's business card, a company card, or a small clue found in a wallet.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Classic · Front</h3><div class="do-ui do-business-card do-business-card--front">
+<p class="do-business-topline">Bramble &amp; Ink Studio</p>
+<div class="do-business-brandrow"><span class="do-business-mark">BI</span><span class="do-business-identity"><span class="do-business-name">Morgan Ellis</span><br/><span class="do-business-role">Editorial Director</span></span></div>
+<p class="do-business-tagline">Words, stories &amp; thoughtful details.</p>
+</div></article>
+<article class="demo"><h3>Classic · Reverse</h3><div class="do-ui do-business-card do-business-card--back">
+<p class="do-business-topline">Get in touch</p><p class="do-business-back-name">Morgan Ellis</p><div class="do-business-rule"></div>
+<p class="do-business-contact"><strong>Email</strong> morgan@bramble.example</p>
+<p class="do-business-contact"><strong>Phone</strong> +44 20 7946 0182</p>
+<p class="do-business-contact"><strong>Web</strong> brambleandink.example</p>
+<p class="do-business-footer">London · Est. 2018</p>
+</div></article>
+<article class="demo"><h3>Minimal personal card</h3><div class="do-ui do-business-card do-business-card--minimal">
+<p class="do-business-topline">Independent consultant</p><p class="do-business-name">Nina Laurent</p><p class="do-business-role">Translator · Researcher · Writer</p>
+<div class="do-business-rule"></div><p class="do-business-contact"><strong>Email</strong> nina@laurent.example</p><p class="do-business-contact"><strong>Web</strong> ninalaurent.example</p>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="tickets">
+<p class="section-index">09 / TRANSACTIONS &amp; TRAVEL</p><h2>Receipts, invoices &amp; tickets</h2>
+<p class="section-intro">Small objects with useful story information: where someone went, what they bought and when they left.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Store receipt</h3><div class="do-ui do-till">
+<p class="do-shop">THE CORNER SHOP</p><p>18 Market Street</p><p>14/10/2026 · 18:42</p><p>--------------------------</p>
+<table><tr><td>Tea</td><td class="do-amount">£2.40</td></tr><tr><td>Milk</td><td class="do-amount">£1.35</td></tr><tr><td>Notebook</td><td class="do-amount">£3.50</td></tr><tr class="do-total"><td>TOTAL</td><td class="do-amount">£7.25</td></tr></table><p>Card · Approved</p><p>Thank you. Come again.</p>
+</div></article>
+<article class="demo"><h3>Invoice</h3><div class="do-ui do-invoice">
+<p class="do-invoice-title">INVOICE</p><p><strong>From:</strong> Westbridge Repairs</p><p><strong>Invoice:</strong> WR-2026-104</p><p><strong>Due:</strong> 28 October 2026</p>
+<table><tr><th>Description</th><th class="do-amount">Amount</th></tr><tr><td>Replacement lock</td><td class="do-amount">£45.00</td></tr><tr><td>Labour</td><td class="do-amount">£60.00</td></tr><tr class="do-total"><td>Total</td><td class="do-amount">£105.00</td></tr></table>
+</div></article>
+<article class="demo"><h3>Event ticket</h3><div class="do-ui do-ticket">
+<div class="do-ticket-main"><p class="do-ticket-title">THE WINTER GARDEN</p><p>One admission · Evening performance</p><p><strong>Friday, 21 November</strong></p><p>Doors 7:00 PM · Starts 7:30 PM</p></div><div class="do-ticket-stub"><p>SEAT</p><p class="do-ticket-big">B12</p><p>ADMIT ONE</p></div>
+</div></article>
+<article class="demo"><h3>Boarding pass</h3><div class="do-ui do-pass">
+<p class="do-pass-head">NORTH AIR <span class="do-pass-class">ECONOMY</span></p><p class="do-route"><span class="do-port">LHR<span class="do-port-name">LONDON</span></span><span class="do-route-mid">✈ →</span><span class="do-port">EDI<span class="do-port-name">EDINBURGH</span></span></p>
+<p class="do-pass-grid"><span class="do-cell">08:20<span class="do-label">Departure</span></span><span class="do-cell">09:45<span class="do-label">Arrival</span></span><span class="do-cell">21 NOV<span class="do-label">Date</span></span></p>
+<p class="do-pass-grid"><span class="do-cell">14A<span class="do-label">Seat</span></span><span class="do-cell">GATE 6<span class="do-label">Gate</span></span><span class="do-cell">NA 204<span class="do-label">Flight</span></span></p><div class="do-barcode"></div>
+</div></article>
+</div>
+</section>
+
+<section class="showcase-section" id="archive">
+<p class="section-index">09 / RECORDED VOICES</p><h2>Audio, transcripts &amp; digital archive</h2>
+<p class="section-intro">Evidence and memory in recorded form: a voicemail, a transcript, a recovered digital record.</p>
+<div class="demo-grid">
+<article class="demo"><h3>Voice note card</h3><div class="do-ui do-voicecard">
+<p class="do-voice-title">Voice message from Alex</p><p class="do-voice-meta">Received 11:42 PM · 0:18</p><p><span class="do-play">▶</span><span class="do-wave"><i class="do-bar do-bar--2"></i><i class="do-bar do-bar--4"></i><i class="do-bar do-bar--3"></i><i class="do-bar do-bar--5"></i><i class="do-bar do-bar--1"></i><i class="do-bar do-bar--3"></i></span><span class="do-duration">0:18</span></p><p class="do-voice-text">Transcript: “I'm outside. Please, just open the door.”</p>
+</div></article>
+<article class="demo"><h3>Transcript</h3><div class="do-ui do-transcript">
+<p class="do-transcript-title">RECORDED INTERVIEW · ROOM 3</p><p class="do-turn"><span class="do-timecode">00:00:14</span><span class="do-speaker">INTERVIEWER:</span> State your name for the record.</p><p class="do-turn"><span class="do-timecode">00:00:19</span><span class="do-speaker">SUBJECT:</span> You already know my name.</p><p class="do-turn do-turn--note"><span class="do-timecode">00:00:23</span>[Pause: 4 seconds]</p><p class="do-turn"><span class="do-timecode">00:00:27</span><span class="do-speaker">INTERVIEWER:</span> I need you to say it anyway.</p>
+</div></article>
+<article class="demo"><h3>Digital archive</h3><div class="do-ui do-archive">
+<p class="do-archive-title">RECOVERED DEVICE · ARCHIVE INDEX</p><table><tr><th>File</th><th>Timestamp</th><th>Status</th></tr><tr><td>IMG_0081.jpg</td><td>21:04:11</td><td>Recovered</td></tr><tr><td>voice_03.m4a</td><td>21:17:42</td><td>Partial</td></tr><tr><td>draft.txt</td><td>22:01:09</td><td>Encrypted</td></tr></table><p class="do-flag">WARNING: CONTENT MAY BE INCOMPLETE</p>
+</div></article>
+</div>
+</section>
+</section>
+
+<section class="afterword">
+<div class="module">
+<h3 class="heading">End Notes</h3>
+<div class="userstuff"><p>Thank you for reading. This expanded preview retains the original ABOverse palette and adds reusable reader-communication and narrative components.</p></div>
+</div>
+</section>
+</div>
 </body>
 </html>
