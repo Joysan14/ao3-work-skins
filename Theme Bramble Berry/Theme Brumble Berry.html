@@ -5515,6 +5515,241 @@ body {
   }
 }
 
+
+
+/* ================================================================
+   OVERHEARD CONVERSATIONS & GOSSIP
+   20 / Whisper networks, corridor talk and overheard exchanges
+   ================================================================ */
+
+#workskin .do-overheard {
+  box-sizing: border-box;
+  max-width: 38em;
+  margin: 1.5em auto;
+  padding: 1.05em 1.2em 1.15em;
+  background: #F4F0F8;
+  border: 1px solid #D6CBE2;
+  border-left: 4px solid #62436F;
+  color: #29243A;
+  font-size: .91em;
+  line-height: 1.55;
+  box-shadow: 0 4px 14px rgba(36,32,74,.08);
+}
+
+#workskin .do-overheard-kicker {
+  display: block;
+  margin: 0 0 .7em;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .68em;
+  font-weight: bold;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#workskin .do-overheard-line {
+  margin: .45em 0;
+  text-indent: 0;
+}
+
+#workskin .do-overheard-speaker {
+  color: #49345F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .78em;
+  font-weight: bold;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+#workskin .do-overheard-text {
+  font-style: italic;
+}
+
+#workskin .do-overheard-aside {
+  display: block;
+  margin: .8em 0 0;
+  padding-top: .6em;
+  border-top: 1px dotted #B9A7D0;
+  color: #655D78;
+  font-size: .83em;
+  font-style: italic;
+  text-align: right;
+}
+
+
+
+/* Narrative-style overheard dialogue: for prose passages, not chat bubbles */
+#workskin .do-overheard-prose {
+  box-sizing: border-box;
+  max-width: 42em;
+  margin: 1.6em auto;
+  padding: 1.05em 1.35em 1.15em;
+  background: #FAF7FC;
+  border: 1px solid #D6CBE2;
+  border-left: 4px solid #A64D78;
+  color: #29243A;
+  font-family: Georgia, Palatino, "Palatino Linotype", serif;
+  font-size: .98em;
+  line-height: 1.7;
+  box-shadow: 0 5px 16px rgba(36,32,74,.08);
+}
+#workskin .do-overheard-prose-kicker {
+  display: block;
+  margin: 0 0 .9em;
+  padding-bottom: .55em;
+  border-bottom: 1px solid #E8BFD0;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .66em;
+  font-weight: bold;
+  letter-spacing: .17em;
+  text-align: center;
+  text-transform: uppercase;
+}
+#workskin .do-overheard-prose p {
+  margin: .72em 0;
+  padding-left: .85em;
+  border-left: 2px solid #E8BFD0;
+  text-indent: 0;
+}
+#workskin .do-overheard-prose p.do-overheard-narration {
+  margin: .95em 0;
+  padding: .15em 0 .15em .85em;
+  border-left: 2px dotted #B9A7D0;
+  color: #655D78;
+  font-style: italic;
+}
+#workskin .do-overheard-prose p.do-overheard-last {
+  margin-bottom: 0;
+}
+#workskin .do-overheard-prose--bare {
+  background: transparent;
+  border: 0;
+  border-left: 2px solid #B9A7D0;
+  box-shadow: none;
+  padding: .2em 0 .2em 1.1em;
+}
+#workskin .do-overheard-prose--bare p {
+  border-left: 0;
+  padding-left: 0;
+}
+@media screen and (max-width: 600px) {
+  #workskin .do-overheard-prose { margin: 1.2em .1em; padding: .9em 1em; }
+}
+
+/* Gossip-column / society-page treatment */
+#workskin .do-gossip-column {
+  box-sizing: border-box;
+  max-width: 38em;
+  margin: 1.6em auto;
+  padding: 1.2em 1.25em;
+  background: #FAF7FC;
+  border: 1px solid #B9A7D0;
+  border-top: 4px double #62436F;
+  border-bottom: 4px double #62436F;
+  color: #29243A;
+  font-family: Georgia, Palatino, "Palatino Linotype", serif;
+}
+
+#workskin .do-gossip-masthead {
+  display: block;
+  margin: 0 0 .2em;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .68em;
+  font-weight: bold;
+  letter-spacing: .2em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#workskin .do-gossip-title {
+  display: block;
+  margin: .15em 0 .65em;
+  color: #24204A;
+  font-size: 1.45em;
+  font-style: italic;
+  line-height: 1.2;
+  text-align: center;
+}
+
+#workskin .do-gossip-rule {
+  display: block;
+  margin: .75em auto;
+  border: 0;
+  border-top: 1px solid #D6CBE2;
+}
+
+#workskin .do-gossip-item {
+  margin: .75em 0;
+  padding-left: .85em;
+  border-left: 2px solid #E8BFD0;
+  text-indent: 0;
+}
+
+#workskin .do-gossip-source {
+  color: #655D78;
+  font-size: .78em;
+  font-style: italic;
+}
+
+/* Several voices passing a rumour between them */
+#workskin .do-whisper-chain {
+  max-width: 34em;
+  margin: 1.5em auto;
+  padding: .2em 0;
+}
+
+#workskin .do-whisper-entry {
+  box-sizing: border-box;
+  width: 88%;
+  margin: .7em 0;
+  padding: .7em .95em;
+  background: #F4F0F8;
+  border: 1px solid #D6CBE2;
+  border-radius: .8em .8em .8em .15em;
+  color: #29243A;
+  font-size: .88em;
+  line-height: 1.5;
+}
+
+#workskin .do-whisper-entry:nth-child(even) {
+  margin-left: 12%;
+  background: #FCEFF4;
+  border-color: #E8BFD0;
+  border-radius: .8em .8em .15em .8em;
+}
+
+#workskin .do-whisper-from {
+  display: block;
+  margin-bottom: .2em;
+  color: #62436F;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .7em;
+  font-weight: bold;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#workskin .do-whisper-entry p { margin: 0; text-indent: 0; }
+
+#workskin .do-rumour-redacted {
+  padding: 0 .18em;
+  background: #29243A;
+  color: #29243A;
+  border-radius: 2px;
+  user-select: none;
+}
+
+@media screen and (max-width: 600px) {
+  #workskin .do-overheard,
+  #workskin .do-gossip-column { margin: 1.2em .1em; padding: .9em; }
+  #workskin .do-whisper-entry { width: 94%; }
+  #workskin .do-whisper-entry:nth-child(even) { margin-left: 6%; }
+}
+
 </style>
 </head>
 <body>
@@ -5640,6 +5875,79 @@ body {
     </article>
   </div>
   <p class="preview-caption">Use only the elements you need. For sensitive material, keep warnings clear and specific, and retain AO3's native archive warnings and tags where applicable.</p>
+</section>
+      <section class="showcase-section" id="overheard-gossip">
+  <p class="section-index">01 / THE WHISPER NETWORK</p>
+  <h2>Overheard conversations &amp; gossip</h2>
+  <p class="section-intro">A collection of overheard remarks, corridor whispers, society-page gossip and rumours passed from one person to another. Use these when the reader should feel as though they have caught only part of a conversation.</p>
+  <div class="demo-grid">
+    <article class="demo"><h3>Overheard in passing</h3>
+      <div class="do-overheard">
+        <span class="do-overheard-kicker">Overheard · West corridor · 8:42 a.m.</span>
+        <p class="do-overheard-line"><span class="do-overheard-speaker">Voice one:</span> <span class="do-overheard-text">“I heard he was seen leaving her apartment.”</span></p>
+        <p class="do-overheard-line"><span class="do-overheard-speaker">Voice two:</span> <span class="do-overheard-text">“At that hour? That's hardly innocent.”</span></p>
+        <p class="do-overheard-line"><span class="do-overheard-speaker">Voice one:</span> <span class="do-overheard-text">“You didn't hear it from me.”</span></p>
+        <span class="do-overheard-aside">The conversation stopped when the door opened.</span>
+      </div>
+    </article>
+    <article class="demo"><h3>Overheard dialogue in narrative prose</h3>
+      <p class="demo-description">Use this when the gossip is embedded in a scene, with ordinary quoted dialogue and brief narration between remarks. This is the prose treatment shown in the example.</p>
+      <div class="do-overheard-prose">
+        <span class="do-overheard-prose-kicker">Overheard · Outside the changing rooms</span>
+        <p>“Just arm wrestling?” Pat scoffed. “With an alpha? In front of everyone?” He lowered his voice.</p>
+        <p>“Listen, my cousin dated an alpha once. When things went south, the whole pack made her life hell until she had to move cities.”</p>
+        <p class="do-overheard-narration">Sky let the warning settle between them.</p>
+        <p>“I appreciate the concern,” Sky said.</p>
+        <p>“But it's done. Drop it.”</p>
+        <p class="do-overheard-narration">They didn't.</p>
+        <p>“Did you see how he didn't even flinch?”</p>
+        <p>“Maybe he's on those new enhancement drugs...”</p>
+        <p class="do-overheard-last">“No beta should be that strong...”</p>
+      </div>
+      <details class="code-details"><summary>Show AO3 HTML snippet</summary><pre><code>&lt;div class="do-overheard-prose"&gt;
+  &lt;span class="do-overheard-prose-kicker"&gt;Overheard · Outside the changing rooms&lt;/span&gt;
+  &lt;p&gt;“Just arm wrestling?” Pat scoffed. “With an alpha? In front of everyone?” He lowered his voice.&lt;/p&gt;
+  &lt;p&gt;“Listen, my cousin dated an alpha once. When things went south, the whole pack made her life hell until she had to move cities.”&lt;/p&gt;
+  &lt;p class="do-overheard-narration"&gt;Sky let the warning settle between them.&lt;/p&gt;
+  &lt;p&gt;“I appreciate the concern,” Sky said.&lt;/p&gt;
+  &lt;p&gt;“But it's done. Drop it.”&lt;/p&gt;
+  &lt;p class="do-overheard-narration"&gt;They didn't.&lt;/p&gt;
+  &lt;p&gt;“Did you see how he didn't even flinch?”&lt;/p&gt;
+  &lt;p&gt;“Maybe he's on those new enhancement drugs...”&lt;/p&gt;
+  &lt;p&gt;“No beta should be that strong...”&lt;/p&gt;
+&lt;/div&gt;</code></pre></details>
+    </article>
+    <article class="demo"><h3>Society-page gossip</h3>
+      <div class="do-gossip-column">
+        <span class="do-gossip-masthead">The Bramble Bulletin · Society &amp; Scandal</span>
+        <span class="do-gossip-title">A Most Interesting Arrival</span>
+        <hr class="do-gossip-rule">
+        <p class="do-gossip-item">Our favourite golden boy was seen arriving alone, though he apparently did not leave alone.</p>
+        <p class="do-gossip-item">A source close to the family insists that the engagement is “perfectly fine.” Which, as everyone knows, means it is anything but.</p>
+        <p class="do-gossip-item">Names are being withheld. For now.</p>
+        <span class="do-gossip-source">Anonymous notes, collected over afternoon tea</span>
+      </div>
+    </article>
+    <article class="demo"><h3>Rumour passed along</h3>
+      <div class="do-whisper-chain">
+        <div class="do-whisper-entry"><span class="do-whisper-from">Mara · 10:14</span><p>Apparently, the headmaster called him into the office.</p></div>
+        <div class="do-whisper-entry"><span class="do-whisper-from">Iris · 10:16</span><p>For the scholarship? I thought that had already been settled.</p></div>
+        <div class="do-whisper-entry"><span class="do-whisper-from">Mara · 10:17</span><p>No. This was about <span class="do-rumour-redacted">someone</span> he was seen with.</p></div>
+        <div class="do-whisper-entry"><span class="do-whisper-from">Iris · 10:18</span><p>Well. That explains why everyone suddenly went quiet.</p></div>
+      </div>
+    </article>
+    <article class="demo"><h3>Fragments from a crowded room</h3>
+      <div class="do-overheard do-overheard--fragments">
+        <span class="do-overheard-kicker">Fragments · The winter reception</span>
+        <p class="do-overheard-line">“...not the first time, either.”</p>
+        <p class="do-overheard-line">“I thought they were barely speaking.”</p>
+        <p class="do-overheard-line">“They weren't. That's the interesting part.”</p>
+        <p class="do-overheard-line">“Look. They're dancing.”</p>
+        <span class="do-overheard-aside">A glass touched the table. Someone changed the subject.</span>
+      </div>
+    </article>
+  </div>
+  <p class="preview-caption">For AO3, copy the relevant element and replace the sample dialogue, locations, names and timestamps. The redaction span is decorative rather than a secure spoiler-hiding feature.</p>
 </section>
       <section class="showcase-section" id="literary">
   <p class="section-index">01 / THE WRITTEN PAGE</p><h2>Literary elements</h2>
