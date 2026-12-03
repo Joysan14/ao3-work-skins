@@ -8922,36 +8922,14 @@
   text-align: center;
 }
 
-/* Keep every phone mock-up compact and identically centered.
-   The simulated phone's internal status bars and messages retain
-   their interface-specific alignment. */
-#workskin .component-library .demo .do-ui,
-#workskin .component-library .demo .do-ui.do-phone {
+/* Component library layout */
+#workskin .component-library .demo .do-ui {
   display: block;
   width: 100%;
   max-width: 21em;
   margin: .5em auto;
   font-size: .86em;
   text-align: left;
-}
-
-#workskin .component-library .demo .do-screen {
-  min-height: 19em;
-  padding: .65em .8em .9em;
-}
-
-#workskin .component-library .demo .do-screen p.do-lock-date {
-  margin-top: 1em;
-  font-size: .9em;
-}
-
-#workskin .component-library .demo .do-screen p.do-lock-clock {
-  font-size: 3.1em;
-}
-
-#workskin .component-library .demo .do-screen p.do-lock-hint {
-  margin-top: 1em;
-  font-size: .76em;
 }
 
 #workskin .component-library .demo .do-chat,
@@ -8971,735 +8949,60 @@
 }
 
 @media screen and (max-width: 700px) {
-  #workskin .component-library {
+#workskin .component-library {
     width: 100%;
     max-width: 100%;
     margin: 1em auto;
     padding: 1em .65em;
   }
 
-  #workskin .component-library .showcase-section {
+#workskin .component-library .showcase-section {
     margin-top: 1.2em;
     padding-top: .9em;
   }
 
-  #workskin .component-library .demo-grid,
-  #workskin .component-library .demo {
+#workskin .component-library .demo-grid,
+#workskin .component-library .demo {
     width: 100%;
     max-width: 100%;
   }
 
-  #workskin .component-library .demo {
+#workskin .component-library .demo {
     margin: .7em auto;
     padding: .8em .65em;
   }
 
-  #workskin .component-library .preview-heading {
+#workskin .component-library .preview-heading {
     font-size: 1.18em;
   }
 
-  #workskin .component-library .showcase-section > h2 {
+#workskin .component-library .showcase-section > h2 {
     font-size: 1em;
   }
 
-  #workskin .component-library .demo .do-ui,
-  #workskin .component-library .demo .do-ui.do-phone {
+#workskin .component-library .demo .do-ui {
     width: 100%;
     max-width: 19em;
     font-size: .82em;
   }
-
-  #workskin .component-library .demo .do-screen {
-    min-height: 17em;
-  }
 }
 
 @media screen and (max-width: 380px) {
-  #workskin .component-library {
+#workskin .component-library {
     width: 100%;
     padding: .8em .45em;
   }
 
-  #workskin .component-library .demo {
+#workskin .component-library .demo {
     padding: .7em .5em;
   }
 
-  #workskin .component-library .demo .do-ui,
-  #workskin .component-library .demo .do-ui.do-phone {
+#workskin .component-library .demo .do-ui {
     max-width: 17.5em;
     font-size: .78em;
   }
 }
 
-
-/* ==========================================================
-   WARM COCOA: PORTRAIT SMARTPHONE FORMAT
-   Handset canvas ratio: 9:19.5 (approx. 0.462:1)
-   ========================================================== */
-
-#workskin #phone .do-ui.do-phone,
-#workskin #messages .do-ui.do-phone {
-  box-sizing: border-box;
-  display: block;
-  width: 14.5em;
-  height: 31.4em;
-  min-width: 0;
-  max-width: 100%;
-  margin: 1.15em auto;
-  padding: 0.34em;
-  border: 0.28em solid #21191A;
-  border-radius: 2em;
-  background: #21191A;
-  overflow: hidden;
-  box-shadow: 0 0.35em 1em rgba(35, 22, 20, 0.18);
-  font-size: 0.92em;
-  line-height: 1.35;
-}
-
-#workskin #phone .do-ui.do-phone > .do-screen,
-#workskin #messages .do-ui.do-phone > .do-screen {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-height: none;
-  margin: 0;
-  padding: 0.7em 0.65em 1.15em;
-  border-radius: 1.55em;
-  overflow: hidden;
-}
-
-#workskin #phone .do-ui.do-phone .do-status,
-#workskin #messages .do-ui.do-phone .do-status {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 0;
-  padding: 0.1em 0.15em 0.45em;
-  font-size: 0.68em;
-  line-height: 1.2;
-}
-
-#workskin #messages .do-ui.do-phone > .do-screen {
-  padding: 0.45em;
-  background: #F4E8D8;
-}
-
-#workskin #messages .do-ui.do-phone .do-chat,
-#workskin #messages .do-ui.do-phone .do-email {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 100%;
-  height: 100%;
-  min-height: 0;
-  margin: 0;
-  border-radius: 1.1em;
-  overflow: hidden;
-  font-size: 0.78em;
-  line-height: 1.3;
-}
-
-#workskin #messages .do-ui.do-phone .do-chat-head,
-#workskin #messages .do-ui.do-phone .do-email-head {
-  box-sizing: border-box;
-  padding: 0.65em 0.55em;
-  font-size: 0.95em;
-}
-
-#workskin #messages .do-ui.do-phone .do-chat-body,
-#workskin #messages .do-ui.do-phone .do-email-body {
-  box-sizing: border-box;
-  max-height: 100%;
-  padding: 0.55em;
-  overflow: hidden;
-}
-
-#workskin #messages .do-ui.do-phone .do-msg {
-  max-width: 84%;
-  margin: 0.45em 0;
-  padding: 0.5em 0.65em;
-  overflow-wrap: anywhere;
-  font-size: 0.96em;
-}
-
-#workskin #messages .do-ui.do-phone .do-email {
-  padding: 0.5em;
-  overflow-wrap: anywhere;
-}
-
-#workskin #phone .do-call-face {
-  box-sizing: border-box;
-  display: block;
-  width: 5.2em;
-  height: 5.2em;
-  margin: 2.6em auto 0.85em;
-  border: 0.16em solid rgba(255,255,255,0.72);
-  border-radius: 50%;
-  background: linear-gradient(145deg, #B87932, #7B3435 58%, #2B2020);
-  color: #F5EBDD;
-  font-family: Arial, sans-serif;
-  font-size: 2em;
-  font-weight: bold;
-  line-height: 5em;
-  text-align: center;
-  box-shadow: 0 0.2em 0.7em rgba(0,0,0,0.2);
-}
-
-#workskin #phone .do-call-state,
-#workskin #phone .do-call-name,
-#workskin #phone .do-call-sub {
-  text-align: center;
-}
-
-#workskin #phone .do-call-name {
-  margin: 0.35em 0 0.1em;
-  font-size: 1.35em;
-  line-height: 1.2;
-}
-
-#workskin #phone .do-call-sub {
-  margin: 0.2em 0;
-  font-size: 0.78em;
-}
-
-#workskin #phone .do-call-actions {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-margin: 2.5em 0 0;
-}
-
-#workskin #phone .do-call-actions--low {
-  margin-top: 2.8em;
-}
-
-#workskin #phone .do-video-main {
-  box-sizing: border-box;
-  height: 67%;
-  min-height: 0;
-  margin: 0.35em 0 0.5em;
-  overflow: hidden;
-}
-
-#workskin #phone .do-story {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-height: none;
-  margin: 0;
-  border-radius: 1.55em;
-  overflow: hidden;
-}
-
-#workskin #phone .do-story-text {
-  max-width: 90%;
-  margin-right: auto;
-  margin-left: auto;
-  overflow-wrap: anywhere;
-}
-
-@media screen and (max-width: 480px) {
-  #workskin #phone .do-ui.do-phone,
-  #workskin #messages .do-ui.do-phone {
-    width: 14.5em;
-    height: auto;
-    aspect-ratio: 9 / 19.5;
-    margin: 0.9em auto;
-    font-size: 0.88em;
-  }
-
-  #workskin #phone .do-ui.do-phone > .do-screen,
-  #workskin #messages .do-ui.do-phone > .do-screen {
-    height: 100%;
-  }
-}
-
-@media screen and (max-width: 360px) {
-  #workskin #phone .do-ui.do-phone,
-  #workskin #messages .do-ui.do-phone {
-    width: 13.5em;
-    font-size: 0.84em;
-  }
-}
-
-
-/* ================================================================
-   WARM COCOA — TRUE PORTRAIT SMARTPHONE SYSTEM
-   Screen proportion: 9:19.5 (width:height), up to 9:20.
-   Applied consistently to lock/home, notifications, calls, stories,
-   chats and email. The phone is a portrait handset, not a tablet.
-   ================================================================ */
-
-#workskin .do-phone,
-body .do-phone {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 14rem;
-  max-width: 100%;
-  aspect-ratio: 9 / 19.5;
-  height: auto;
-  min-height: 0;
-  margin: 1.25rem auto;
-  padding: 0.34rem;
-  overflow: hidden;
-  border: 0.28rem solid #21191A;
-  border-radius: 2rem;
-  background: #21191A;
-  box-shadow: 0 0.35rem 1rem rgba(35,22,20,.2);
-  font-size: 0.9rem;
-  line-height: 1.35;
-}
-
-#workskin .do-phone > .do-screen,
-body .do-phone > .do-screen {
-  box-sizing: border-box;
-  position: relative;
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-height: none;
-  margin: 0;
-  padding: 0.7rem 0.65rem 1.2rem;
-  overflow: hidden;
-  border-radius: 1.55rem;
-}
-
-#workskin .do-phone .do-status,
-body .do-phone .do-status {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-margin: 0;
-  padding: .12rem .18rem .45rem;
-  font-size: .68rem;
-  line-height: 1.2;
-}
-
-#workskin .do-phone .do-home-bar,
-body .do-phone .do-home-bar {
-  position: absolute;
-  bottom: .45rem;
-  left: 50%;
-  width: 32%;
-  height: .22rem;
-  margin: 0;
-  transform: translateX(-50%);
-  border-radius: 1rem;
-}
-
-/* Lock screen and home screen */
-#workskin .do-phone .do-lock-date,
-body .do-phone .do-lock-date {
-  margin: 1.5rem 0 .25rem;
-  font-size: .78rem;
-  text-align: center;
-}
-#workskin .do-phone .do-lock-clock,
-body .do-phone .do-lock-clock {
-  margin: 0;
-  font-size: 3.2rem;
-  line-height: 1.05;
-  text-align: center;
-}
-
-/* Call screens: centered contact identity and generous portrait spacing */
-#workskin .do-phone .do-call-state,
-#workskin .do-phone .do-call-name,
-#workskin .do-phone .do-call-sub,
-body .do-phone .do-call-state,
-body .do-phone .do-call-name,
-body .do-phone .do-call-sub {
-  text-align: center;
-}
-#workskin .do-phone .do-call-face,
-body .do-phone .do-call-face {
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 5.4rem;
-  height: 5.4rem;
-  margin: 2.7rem auto .9rem;
-  border: .16rem solid rgba(255,255,255,.75);
-  border-radius: 50%;
-  background: linear-gradient(145deg,#C18A4B 0%,#8B4840 55%,#382729 100%);
-  color: #F7EBDD;
-  font-family: Arial,sans-serif;
-  font-size: 2rem;
-  font-weight: 700;
-  line-height: 1;
-  text-align: center;
-  box-shadow: 0 .2rem .7rem rgba(0,0,0,.24);
-}
-#workskin .do-phone .do-call-name,
-body .do-phone .do-call-name {
-  margin: .35rem 0 .12rem;
-  font-size: 1.25rem;
-  line-height: 1.2;
-}
-#workskin .do-phone .do-call-actions,
-body .do-phone .do-call-actions {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-margin: 2.6rem 0 0;
-}
-
-/* Video call occupies the screen, with controls kept inside the handset */
-#workskin .do-phone .do-video-main,
-body .do-phone .do-video-main {
-  box-sizing: border-box;
-  height: 68%;
-  min-height: 0;
-  margin: .35rem 0 .55rem;
-  overflow: hidden;
-}
-
-/* Chat apps: one shared conversation layout inside the phone.
-   Keep .do-chat as the canonical messaging component. */
-#workskin #messages .do-phone > .do-screen,
-body #messages .do-phone > .do-screen {
-  padding: .35rem;
-}
-#workskin #messages .do-phone .do-chat,
-body #messages .do-phone .do-chat {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 100%;
-  height: 100%;
-  min-height: 0;
-  margin: 0;
-  overflow: hidden;
-  border-radius: 1.1rem;
-  font-size: .78rem;
-  line-height: 1.3;
-}
-#workskin #messages .do-phone .do-chat-head,
-body #messages .do-phone .do-chat-head {
-  flex: 0 0 auto;
-  padding: .62rem .55rem;
-}
-#workskin #messages .do-phone .do-chat-body,
-body #messages .do-phone .do-chat-body {
-  box-sizing: border-box;
-  flex: 1 1 auto;
-  min-height: 0;
-  padding: .5rem;
-  overflow: auto;
-  overflow-wrap: anywhere;
-}
-#workskin #messages .do-phone .do-msg,
-body #messages .do-phone .do-msg {
-  box-sizing: border-box;
-  max-width: 84%;
-  margin: .42rem 0;
-  padding: .48rem .62rem;
-  overflow-wrap: anywhere;
-  font-size: .96em;
-}
-
-/* Email remains an email interface, but uses the same portrait device shell. */
-#workskin #messages .do-phone .do-email,
-body #messages .do-phone .do-email {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  margin: 0;
-  padding: .45rem;
-  overflow: auto;
-  border-radius: 1rem;
-  font-size: .76rem;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-#workskin #messages .do-phone .do-email-head,
-body #messages .do-phone .do-email-head {
-  flex: 0 0 auto;
-  padding: .5rem;
-}
-#workskin #messages .do-phone .do-email-body,
-body #messages .do-phone .do-email-body {
-  padding: .5rem;
-  overflow-wrap: anywhere;
-}
-
-/* Full-screen social story shares exactly the same handset proportions. */
-#workskin .do-phone .do-story,
-body .do-phone .do-story {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-height: none;
-  margin: 0;
-  border-radius: 1.55rem;
-  overflow: hidden;
-}
-#workskin .do-phone .do-story-text,
-body .do-phone .do-story-text {
-  max-width: 88%;
-  margin-right: auto;
-  margin-left: auto;
-  overflow-wrap: anywhere;
-}
-
-@media screen and (max-width: 600px) {
-  #workskin .do-phone,
-  body .do-phone {
-    width: 14rem;
-    max-width: 100%;
-    aspect-ratio: 9 / 19.5;
-    margin: 1rem auto;
-    font-size: .86rem;
-  }
-}
-@media screen and (max-width: 380px) {
-  #workskin .do-phone,
-  body .do-phone {
-    width: 13.5rem;
-    font-size: .82rem;
-  }
-}
-
-
-/* ================================================================
-   FINAL OVERRIDE — PHONE-PROPORTION FRAME + HIGH-CONTRAST CALL UI
-   9:19.5 portrait screen. Fixed proportional dimensions are used
-   because percentage heights/aspect-ratio alone can collapse in
-   some AO3/browser layout contexts.
-   ================================================================ */
-
-#workskin #phone article.demo > .do-ui.do-phone,
-#workskin #messages article.demo > .do-ui.do-phone,
-#workskin #social article.demo > .do-ui.do-phone,
-#workskin .do-ui.do-phone.do-phone--story {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 14rem;
-  height: 30.33rem;
-  min-width: 0;
-  min-height: 30.33rem;
-  max-width: 100%;
-  max-height: none;
-  aspect-ratio: 9 / 19.5;
-  margin: 1.1rem auto;
-  padding: .34rem;
-  overflow: hidden;
-  border: .28rem solid #24191B;
-  border-radius: 2rem;
-  background: #24191B;
-  box-shadow: 0 .35rem 1rem rgba(36,25,27,.22);
-  font-size: 14px;
-  line-height: 1.35;
-}
-
-#workskin #phone article.demo > .do-ui.do-phone > .do-screen,
-#workskin #messages article.demo > .do-ui.do-phone > .do-screen,
-#workskin #social article.demo > .do-ui.do-phone > .do-screen {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-height: none;
-  margin: 0;
-  padding: .7rem .62rem 1.1rem;
-  overflow: hidden;
-  border-radius: 1.55rem;
-}
-
-/* Make all call-screen text legible on a dark cocoa/plum display. */
-#workskin #phone .do-screen.do-call,
-#workskin #phone .do-screen.do-call--missed {
-  background: #342326;
-  color: #FFF4E8;
-  text-shadow: none;
-}
-
-#workskin #phone .do-call .do-status,
-#workskin #phone .do-call .do-status span,
-#workskin #phone .do-call .do-call-state,
-#workskin #phone .do-call .do-call-name,
-#workskin #phone .do-call .do-call-sub,
-#workskin #phone .do-call .do-btn-label {
-  color: #FFF4E8;
-  opacity: 1;
-  text-shadow: none;
-}
-
-#workskin #phone .do-call .do-call-state {
-  margin: 2.2rem 0 .5rem;
-  font-size: .82rem;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-align: center;
-  text-transform: uppercase;
-}
-
-#workskin #phone .do-call .do-call-name {
-  margin: .5rem 0 .15rem;
-  color: #FFF4E8;
-  font-size: 1.35rem;
-  font-weight: 600;
-  line-height: 1.2;
-  text-align: center;
-}
-
-#workskin #phone .do-call .do-call-sub {
-  margin: .2rem 0;
-  color: #E5CDBB;
-  font-size: .82rem;
-  text-align: center;
-}
-
-/* Visible avatar/photo placeholder. Replace the two silhouette spans
-   with an image element later if a character portrait is available. */
-#workskin #phone .do-call .do-call-avatar-holder {
-  box-sizing: border-box;
-  display: flex;
-  position: relative;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-end;
-  width: 6.1rem;
-  height: 6.1rem;
-  margin: 1.35rem auto .8rem;
-  padding: 0;
-  overflow: hidden;
-  border: .18rem solid #F4DCC4;
-  border-radius: 50%;
-  background: linear-gradient(145deg,#C18A4B 0%,#984A3C 48%,#63313A 100%);
-  box-shadow: 0 .2rem .85rem rgba(0,0,0,.38), 0 0 0 .22rem rgba(244,220,196,.12);
-  color: #FFF4E8;
-  text-align: center;
-}
-
-#workskin #phone .do-call .do-avatar-silhouette-head {
-  display: block;
-  position: absolute;
-  top: 1.05rem;
-  left: 50%;
-  width: 1.55rem;
-  height: 1.55rem;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: #F7EBDD;
-}
-
-#workskin #phone .do-call .do-avatar-silhouette-body {
-  display: block;
-  position: absolute;
-  bottom: -.15rem;
-  left: 50%;
-  width: 3.8rem;
-  height: 2.65rem;
-  transform: translateX(-50%);
-  border-radius: 2rem 2rem .6rem .6rem;
-  background: #F7EBDD;
-}
-
-#workskin #phone .do-call .do-call-actions {
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-margin: 2.3rem auto 0;
-  text-align: center;
-}
-
-#workskin #phone .do-call .do-btn {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-color: #FFF4E8;
-}
-
-#workskin #phone .do-call .do-btn-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50%;
-  background: #984A3C;
-  color: #FFF8F0;
-  font-size: 1.15rem;
-  font-style: normal;
-}
-
-#workskin #phone .do-call .do-btn--accept .do-btn-icon {
-  background: #55704D;
-}
-#workskin #phone .do-call .do-btn--decline .do-btn-icon {
-  background: #984A3C;
-}
-#workskin #phone .do-call .do-home-bar {
-  position: absolute;
-  bottom: .45rem;
-  left: 50%;
-  width: 32%;
-  height: .22rem;
-  margin: 0;
-  transform: translateX(-50%);
-  border-radius: 1rem;
-  background: #FFF4E8;
-}
-
-/* Messaging remains .do-chat, scaled to fit the same phone display. */
-#workskin #messages .do-phone .do-chat {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  max-width: 100%;
-  min-height: 0;
-  margin: 0;
-  overflow: hidden;
-  font-size: .76rem;
-  line-height: 1.3;
-}
-#workskin #messages .do-phone .do-chat-body {
-  min-height: 0;
-  overflow-y: auto;
-  overflow-x: hidden;
-  overflow-wrap: anywhere;
-}
-
-/* Full-screen story must use a handset shell, not a wide social card. */
-#workskin #social .do-phone .do-story {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  margin: 0;
-  overflow: hidden;
-}
-
-/* On small screens keep the same 9:19.5 proportion and shrink only
-   the width; fixed height follows the matching handset width. */
-@media screen and (max-width: 480px) {
-  #workskin #phone article.demo > .do-ui.do-phone,
-  #workskin #messages article.demo > .do-ui.do-phone,
-  #workskin #social article.demo > .do-ui.do-phone,
-  #workskin .do-ui.do-phone.do-phone--story {
-    width: 14rem;
-    height: 30.33rem;
-    min-height: 30.33rem;
-    font-size: 13px;
-  }
-}
-
-
-/* AO3 COMPATIBILITY FIX — explicit font properties and percentage width */
 #workskin .component-library .section-index {
   font-family: Arial, Helvetica, sans-serif;
   font-size: .72em;
@@ -9719,124 +9022,608 @@ color: #FFF4E8;
 }
 
 
-/* AO3-SAFE PHONE SIZING: fixed width with percentage max-width */
-#workskin #phone .do-ui.do-phone,
-#workskin #messages .do-ui.do-phone,
-#workskin #social .do-ui.do-phone,
-#workskin .do-ui.do-phone.do-phone--story,
+/* ================================================================
+   WARM COCOA - PHONES AND MESSAGING (replaces earlier phone overrides)
+   - The handset grows with its content, so messages are never cut off.
+   - Add do-phone--tall for lock, home, call and story screens.
+   - Every bubble can carry a name: <span class="do-sender">Name</span>
+   ================================================================ */
+
 #workskin .do-phone,
-body .do-phone {
-  width: 14rem;
+#workskin .component-library .demo .do-phone {
+  box-sizing: border-box;
+  display: block;
+  position: relative;
+  width: 22em;
   max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
+  height: auto;
+  min-height: 0;
+  margin: 1.25em auto;
+  padding: .4em;
+  overflow: hidden;
+  border: .3em solid #171112;
+  border-radius: 2.3em;
+  background: #24191B;
+  box-shadow: 0 .35em 1em rgba(36,25,27,.25);
+  color: #FFF8EF;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: left;
 }
 
-@media screen and (max-width: 480px) {
-  #workskin #phone .do-ui.do-phone,
-  #workskin #messages .do-ui.do-phone,
-  #workskin #social .do-ui.do-phone,
-  #workskin .do-ui.do-phone.do-phone--story,
-  #workskin .do-phone,
-  body .do-phone {
-    width: 13rem;
-    max-width: 100%;
-  }
+#workskin .do-phone .do-screen,
+#workskin .component-library .demo .do-phone .do-screen {
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: .55em;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1.75em;
+  font-size: 1em;
 }
 
+/* Fixed-look screens: lock, home, notifications, calls, stories */
+#workskin .do-phone--tall .do-screen,
+#workskin .component-library .demo .do-phone--tall .do-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 38em;
+  padding: .8em .8em .7em;
+}
 
-/* EMAIL ON A PHONE — readable mobile mail layout */
-#workskin #messages .do-phone .do-email {
+#workskin .do-phone .do-screen p.do-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: .1em .5em .5em;
+  border: 0;
+  background: transparent;
+  color: #FFF8EF;
+  font-size: .8em;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+#workskin .do-phone .do-screen p.do-home-bar {
+  width: 34%;
+  height: .3em;
+  margin: auto auto 0;
+  padding: 0;
+  border-radius: 1em;
+  background: #FFF8EF;
+}
+
+#workskin .do-phone .do-screen p.do-lock-date { margin: 1.6em 0 .2em; font-size: .95em; text-align: center; }
+#workskin .do-phone .do-screen p.do-lock-clock { margin: 0 0 .2em; font-size: 4em; line-height: 1.05; text-align: center; }
+#workskin .do-phone .do-screen p.do-lock-hint { margin: 1.2em 0; font-size: .85em; text-align: center; }
+#workskin .do-phone .do-app-name { font-size: .75rem; }
+#workskin .do-phone .do-dock { margin: 1.5em 0 1em; }
+#workskin .do-phone .do-notif { margin-bottom: .2em; }
+
+/* ---------- Conversation layout ---------- */
+
+#workskin .do-phone .do-screen .do-chat {
+  box-sizing: border-box;
+  display: block;
   width: 100%;
   max-width: 100%;
-  height: 100%;
+  height: auto;
+  min-height: 0;
   margin: 0;
-  padding: .55rem;
-  overflow: auto;
-  background: #F5EBDD;
-  color: #2B2020;
-  font-size: .82rem;
-  line-height: 1.42;
-  text-align: left;
+  padding: 0;
+  overflow: hidden;
   border: 0;
-  border-radius: 1rem;
-}
-
-#workskin #messages .do-phone .do-email-head {
-  margin: 0 0 .65rem;
-  padding: .6rem;
-  background: #63313A;
-  color: #FFF8EF;
-  border-top: 2px solid #B87932;
-  text-align: left;
-}
-
-#workskin #messages .do-phone .do-email-subject {
-  margin: 0 0 .45rem;
-  color: #FFF8EF;
-  font-size: .92rem;
-  font-weight: bold;
-  line-height: 1.3;
-}
-
-#workskin #messages .do-phone .do-email-line {
-  margin: .18rem 0;
-  color: #FFF8EF;
-  font-size: .76rem;
-  line-height: 1.3;
-  overflow-wrap: anywhere;
-}
-
-#workskin #messages .do-phone .do-email-key {
-  display: inline-block;
-  min-width: 2.5rem;
-  color: #E8D8C4;
-  font-weight: bold;
-}
-
-#workskin #messages .do-phone .do-email-body {
-  margin: 0;
-  padding: .45rem .25rem;
+  border-radius: 1.5em;
+  background: #E8D8C4;
   color: #2B2020;
-  font-size: .82rem;
-  line-height: 1.45;
-  text-align: left;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+#workskin .do-phone .do-screen .do-chat-head {
+  display: block;
+  margin: 0;
+  padding: .85em 1em;
+  border: 0;
+  background: #382527;
+  color: #FFF8EF;
+  font-size: 1em;
+  font-weight: normal;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+#workskin .do-phone .do-chat-head p.do-chat-who { min-height: 2.6em; margin: 0; overflow: hidden; }
+#workskin .do-phone .do-chat-who .do-avatar { float: left; margin: 0 .7em 0 0; background: #7B3435; color: #FFF8EF; }
+#workskin .do-phone .do-screen .do-chat-name { display: block; color: #FFF8EF; font-size: 1.05em; font-weight: bold; line-height: 1.35; }
+#workskin .do-phone .do-screen .do-chat-status { display: block; color: #E8D8C4; font-size: .82em; line-height: 1.35; opacity: 1; }
+#workskin .do-phone .do-screen .do-chat-head small { display: block; color: #E8D8C4; font-size: .82em; font-weight: normal; text-transform: none; }
+
+#workskin .do-phone .do-screen .do-chat-body {
+  display: block;
+  height: auto;
+  max-height: none;
+  min-height: 0;
+  margin: 0;
+  padding: .7em .7em 1em;
+  overflow: visible;
+  background: transparent;
+  font-size: 1em;
+}
+
+#workskin .do-phone .do-row { margin: .5em 0; }
+
+#workskin .do-phone .do-row .do-bubble {
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: 88%;
+  margin: 0;
+  padding: .55em .8em;
+  font-size: 1em;
+  line-height: 1.4;
+  text-indent: 0;
   overflow-wrap: break-word;
 }
 
-#workskin #messages .do-phone .do-email-body p {
-  margin: 0 0 .65rem;
-  color: #2B2020;
-}
+#workskin .do-phone .do-msg { display: table; max-width: 88%; margin: .5em 0; padding: .55em .8em; border: 0; border-radius: .8em; background: #FFF8EF; color: #2B2020; font-size: 1em; line-height: 1.4; }
+#workskin .do-phone .do-msg.do-out { margin-left: auto; background: #F0CFAE; color: #2B2020; }
 
-#workskin #messages .do-phone .do-thread-item {
-  margin: .45rem 0;
-  padding: .45rem;
-  background: #FFF8EF;
-  border: 1px solid #D2B18A;
-  color: #63313A;
-  font-size: .76rem;
-}
-
-#workskin #messages .do-phone .do-attach {
-  margin: .5rem 0 0;
-  padding: .45rem;
-  background: #FFF8EF;
-  border: 1px solid #E8D8C4;
-  border-radius: .4rem;
-}
-
-#workskin #messages .do-phone .do-attach-item {
-  margin: .25rem 0;
-  padding: .35rem;
-  color: #2B2020;
-  font-size: .72rem;
+/* Who sent it */
+#workskin .do-phone .do-bubble .do-sender,
+#workskin .do-phone .do-msg .do-sender {
+  display: block;
+  margin: 0 0 .15em;
+  color: #7B3435;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .8em;
+  font-weight: bold;
+  letter-spacing: .03em;
   line-height: 1.3;
-  overflow-wrap: anywhere;
+  text-transform: none;
+}
+#workskin .do-phone .do-bubble .do-sender--2,
+#workskin .do-phone .do-msg .do-sender.do-s2 { color: #5C4A12; }
+#workskin .do-phone .do-bubble .do-sender--3,
+#workskin .do-phone .do-msg .do-sender.do-s3 { color: #8A451C; }
+#workskin .do-phone .do-bubble .do-sender--4 { color: #2B2020; }
+
+/* Time and read ticks */
+#workskin .do-phone .do-bubble .do-meta,
+#workskin .do-phone .do-msg .do-time {
+  display: block;
+  float: none;
+  margin: .2em 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #5A4244;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .75em;
+  line-height: 1.3;
+  text-align: right;
+  opacity: 1;
+}
+#workskin .do-phone .do-bubble .do-ticks { color: inherit; }
+
+/* Date pill, read receipt, composer */
+#workskin .do-phone .do-chat p.do-stamp {
+  display: table;
+  margin: .3em auto .7em;
+  padding: .2em .8em;
+  border: 0;
+  border-radius: 1em;
+  background: #FFF8EF;
+  box-shadow: none;
+  color: #2B2020;
+  font-size: .78em;
+  font-weight: bold;
+  letter-spacing: .05em;
+  transform: none;
+}
+#workskin .do-phone .do-chat p.do-read { margin: .3em .2em 0; color: #4A2C31; font-size: .78em; text-align: right; }
+#workskin .do-phone .do-chat p.do-typing { margin: .4em .2em 0; color: #4A2C31; font-size: .8em; }
+#workskin .do-phone .do-chat p.do-composer { margin: 0 .7em .8em; padding: .6em 1em; border: 1px solid #B89878; border-radius: 1.5em; background: #FFF8EF; color: #5A4244; font-size: .9em; }
+
+/* WhatsApp (default colours) */
+#workskin .do-phone .do-row--in .do-bubble { border: 0; border-radius: .2em .8em .8em .8em; background: #FFF8EF; color: #2B2020; box-shadow: 0 1px 2px rgba(43,32,32,.2); }
+#workskin .do-phone .do-row--out .do-bubble { border: 0; border-radius: .8em .2em .8em .8em; background: #F0CFAE; color: #2B2020; box-shadow: 0 1px 2px rgba(43,32,32,.2); }
+
+/* SMS and iMessage: light header */
+#workskin .do-phone .do-screen .do-chat--sms,
+#workskin .do-phone .do-screen .do-chat--imsg { background: #FFF8EF; }
+#workskin .do-phone .do-screen .do-chat--sms .do-chat-head,
+#workskin .do-phone .do-screen .do-chat--imsg .do-chat-head { border-bottom: 1px solid #D2B18A; background: #F0E2CF; color: #2B2020; }
+#workskin .do-phone .do-screen .do-chat--sms .do-chat-name,
+#workskin .do-phone .do-screen .do-chat--imsg .do-chat-name { color: #2B2020; }
+#workskin .do-phone .do-screen .do-chat--sms .do-chat-status,
+#workskin .do-phone .do-screen .do-chat--imsg .do-chat-status { color: #4A2C31; }
+#workskin .do-phone .do-screen .do-chat--imsg p.do-chat-who { text-align: center; }
+#workskin .do-phone .do-screen .do-chat--imsg .do-chat-who .do-avatar { float: none; display: block; margin: 0 auto .3em; }
+#workskin .do-phone .do-chat--sms p.do-stamp,
+#workskin .do-phone .do-chat--imsg p.do-stamp { background: transparent; }
+#workskin .do-phone .do-chat--sms .do-row--in .do-bubble,
+#workskin .do-phone .do-chat--imsg .do-row--in .do-bubble { background: #EBDCC8; }
+#workskin .do-phone .do-chat--sms .do-row--out .do-bubble { background: #2B2020; color: #FFF8EF; }
+#workskin .do-phone .do-chat--imsg .do-row--out .do-bubble { background: #63313A; color: #FFF8EF; }
+#workskin .do-phone .do-chat--imsg .do-row--out .do-bubble--sms { background: #2B2020; }
+#workskin .do-phone .do-chat--sms .do-row--out .do-sender,
+#workskin .do-phone .do-chat--imsg .do-row--out .do-sender { color: #F5D3A8; }
+#workskin .do-phone .do-chat--sms .do-row--out .do-meta,
+#workskin .do-phone .do-chat--imsg .do-row--out .do-meta { color: #FFF8EF; }
+
+/* Social direct message: dark */
+#workskin .do-phone .do-screen .do-chat--dm { background: #1D1516; color: #FFF8EF; }
+#workskin .do-phone .do-chat--dm p.do-stamp { background: transparent; color: #E8D8C4; }
+#workskin .do-phone .do-chat--dm p.do-read { color: #E8D8C4; }
+#workskin .do-phone .do-chat--dm .do-row--in .do-bubble { background: #463235; color: #FFF8EF; }
+#workskin .do-phone .do-chat--dm .do-row--out .do-bubble { background: #7B3435; color: #FFF8EF; }
+#workskin .do-phone .do-chat--dm .do-bubble .do-sender { color: #F5D3A8; }
+#workskin .do-phone .do-chat--dm .do-bubble .do-meta { color: #FFF8EF; }
+#workskin .do-phone .do-chat--dm p.do-composer { border-color: #A8766A; background: #2F2224; color: #E8D8C4; }
+#workskin .do-phone .do-chat--dm .do-row .do-bubble--deleted { border: 1px dashed #D2B18A; background: transparent; color: #E8D8C4; box-shadow: none; }
+#workskin .do-phone .do-row .do-bubble--deleted { font-style: italic; }
+
+/* Replies, reactions, voice notes, attachments */
+#workskin .do-phone .do-reply { background: #F0E2CF; color: #2B2020; font-size: .85em; }
+#workskin .do-phone .do-react-chip { font-size: 1em; }
+#workskin .do-phone .do-duration { font-size: .8em; }
+#workskin .do-phone .do-preview { display: block; width: 13em; max-width: 100%; }
+#workskin .do-phone .do-preview p.do-preview-sub { font-size: .8em; }
+
+/* ---------- Email on a phone ---------- */
+
+#workskin .do-phone .do-screen .do-email { box-sizing: border-box; width: 100%; max-width: 100%; height: auto; margin: 0; padding: .6em; overflow: hidden; border: 0; border-radius: 1.5em; background: #F5EBDD; color: #2B2020; font-size: 1em; line-height: 1.45; text-align: left; overflow-wrap: break-word; }
+#workskin .do-phone .do-screen .do-email-head { margin: 0 0 .7em; padding: .8em; border: 0; border-radius: 1em 1em .3em .3em; background: #63313A; color: #FFF8EF; }
+#workskin .do-phone .do-screen .do-email-head p.do-email-subject { margin: 0 0 .45em; color: #FFF8EF; font-size: 1.05em; font-weight: bold; }
+#workskin .do-phone .do-screen .do-email-head p.do-email-line { margin: .15em 0; color: #FFF8EF; font-size: .85em; }
+#workskin .do-phone .do-screen .do-email-head .do-email-key { display: inline-block; min-width: 3em; color: #F5D3A8; font-weight: bold; }
+#workskin .do-phone .do-screen .do-email-body { margin: 0; padding: .4em .4em; color: #2B2020; font-size: .95em; }
+#workskin .do-phone .do-screen .do-email-body p { margin: 0 0 .7em; color: #2B2020; }
+#workskin .do-phone .do-thread-item { margin: .5em 0; padding: .55em; border: 1px solid #D2B18A; background: #FFF8EF; color: #63313A; font-size: .85em; }
+#workskin .do-phone .do-attach { margin: .5em 0; padding: .5em; border: 1px solid #D2B18A; border-radius: .6em; background: #FFF8EF; }
+#workskin .do-phone .do-attach-item { margin: .3em 0; color: #2B2020; font-size: .85em; }
+
+/* ---------- Calls ---------- */
+
+#workskin .do-phone .do-screen.do-call { max-width: none; margin: 0; border: 0; border-radius: 1.75em; background: #342326; color: #FFF4E8; font-size: 1em; text-align: center; }
+#workskin .do-phone .do-call p.do-call-state { margin: 2.4em 0 .5em; color: #FFF4E8; font-size: .9em; font-weight: bold; letter-spacing: .08em; text-align: center; text-transform: uppercase; }
+#workskin .do-phone .do-call p.do-call-name { margin: .6em 0 .1em; color: #FFF4E8; font-size: 1.5em; font-weight: bold; line-height: 1.25; text-align: center; }
+#workskin .do-phone .do-call p.do-call-sub { margin: .2em 0; color: #E8D8C4; font-size: .9em; text-align: center; }
+#workskin .do-phone .do-call p.do-call-face { box-sizing: border-box; display: flex; align-items: center; justify-content: center; width: 3.4em; height: 3.4em; margin: .8em auto .2em; border: .08em solid #F4DCC4; border-radius: 50%; background: #7B3435; color: #FFF4E8; font-size: 2em; line-height: 1; }
+#workskin .do-phone .do-call p.do-call-avatar-holder { display: block; position: relative; overflow: hidden; background: #984A3C; }
+#workskin .do-phone .do-avatar-silhouette-head { display: block; position: absolute; top: .55em; left: 1.12em; width: .9em; height: .9em; border-radius: 50%; background: #F7EBDD; }
+#workskin .do-phone .do-avatar-silhouette-body { display: block; position: absolute; bottom: -.1em; left: .6em; width: 1.95em; height: 1.45em; border-radius: 1em 1em .3em .3em; background: #F7EBDD; }
+#workskin .do-phone p.do-call-actions { display: flex; justify-content: space-evenly; align-items: flex-start; margin: 2.5em 0 2em; text-align: center; }
+#workskin .do-phone .do-btn { display: inline-block; color: #FFF4E8; text-align: center; }
+#workskin .do-phone .do-btn-icon { display: block; width: 3em; height: 3em; margin: 0 auto .4em; border-radius: 50%; background: #6A5254; color: #FFF8F0; font-size: 1.1em; font-style: normal; line-height: 3em; }
+#workskin .do-phone .do-btn--accept .do-btn-icon { background: #55704D; }
+#workskin .do-phone .do-btn--decline .do-btn-icon { background: #984A3C; }
+#workskin .do-phone .do-btn-label { display: block; color: #FFF4E8; font-size: .8em; }
+#workskin .do-phone .do-video-main { box-sizing: border-box; height: 25em; margin: .4em 0 0; overflow: hidden; }
+#workskin .do-phone .do-video-main + p.do-call-actions { margin: 1.2em 0; }
+
+/* ---------- Full-screen story ---------- */
+
+#workskin .do-phone .do-screen .do-story { box-sizing: border-box; width: 100%; max-width: 100%; height: auto; min-height: 34em; margin: 0; overflow: hidden; border-radius: 1.4em; font-size: 1em; }
+#workskin .do-phone .do-story-text { max-width: 88%; margin-left: auto; margin-right: auto; }
+
+
+/* ================================================================
+   READABILITY FIXES (whole theme)
+   ================================================================ */
+
+/* Ornaments were painted in the same colour as their background */
+#workskin .do-chapter-orn,
+#workskin hr.do-break,
+#workskin .do-pov:before,
+#workskin .do-pov:after,
+#workskin .do-chainlist li:before { background-color: transparent; }
+
+/* Email header: cream text on the dark bar */
+#workskin .do-email > .do-email-head .do-k,
+#workskin .do-email > .do-email-head .do-email-key { color: #F5D3A8; }
+#workskin .do-email > .do-email-head .do-v,
+#workskin .do-email > .do-email-head .do-email-subject,
+#workskin .do-email > .do-email-head .do-email-line { color: #FFF8EF; }
+
+/* File status chips */
+#workskin span.do-status { font-size: .75rem; }
+#workskin span.do-status.do-status-open { background: #63313A; color: #FFF8EF; }
+#workskin span.do-status.do-status-closed { border-color: #2B2020; background: #2B2020; color: #FFF8EF; }
+#workskin span.do-status.do-status-hold { border-color: #7B3435; background: #F0CFAE; color: #2B2020; }
+#workskin span.do-status.do-status-consent { color: #FFF8EF; }
+
+#workskin .do-news-flash .do-news-flash-photo { background: linear-gradient(145deg, #F5EBDD 0%, #E8D8C4 55%, #D2B18A 100%); color: #2B2020; font-size: .8rem; }
+#workskin .component-library .section-index { color: #7B3435; font-size: .75rem; }
+
+/* Chats outside the phone */
+#workskin .do-chat .do-msg .do-sender { font-size: .8rem; }
+#workskin .do-chat .do-msg .do-time { font-size: .75rem; }
+#workskin .do-chat .do-msg .do-sender.do-s2 { color: #5C4A12; }
+#workskin .do-chat .do-msg .do-sender.do-s3 { color: #8A451C; }
+#workskin .do-chat.do-secure .do-msg:not(.do-out) .do-sender,
+#workskin .do-chat.do-secure .do-msg:not(.do-out) .do-time { color: #63313A; }
+#workskin .do-chat.do-secure .do-msg.do-out .do-sender,
+#workskin .do-chat.do-secure .do-msg.do-out .do-time { color: #FFF8EF; }
+
+/* Small labels: minimum comfortable size */
+#workskin .do-signature-line small,
+#workskin .do-lh small,
+#workskin span.do-ref,
+#workskin .do-docmeta b,
+#workskin .do-doc .do-photo,
+#workskin .do-dossier dt,
+#workskin .do-dist b,
+#workskin .component-library .demo .do-author-note-label,
+#workskin .component-library .demo .do-spoiler-note-label,
+#workskin .component-library .demo .do-update-note-label,
+#workskin .component-library .demo .do-overheard-kicker,
+#workskin .component-library .demo .do-news-kicker,
+#workskin .component-library .demo .do-news-meta,
+#workskin .do-log-time,
+#workskin .do-log-kind,
+#workskin .do-post-handle,
+#workskin .do-post-text .do-tag { font-size: .75rem; }
+#workskin .do-phone .do-screen .do-chat-status { font-size: .85em; }
+#workskin .do-phone .do-btn-label,
+#workskin .do-phone .do-thread-item .do-email-body p { font-size: .75rem; }
+#workskin .do-story-label,
+#workskin .do-folder .do-doc,
+#workskin .do-folder .do-doc p,
+#workskin .do-port-name,
+#workskin .do-pass-grid .do-label,
+#workskin .do-voicecard .do-duration,
+#workskin .do-timecode { font-size: .75rem; }
+#workskin .do-phone .do-screen .do-email-body p { font-size: 1em; }
+#workskin .do-phone .do-dock { padding: .8em .2em .2em; }
+#workskin .do-doc th,
+#workskin .do-business-card .do-business-contact strong { font-size: .75rem; }
+
+/* =====================================================================
+   WARM COCOA — PAMPHLETS & PUBLIC INFORMATION LEAFLETS
+
+   Visual hierarchy (largest to smallest):
+   .do-pamphlet-title        cover title, largest, uppercase
+   .do-pamphlet-heading      section heading, bold, uppercase
+   .do-pamphlet-subheading   subsection heading, smaller, bold
+   <strong>                  medical terms, key figures, critical instructions
+   <em>                      advisory notes, softer explanatory emphasis
+   .do-pamphlet-warning      caution text, tinted panel with caramel edge
+   .do-pamphlet-emergency    emergency information, darkest and most prominent
+
+   Optional extras: .do-pamphlet-subtitle (under the title) and
+   .do-pamphlet-footer (reference line, issue date, small print).
+
+   Usage: <div class="do-pamphlet"> ... </div>
+   ===================================================================== */
+
+#workskin .do-pamphlet.do-pamphlet {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 36em;
+  margin: 1.75em auto;
+  padding: 2.2em 2.3em 1.9em;
+  background: #F5EBDD;
+  color: #2B2020;
+  border: 1px solid #D2B18A;
+  box-shadow: 0 1px 3px rgba(37,39,36,.25), 0 10px 18px -12px rgba(37,39,36,.45), inset 0 0 0 6px #F5EBDD, inset 0 0 0 7px #D2B18A;
+  font-family: Georgia, Palatino, "Palatino Linotype", "Book Antiqua", serif;
+  font-size: .95em;
+  font-style: normal;
+  line-height: 1.7;
+  text-align: left;
+  text-indent: 0;
+  overflow-wrap: break-word;
 }
 
-@media screen and (max-width: 480px) {
-  #workskin #messages .do-phone .do-email {
-    font-size: .78rem;
+#workskin .do-pamphlet.do-pamphlet p {
+  margin: 0 0 .85em;
+  padding: 0;
+  font-size: 1em;
+  line-height: inherit;
+  text-indent: 0;
+  text-align: left;
+}
+
+/* Cover title: largest element, uppercase */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-title {
+  display: block;
+  margin: .1em 0 .3em;
+  padding: 0;
+  font-family: "Cormorant Garamond", Garamond, "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 2.15em;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #2B2020;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-subtitle {
+  margin: 0 0 1.5em;
+  padding: 0 0 1.1em;
+  border-bottom: 2px solid #63313A;
+  font-family: "Cormorant Garamond", Garamond, "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 1.2em;
+  font-style: italic;
+  line-height: 1.35;
+  text-align: center;
+  color: #63313A;
+}
+
+/* Section heading: bold, uppercase */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-heading {
+  display: block;
+  margin: 1.9em 0 .7em;
+  padding: 0 0 .3em;
+  border-bottom: 1px solid #D2B18A;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.1em;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-align: left;
+  color: #63313A;
+}
+
+/* Subsection heading: smaller, bold, sentence case */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-subheading {
+  display: block;
+  margin: 1.3em 0 .35em;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .01em;
+  text-transform: none;
+  text-align: left;
+  color: #2B2020;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-title + .do-pamphlet-heading,
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-subtitle + .do-pamphlet-heading {
+  margin-top: 0;
+}
+
+/* Inline emphasis */
+#workskin .do-pamphlet.do-pamphlet strong,
+#workskin .do-pamphlet.do-pamphlet b {
+  font-weight: 700;
+  color: #7B3435;
+}
+
+#workskin .do-pamphlet.do-pamphlet em,
+#workskin .do-pamphlet.do-pamphlet i {
+  font-style: italic;
+  font-weight: 400;
+  color: #6B4A3E;
+}
+
+/* Lists */
+#workskin .do-pamphlet.do-pamphlet ul,
+#workskin .do-pamphlet.do-pamphlet ol {
+  display: block;
+  width: auto;
+  max-width: none;
+  margin: 0 0 1em 0;
+  padding: 0 0 0 1.4em;
+}
+
+#workskin .do-pamphlet.do-pamphlet li {
+  margin: 0 0 .4em;
+  padding: 0 0 0 .2em;
+  text-indent: 0;
+}
+
+/* Warning: distinct caution panel */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-warning {
+  margin: 1.3em 0;
+  padding: .8em 1.1em .8em 1.2em;
+  background: #F0CFAE;
+  color: #2B2020;
+  border: 1px solid #B87932;
+  border-left: 6px solid #B87932;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .92em;
+  font-style: normal;
+  line-height: 1.55;
+  text-align: left;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-warning p:last-child {
+  margin-bottom: 0;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-warning strong {
+  color: #7B3435;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-warning em {
+  color: #2B2020;
+}
+
+/* Emergency: the most prominent block in the pamphlet */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency {
+  margin: 1.8em 0 1.2em;
+  padding: 1.15em 1.4em 1.05em;
+  background: #63313A;
+  color: #FFF8EF;
+  border: 2px solid #2B2020;
+  box-shadow: inset 0 0 0 3px #63313A, inset 0 0 0 4px #D2B18A;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  font-style: normal;
+  line-height: 1.55;
+  text-align: center;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency p {
+  margin: 0 0 .6em;
+  text-align: center;
+  color: #FFF8EF;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency p:last-child {
+  margin-bottom: 0;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency strong {
+  color: #FFF8EF;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency p {
+  font-size: 1.3em;
+  line-height: 1.3;
+  letter-spacing: .03em;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency p+p {
+  font-size: 1em;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency em {
+  color: #F0CFAE;
+}
+
+/* Footer: reference line and small print */
+#workskin .do-pamphlet.do-pamphlet .do-pamphlet-footer {
+  margin: 1.6em 0 0;
+  padding: .8em 0 0;
+  border-top: 1px solid #D2B18A;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .78em;
+  line-height: 1.5;
+  letter-spacing: .04em;
+  text-align: center;
+  color: #5C4A12;
+}
+
+@media (max-width: 600px) {
+  #workskin .do-pamphlet.do-pamphlet {
+    padding: 1.5em 1.15em 1.3em;
+  }
+  #workskin .do-pamphlet.do-pamphlet .do-pamphlet-title {
+    font-size: 1.65em;
+    letter-spacing: .05em;
+  }
+  #workskin .do-pamphlet.do-pamphlet .do-pamphlet-heading {
+    font-size: 1.04em;
+    letter-spacing: .09em;
+  }
+  #workskin .do-pamphlet.do-pamphlet .do-pamphlet-emergency {
+    padding: 1em .9em;
   }
 }
