@@ -19,7 +19,7 @@ You can also browse the source files directly in this repository.
 
 ### Themes
 
-ABOverse · Blood Skin · **Bramble & Ink** · Celestial Golden · Cocoa · Cotton Candy Chaos · Cranberries Kiss · Deep Ocean · Dusted Lilac · Fig Velvet · Grand Line · Industrial Grunge · Midnight Blue · Military Classified Files · Noir Cinema · Vanilla Rose Sage · Westerosi
+ABOverse · Blood Skin · **Bramble & Ink** · Celestial Golden · Cocoa · Cotton Candy Chaos · Cranberries Kiss · Deep Ocean · Dusted Lilac · Fig Velvet · Grand Line · Industrial Grunge · Midnight Blue · Military Classified Files · Noir Cinema · Regal Heritage · Vanilla Rose Sage · Westerosi
 
 ### Story-specific
 
