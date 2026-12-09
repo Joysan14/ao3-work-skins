@@ -28,8 +28,6 @@
 #workskin * { box-sizing: border-box; }
 
 #workskin {
-  position: relative;
-  z-index: 0;
   max-width: 54em;
   margin: 0 auto;
   padding: 2.5rem 1rem 3rem;
@@ -37,23 +35,6 @@
   /* fallback colour, then the teal gradient: shallows at the top, deep water at the bottom */
   background-color: #0C5F66;
   background-image: linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
-}
-
-/* Full-width sea: a gradient layer behind the box, stretched to the browser edges.
-   Same stops as the box above, so there is no seam. If a site strips this layer,
-   the box still shows the gradient. */
-#workskin::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 100vw;
-  margin-left: -50vw;
-  background-image:
-    radial-gradient(ellipse 60% 16% at 50% 0%, rgba(189,236,240,.40), transparent),
-    linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
 }
 
 /* ---------- 1b. AO3 NATIVE CONTAINERS (the sand cards) ----------
@@ -74,8 +55,8 @@
   box-shadow: 0 22px 56px rgba(4,40,46,.50), 0 2px 8px rgba(4,40,46,.30), inset 0 0 0 7px #E3DAC8, inset 0 0 0 8px #BCAF93;
   color: #0B3338;
   font-family: "Source Serif 4", "Source Serif Pro", Lora, Georgia, "Times New Roman", serif;
-  font-size: 1.05em;
-  line-height: 1.75;
+  font-size: 1.12em;
+  line-height: 1.8;
   text-align: left;
   word-wrap: break-word;
   overflow-wrap: break-word;
@@ -133,9 +114,9 @@
 #workskin .afterword .module h3.heading {
   margin: 0 0 .6em;
   font-family: Inter, Arial, sans-serif;
-  font-size: .72em;
+  font-size: .8em;
   font-weight: 600;
-  letter-spacing: .22em;
+  letter-spacing: .18em;
   text-transform: uppercase;
   color: #2F5C62;
 }
@@ -165,8 +146,8 @@
   box-shadow: 0 22px 56px rgba(4,40,46,.50), 0 2px 8px rgba(4,40,46,.30), inset 0 0 0 7px #E3DAC8, inset 0 0 0 8px #BCAF93;
   color: #0B3338;
   font-family: "Source Serif 4", "Source Serif Pro", Lora, Georgia, "Times New Roman", serif;
-  font-size: 1.05em;
-  line-height: 1.75;
+  font-size: 1.12em;
+  line-height: 1.8;
   text-align: left;
   overflow-wrap: break-word;
   word-wrap: break-word;
@@ -264,9 +245,9 @@
 #workskin .warning-label,
 #workskin .memory-label {
   font-family: Inter, Arial, sans-serif;
-  font-size: .72em;
+  font-size: .8em;
   font-weight: 600;
-  letter-spacing: .22em;
+  letter-spacing: .18em;
   text-transform: uppercase;
   color: #2F5C62;
 }
@@ -412,9 +393,9 @@
   border-top: 1px solid #BCAF93;
   border-bottom: 1px solid #BCAF93;
   font-family: Inter, Arial, sans-serif;
-  font-size: .72em;
+  font-size: .8em;
   font-weight: 600;
-  letter-spacing: .22em;
+  letter-spacing: .18em;
   text-align: center;
   text-transform: uppercase;
   color: #2F5C62;
@@ -526,14 +507,14 @@
   border-radius: .5em;
   color: #0B3338;
   font-family: Inter, Arial, sans-serif;
-  font-size: .88em;
-  line-height: 1.55;
+  font-size: .98em;
+  line-height: 1.6;
   overflow: hidden;
   word-wrap: break-word;
 }
 #workskin .insert-head { padding: .85em 1.1em; background: #D6CAB2; border-bottom: 1px solid #BCAF93; }
 #workskin .insert-head strong { font-weight: 600; color: #0C5F66; }
-#workskin .insert-label { display: block; margin: 0 0 .35em; font-size: .68em; }
+#workskin .insert-label { display: block; margin: 0 0 .35em; font-size: .78em; }
 #workskin .insert-body { padding: 1em 1.1em; }
 #workskin .insert p { margin: 0 0 .7em; }
 #workskin .insert p:last-child { margin-bottom: 0; }
@@ -547,28 +528,28 @@
 
 /* ---------- Text messages ---------- */
 #workskin .do-chat {
-  width: 19em;
+  width: 22em;
   max-width: 100%;
   border-radius: 1.1em;
   border-color: #46C6D1;
-  font-size: .8em;
-  line-height: 1.4;
+  font-size: 1em;
+  line-height: 1.55;
 }
 #workskin .do-chat-head { padding: .6em .8em; text-align: center; background: #D6CAB2; border-bottom: 1px solid #BCAF93; }
 #workskin .do-chat-head p { margin: 0; font-weight: 600; color: #0C5F66; }
 #workskin .do-chat-head small { display: block; font-size: .85em; font-weight: normal; color: #2F5C62; }
-#workskin .do-chat-body { overflow: hidden; padding: .8em; }
-#workskin .do-day { margin: 0 0 .8em; text-align: center; font-size: .8em; letter-spacing: .06em; text-transform: uppercase; color: #2F5C62; }
+#workskin .do-chat-body { overflow: hidden; padding: 1em; }
+#workskin .do-day { margin: 0 0 .8em; text-align: center; font-size: .85em; letter-spacing: .06em; text-transform: uppercase; color: #2F5C62; }
 #workskin .do-day p { margin: 0; }
 #workskin .do-msg,
-#workskin .do-out { clear: both; max-width: 80%; margin: 0 0 .55em; padding: .5em .8em; color: #0B3338; }
+#workskin .do-out { clear: both; max-width: 85%; margin: 0 0 .65em; padding: .6em .9em; color: #0B3338; }
 #workskin .do-msg { float: left; border-radius: 1em 1em 1em .2em; background: #D6CAB2; }
 #workskin .do-out { float: right; border-radius: 1em 1em .2em 1em; background: #BDECF0; }
 #workskin .do-msg p,
 #workskin .do-out p { margin: 0; }
-#workskin .do-sender { display: block; margin: 0 0 .1em; font-size: .8em; font-weight: 700; color: #2F5C62; }
+#workskin .do-sender { display: block; margin: 0 0 .15em; font-size: .85em; font-weight: 700; color: #2F5C62; }
 #workskin .do-typing { clear: both; margin: 0 0 .4em; font-size: .85em; font-style: italic; color: #2F5C62; }
-#workskin .do-chat-foot { padding: 0 .9em .7em; text-align: right; font-size: .8em; color: #2F5C62; }
+#workskin .do-chat-foot { padding: 0 .9em .7em; text-align: right; font-size: .88em; color: #2F5C62; }
 
 /* ---------- Email ---------- */
 #workskin .do-email { border-top: 3px solid #0F8FA0; }
@@ -638,8 +619,8 @@
   background-color: #0A4249;
   background-image: linear-gradient(180deg, #0F8FA0, #0A4249 55%, #06323A);
   color: #E3DAC8;
-  font-size: .8em;
-  line-height: 1.4;
+  font-size: .95em;
+  line-height: 1.5;
   text-align: center;
 }
 #workskin .do-call .call-top { padding: 1em 1em .6em; }
@@ -683,7 +664,7 @@
    9. PHONE UI — status bar, battery, lock screen, notifications
    ========================================================== */
 
-#workskin .do-status { overflow: hidden; padding: .7em 1.1em 0; font-size: .8em; font-weight: 600; line-height: 1.2; color: #E3DAC8; }
+#workskin .do-status { overflow: hidden; padding: .7em 1.1em 0; font-size: .88em; font-weight: 600; line-height: 1.2; color: #E3DAC8; }
 #workskin .do-status .st-time { float: left; }
 #workskin .do-status .st-right { float: right; }
 #workskin .st-net { margin-right: .35em; font-size: .8em; }
@@ -728,8 +709,8 @@
   background-image: linear-gradient(180deg, #0F8FA0, #0A4249 50%, #052A30);
   color: #E3DAC8;
   font-family: Inter, Arial, sans-serif;
-  font-size: .8em;
-  line-height: 1.4;
+  font-size: .95em;
+  line-height: 1.5;
   text-align: center;
 }
 #workskin .do-lock .lock-clock { margin: .9em 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.3em; font-weight: 600; line-height: 1; color: #F7FAFC; }
@@ -739,7 +720,7 @@
 #workskin .do-lock .lock-bar { width: 30%; height: .3em; margin: .7em auto .7em; border-radius: .2em; background: #D6CAB2; }
 
 /* Notification cards. Icons: notif-icon-msg · -mail · -bank · -alert · -call · -cal */
-#workskin .notif-list { width: 15.5em; max-width: 100%; margin: 1.8em auto; font-size: .8em; text-align: left; }
+#workskin .notif-list { width: 15.5em; max-width: 100%; margin: 1.8em auto; font-size: .95em; text-align: left; }
 #workskin .notif {
   margin: 0 0 .45em;
   padding: .5em .7em .6em;
@@ -751,7 +732,7 @@
   line-height: 1.35;
 }
 #workskin .do-lock .notif { background: rgba(247,250,252,.94); border-color: transparent; }
-#workskin .notif-head { overflow: hidden; margin: 0 0 .3em; font-size: .75em; letter-spacing: .05em; text-transform: uppercase; color: #2F5C62; }
+#workskin .notif-head { overflow: hidden; margin: 0 0 .3em; font-size: .8em; letter-spacing: .04em; text-transform: uppercase; color: #2F5C62; }
 #workskin .notif-icon {
   display: inline-block;
   width: 1.6em;
@@ -796,8 +777,8 @@
   overflow: hidden;
   color: #0B3338;
   font-family: Inter, Arial, sans-serif;
-  font-size: .8em;
-  line-height: 1.4;
+  font-size: .95em;
+  line-height: 1.5;
   text-align: center;
 }
 #workskin .do-alert .alert-body { padding: .9em .9em .7em; }
@@ -1166,15 +1147,15 @@
   #workskin .do-call,
   #workskin .do-lock,
   #workskin .notif-list,
-  #workskin .do-alert { width: 100%; max-width: 17em; }
+  #workskin .do-alert { width: 100%; max-width: 19em; }
   #workskin .do-email .email-key { display: block; min-width: 0; }
 }
+
 </style>
 <!-- Reading effects, print and reader toolbar. HTML page only, not for AO3. -->
 <style>
 /* Print: plain paper, no sea. HTML page only, not in the AO3 skin. */
 @media print {
-  #workskin::before { display: none; }
   #workskin { background: #FFFFFF; padding: 0; color: #000000; }
   #workskin .preface, #workskin #chapters, #workskin .afterword, #workskin .fic-page { background: #FFFFFF; border: 0; box-shadow: none; max-width: none; padding: 0; }
 }
@@ -1237,7 +1218,6 @@
 
 @media print { #workskin * { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; filter: none !important; } }
 
-  html, body { overflow-x: clip; }
   body { margin: 0; background: #05323A; }
   .reader-bar { position: sticky; top: 0; z-index: 50; padding: 8px 10px 10px; text-align: center; font-family: Inter, Arial, sans-serif; background: rgba(7,41,46,.96); border-bottom: 2px solid #E3DAC8; }
   .reader-bar .grp { display: inline-block; margin: 2px 8px; white-space: nowrap; }
