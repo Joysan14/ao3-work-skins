@@ -6,7 +6,7 @@
    Deep Ocean  #0C5F66   Reef Teal   #0F8FA0   Aqua Surge #46C6D1
    Seafoam Mist #BDECF0  Sandy Shore #E3DAC8   Wave Foam  #F7FAFC
    Ink (text)  #0B3338   Muted       #3F6F75
-   Default: sand cards on a sea background. Optional wrapper <div class="fic-page mode-light|mode-dark">
+   Default: sand cards on a teal-gradient sea. Optional wrapper <div class="fic-page mode-light|mode-dark">
    inside the chapter text gives a light or night-sea panel.
    AO3-safe: no variables, no grid/flex, no url(), floats only.
    ========================================================== */
@@ -16,22 +16,32 @@
 #workskin * { box-sizing: border-box; }
 
 #workskin {
+  position: relative;
+  z-index: 0;
   max-width: 54em;
   margin: 0 auto;
   padding: 2.5rem 1rem 3rem;
-  background-color: #0C5F66;
-  border-bottom: 6px solid #E3DAC8;
   color: #0B3338;
+  /* fallback colour, then the teal gradient: shallows at the top, deep water at the bottom */
+  background-color: #0C5F66;
+  background-image: linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
 }
 
-#workskin {
+/* Full-width sea: a gradient layer behind the box, stretched to the browser edges.
+   Same stops as the box above, so there is no seam. If a site strips this layer,
+   the box still shows the gradient. */
+#workskin::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  margin-left: -50vw;
   background-image:
-    linear-gradient(0deg, rgba(227,218,200,.55) 0, rgba(247,250,252,.16) 36px, transparent 120px),
-    radial-gradient(ellipse at 50% 0, rgba(189,236,240,.40), transparent 62%),
-    radial-gradient(ellipse at 8% 30%, rgba(70,198,209,.38), transparent 46%),
-    radial-gradient(ellipse at 96% 58%, rgba(189,236,240,.20), transparent 42%),
-    radial-gradient(ellipse at 20% 85%, rgba(70,198,209,.28), transparent 40%),
-    linear-gradient(180deg, #0C5F66 0%, #0F8FA0 50%, #0C5F66 100%);
+    radial-gradient(ellipse 60% 16% at 50% 0%, rgba(189,236,240,.40), transparent),
+    linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
 }
 
 /* ---------- 1b. AO3 NATIVE CONTAINERS (the sand cards) ----------
@@ -70,7 +80,13 @@
   font-size: 1em;
 }
 
-#workskin .userstuff { font-family: inherit; font-size: 1em; line-height: inherit; color: inherit; }
+#workskin .userstuff { font-family: inherit; font-size: 1em; line-height: inherit; color: inherit; text-align: left; }
+#workskin .userstuff .do-center,
+#workskin .userstuff .do-center p { text-align: center; }
+#workskin .userstuff .do-right,
+#workskin .userstuff .do-right p { text-align: right; }
+#workskin .userstuff .do-justify,
+#workskin .userstuff .do-justify p { text-align: justify; }
 #workskin .module { margin: 0 0 1.4em; }
 #workskin .module blockquote.userstuff { margin: 0; padding: 0; border: 0; background: none; }
 #workskin .module blockquote.userstuff > :first-child { margin-top: 0; }
@@ -78,7 +94,7 @@
 #workskin a:hover,
 #workskin a:focus { color: #0F8FA0; }
 
-#workskin .preface .title.heading,
+#workskin .preface .title,
 #workskin .preface h2.title {
   margin: 0;
   padding: 0;
@@ -89,7 +105,8 @@
   text-align: center;
   color: #0C5F66;
 }
-#workskin #chapters .preface .title { font-size: 1.6em; margin: 0 0 .6em; }
+#workskin #chapters .preface .title { font-size: 1.6em; margin: 0 0 .6em; font-weight: 600; text-align: center; }
+#workskin .preface .title a { color: #0C5F66; }
 #workskin .byline.heading,
 #workskin .preface h3.byline {
   margin: .6em 0 1.4em;
@@ -644,7 +661,7 @@
 #workskin .do-call .call-opt-r { float: right; }
 #workskin .do-call .call-buttons { overflow: hidden; padding: .7em 1.4em 1.2em; }
 #workskin .do-call .call-btn { display: block; width: 2.6em; height: 2.6em; border-radius: 50%; color: #FFFFFF; font-size: 1.1em; line-height: 2.6em; text-align: center; }
-#workskin .do-call .call-accept { float: left; background: #3FAE7A; }
+#workskin .do-call .call-accept { float: left; background: #1E8A57; }
 #workskin .do-call .call-decline { float: right; background: #D2453D; }
 #workskin .do-call .call-buttons-single .call-btn { float: none; margin: 0 auto; }
 #workskin .do-call .call-foot { padding: .5em 1em 1.1em; text-align: center; }
@@ -685,7 +702,7 @@
 #workskin .batt-20 .batt-fill,
 #workskin .batt-10 .batt-fill,
 #workskin .batt-5 .batt-fill { background: #D2453D; }
-#workskin .batt-charge .batt-fill { background: #3FAE7A; }
+#workskin .batt-charge .batt-fill { background: #1E8A57; }
 
 /* Lock screen */
 #workskin .do-lock {
@@ -738,7 +755,7 @@
   text-transform: none;
   vertical-align: middle;
 }
-#workskin .notif-icon-msg { background: #3FAE7A; }
+#workskin .notif-icon-msg { background: #1E8A57; }
 #workskin .notif-icon-mail { background: #3B86B5; }
 #workskin .notif-icon-bank { background: #0C5F66; }
 #workskin .notif-icon-alert,
@@ -775,7 +792,7 @@
 #workskin .do-alert .alert-batt { display: block; margin: 0 0 .5em; font-size: 1.4em; line-height: 1; color: #2F5C62; }
 #workskin .do-alert .alert-title { margin: 0 0 .3em; font-weight: 700; color: #0C5F66; }
 #workskin .do-alert .alert-text { margin: 0; color: #2F5C62; }
-#workskin .do-alert .alert-btn { display: block; padding: .6em; border-top: 1px solid #BCAF93; color: #0F8FA0; font-weight: 600; }
+#workskin .do-alert .alert-btn { display: block; padding: .6em; border-top: 1px solid #BCAF93; color: #0C5F66; font-weight: 600; }
 
 /* ==========================================================
    10. DARK MODE  (.fic-page.mode-dark) — night sea
@@ -990,6 +1007,18 @@
 #workskin .mode-light .do-lock .notif { background: rgba(247,250,252,.94); border-color: transparent; }
 #workskin .mode-light .do-alert .alert-btn { border-top-color: #A5D8DE; }
 
+#workskin .mode-light .do-call,
+#workskin .mode-light .do-lock,
+#workskin .mode-dark .do-call,
+#workskin .mode-dark .do-lock {
+  background-color: #0A4249;
+  background-image: linear-gradient(180deg, #0F8FA0, #0A4249 55%, #06323A);
+  border-color: #04272B;
+  color: #E3DAC8;
+}
+#workskin .mode-dark .do-call,
+#workskin .mode-dark .do-lock { border-color: #1D7A86; }
+
 /* Inside AO3 the mode class sits on a wrapper inside the sand card, so it becomes an inset panel */
 #workskin #chapters .fic-page.mode-light,
 #workskin #chapters .fic-page.mode-dark {
@@ -1000,6 +1029,80 @@
 }
 #workskin #chapters .fic-page.mode-light { background-color: #F7FAFC; border: 1px solid #A5D8DE; color: #0B3338; }
 #workskin #chapters .fic-page.mode-dark { background-color: #07292E; border: 1px solid #1D7A86; color: #D9EFF1; }
+
+/* ==========================================================
+   11b. ALIGNMENT — centred parts stay centred
+   Body text is left-aligned by inheritance (.userstuff). These rules are
+   deliberately more specific than any paragraph rule, so labels, scene
+   breaks, headers and phone screens can never be pulled back to the left.
+   ========================================================== */
+
+#workskin .userstuff .chapter-header,
+#workskin .userstuff .chapter-header p,
+#workskin .userstuff .chapter-header h2,
+#workskin .userstuff p.chapter-number,
+#workskin .userstuff .chapter-title,
+#workskin .userstuff p.chapter-subtitle,
+#workskin .userstuff .fic-header,
+#workskin .userstuff .fic-header p,
+#workskin .userstuff .fic-header h2,
+#workskin .userstuff p.timestamp,
+#workskin .userstuff .note-label,
+#workskin .userstuff .note-ending,
+#workskin .userstuff .author-note h3,
+#workskin .userstuff .end-notes-label,
+#workskin .userstuff .fic-credit,
+#workskin .userstuff .thought-stream,
+#workskin .userstuff .thought-stream p,
+#workskin .userstuff .do-system,
+#workskin .userstuff .do-system p,
+#workskin .userstuff .do-chat-head,
+#workskin .userstuff .do-chat-head p,
+#workskin .userstuff .do-day,
+#workskin .userstuff .do-day p,
+#workskin .userstuff .do-doc .insert-head,
+#workskin .userstuff .do-call,
+#workskin .userstuff .do-call .call-top,
+#workskin .userstuff .do-call .call-top p,
+#workskin .userstuff .do-call .call-foot,
+#workskin .userstuff .do-call .call-buttons-single,
+#workskin .userstuff .do-lock,
+#workskin .userstuff .do-lock .lock-clock,
+#workskin .userstuff .do-lock .lock-date,
+#workskin .userstuff .do-lock .lock-more,
+#workskin .userstuff .do-alert,
+#workskin .userstuff .do-alert p,
+#workskin .userstuff .do-center,
+#workskin .userstuff .do-center p { text-align: center; }
+
+/* scene breaks: the ornament is a block of its own, centred on the page */
+#workskin .userstuff hr.fic-divider,
+#workskin .userstuff hr.scene-break,
+#workskin .userstuff hr.scene-break-ocean,
+#workskin .userstuff hr.scene-break-symbol {
+  display: block;
+  width: auto;
+  text-align: center;
+}
+#workskin .userstuff hr.fic-divider::after,
+#workskin .userstuff hr.scene-break::after,
+#workskin .userstuff hr.scene-break-ocean::after,
+#workskin .userstuff hr.scene-break-symbol::after {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+/* parts of phone screens that must read left or right */
+#workskin .userstuff .do-call .call-lines,
+#workskin .userstuff .do-call .call-line,
+#workskin .userstuff .do-lock .lock-notifs,
+#workskin .userstuff .notif-list,
+#workskin .userstuff .notif,
+#workskin .userstuff .notif p { text-align: left; }
+#workskin .userstuff .do-call .call-line-out,
+#workskin .userstuff .do-right,
+#workskin .userstuff .do-right p { text-align: right; }
 
 /* ==========================================================
    12. RESPONSIVE — one set of rules, two breakpoints
