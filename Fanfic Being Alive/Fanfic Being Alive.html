@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Tide Remembers: a slow-burn coastal fic with text messages, emails, calls and journal pages, in a teal sea work skin.">
+<meta name="theme-color" content="#0C5F66">
 <title>The Tide Remembers &mdash; Seaside Escape Work Skin</title>
-<!-- Optional fonts for this preview. AO3 ignores them and uses the fallback stack. -->
+<!-- Optional web fonts. If they do not load, the Georgia/Arial fallback stack is used. AO3 ignores them. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
@@ -16,7 +18,7 @@
    Deep Ocean  #0C5F66   Reef Teal   #0F8FA0   Aqua Surge #46C6D1
    Seafoam Mist #BDECF0  Sandy Shore #E3DAC8   Wave Foam  #F7FAFC
    Ink (text)  #0B3338   Muted       #3F6F75
-   Default: sand cards on a sea background. Optional wrapper <div class="fic-page mode-light|mode-dark">
+   Default: sand cards on a teal-gradient sea. Optional wrapper <div class="fic-page mode-light|mode-dark">
    inside the chapter text gives a light or night-sea panel.
    AO3-safe: no variables, no grid/flex, no url(), floats only.
    ========================================================== */
@@ -26,22 +28,32 @@
 #workskin * { box-sizing: border-box; }
 
 #workskin {
+  position: relative;
+  z-index: 0;
   max-width: 54em;
   margin: 0 auto;
   padding: 2.5rem 1rem 3rem;
-  background-color: #0C5F66;
-  border-bottom: 6px solid #E3DAC8;
   color: #0B3338;
+  /* fallback colour, then the teal gradient: shallows at the top, deep water at the bottom */
+  background-color: #0C5F66;
+  background-image: linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
 }
 
-#workskin {
+/* Full-width sea: a gradient layer behind the box, stretched to the browser edges.
+   Same stops as the box above, so there is no seam. If a site strips this layer,
+   the box still shows the gradient. */
+#workskin::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  margin-left: -50vw;
   background-image:
-    linear-gradient(0deg, rgba(227,218,200,.55) 0, rgba(247,250,252,.16) 36px, transparent 120px),
-    radial-gradient(ellipse at 50% 0, rgba(189,236,240,.40), transparent 62%),
-    radial-gradient(ellipse at 8% 30%, rgba(70,198,209,.38), transparent 46%),
-    radial-gradient(ellipse at 96% 58%, rgba(189,236,240,.20), transparent 42%),
-    radial-gradient(ellipse at 20% 85%, rgba(70,198,209,.28), transparent 40%),
-    linear-gradient(180deg, #0C5F66 0%, #0F8FA0 50%, #0C5F66 100%);
+    radial-gradient(ellipse 60% 16% at 50% 0%, rgba(189,236,240,.40), transparent),
+    linear-gradient(180deg, #2BB3C0 0%, #0F8FA0 28%, #0C5F66 62%, #084852 84%, #05323A 100%);
 }
 
 /* ---------- 1b. AO3 NATIVE CONTAINERS (the sand cards) ----------
@@ -80,7 +92,13 @@
   font-size: 1em;
 }
 
-#workskin .userstuff { font-family: inherit; font-size: 1em; line-height: inherit; color: inherit; }
+#workskin .userstuff { font-family: inherit; font-size: 1em; line-height: inherit; color: inherit; text-align: left; }
+#workskin .userstuff .do-center,
+#workskin .userstuff .do-center p { text-align: center; }
+#workskin .userstuff .do-right,
+#workskin .userstuff .do-right p { text-align: right; }
+#workskin .userstuff .do-justify,
+#workskin .userstuff .do-justify p { text-align: justify; }
 #workskin .module { margin: 0 0 1.4em; }
 #workskin .module blockquote.userstuff { margin: 0; padding: 0; border: 0; background: none; }
 #workskin .module blockquote.userstuff > :first-child { margin-top: 0; }
@@ -88,7 +106,7 @@
 #workskin a:hover,
 #workskin a:focus { color: #0F8FA0; }
 
-#workskin .preface .title.heading,
+#workskin .preface .title,
 #workskin .preface h2.title {
   margin: 0;
   padding: 0;
@@ -99,7 +117,8 @@
   text-align: center;
   color: #0C5F66;
 }
-#workskin #chapters .preface .title { font-size: 1.6em; margin: 0 0 .6em; }
+#workskin #chapters .preface .title { font-size: 1.6em; margin: 0 0 .6em; font-weight: 600; text-align: center; }
+#workskin .preface .title a { color: #0C5F66; }
 #workskin .byline.heading,
 #workskin .preface h3.byline {
   margin: .6em 0 1.4em;
@@ -654,7 +673,7 @@
 #workskin .do-call .call-opt-r { float: right; }
 #workskin .do-call .call-buttons { overflow: hidden; padding: .7em 1.4em 1.2em; }
 #workskin .do-call .call-btn { display: block; width: 2.6em; height: 2.6em; border-radius: 50%; color: #FFFFFF; font-size: 1.1em; line-height: 2.6em; text-align: center; }
-#workskin .do-call .call-accept { float: left; background: #3FAE7A; }
+#workskin .do-call .call-accept { float: left; background: #1E8A57; }
 #workskin .do-call .call-decline { float: right; background: #D2453D; }
 #workskin .do-call .call-buttons-single .call-btn { float: none; margin: 0 auto; }
 #workskin .do-call .call-foot { padding: .5em 1em 1.1em; text-align: center; }
@@ -695,7 +714,7 @@
 #workskin .batt-20 .batt-fill,
 #workskin .batt-10 .batt-fill,
 #workskin .batt-5 .batt-fill { background: #D2453D; }
-#workskin .batt-charge .batt-fill { background: #3FAE7A; }
+#workskin .batt-charge .batt-fill { background: #1E8A57; }
 
 /* Lock screen */
 #workskin .do-lock {
@@ -748,7 +767,7 @@
   text-transform: none;
   vertical-align: middle;
 }
-#workskin .notif-icon-msg { background: #3FAE7A; }
+#workskin .notif-icon-msg { background: #1E8A57; }
 #workskin .notif-icon-mail { background: #3B86B5; }
 #workskin .notif-icon-bank { background: #0C5F66; }
 #workskin .notif-icon-alert,
@@ -785,7 +804,7 @@
 #workskin .do-alert .alert-batt { display: block; margin: 0 0 .5em; font-size: 1.4em; line-height: 1; color: #2F5C62; }
 #workskin .do-alert .alert-title { margin: 0 0 .3em; font-weight: 700; color: #0C5F66; }
 #workskin .do-alert .alert-text { margin: 0; color: #2F5C62; }
-#workskin .do-alert .alert-btn { display: block; padding: .6em; border-top: 1px solid #BCAF93; color: #0F8FA0; font-weight: 600; }
+#workskin .do-alert .alert-btn { display: block; padding: .6em; border-top: 1px solid #BCAF93; color: #0C5F66; font-weight: 600; }
 
 /* ==========================================================
    10. DARK MODE  (.fic-page.mode-dark) — night sea
@@ -1000,6 +1019,18 @@
 #workskin .mode-light .do-lock .notif { background: rgba(247,250,252,.94); border-color: transparent; }
 #workskin .mode-light .do-alert .alert-btn { border-top-color: #A5D8DE; }
 
+#workskin .mode-light .do-call,
+#workskin .mode-light .do-lock,
+#workskin .mode-dark .do-call,
+#workskin .mode-dark .do-lock {
+  background-color: #0A4249;
+  background-image: linear-gradient(180deg, #0F8FA0, #0A4249 55%, #06323A);
+  border-color: #04272B;
+  color: #E3DAC8;
+}
+#workskin .mode-dark .do-call,
+#workskin .mode-dark .do-lock { border-color: #1D7A86; }
+
 /* Inside AO3 the mode class sits on a wrapper inside the sand card, so it becomes an inset panel */
 #workskin #chapters .fic-page.mode-light,
 #workskin #chapters .fic-page.mode-dark {
@@ -1010,6 +1041,80 @@
 }
 #workskin #chapters .fic-page.mode-light { background-color: #F7FAFC; border: 1px solid #A5D8DE; color: #0B3338; }
 #workskin #chapters .fic-page.mode-dark { background-color: #07292E; border: 1px solid #1D7A86; color: #D9EFF1; }
+
+/* ==========================================================
+   11b. ALIGNMENT — centred parts stay centred
+   Body text is left-aligned by inheritance (.userstuff). These rules are
+   deliberately more specific than any paragraph rule, so labels, scene
+   breaks, headers and phone screens can never be pulled back to the left.
+   ========================================================== */
+
+#workskin .userstuff .chapter-header,
+#workskin .userstuff .chapter-header p,
+#workskin .userstuff .chapter-header h2,
+#workskin .userstuff p.chapter-number,
+#workskin .userstuff .chapter-title,
+#workskin .userstuff p.chapter-subtitle,
+#workskin .userstuff .fic-header,
+#workskin .userstuff .fic-header p,
+#workskin .userstuff .fic-header h2,
+#workskin .userstuff p.timestamp,
+#workskin .userstuff .note-label,
+#workskin .userstuff .note-ending,
+#workskin .userstuff .author-note h3,
+#workskin .userstuff .end-notes-label,
+#workskin .userstuff .fic-credit,
+#workskin .userstuff .thought-stream,
+#workskin .userstuff .thought-stream p,
+#workskin .userstuff .do-system,
+#workskin .userstuff .do-system p,
+#workskin .userstuff .do-chat-head,
+#workskin .userstuff .do-chat-head p,
+#workskin .userstuff .do-day,
+#workskin .userstuff .do-day p,
+#workskin .userstuff .do-doc .insert-head,
+#workskin .userstuff .do-call,
+#workskin .userstuff .do-call .call-top,
+#workskin .userstuff .do-call .call-top p,
+#workskin .userstuff .do-call .call-foot,
+#workskin .userstuff .do-call .call-buttons-single,
+#workskin .userstuff .do-lock,
+#workskin .userstuff .do-lock .lock-clock,
+#workskin .userstuff .do-lock .lock-date,
+#workskin .userstuff .do-lock .lock-more,
+#workskin .userstuff .do-alert,
+#workskin .userstuff .do-alert p,
+#workskin .userstuff .do-center,
+#workskin .userstuff .do-center p { text-align: center; }
+
+/* scene breaks: the ornament is a block of its own, centred on the page */
+#workskin .userstuff hr.fic-divider,
+#workskin .userstuff hr.scene-break,
+#workskin .userstuff hr.scene-break-ocean,
+#workskin .userstuff hr.scene-break-symbol {
+  display: block;
+  width: auto;
+  text-align: center;
+}
+#workskin .userstuff hr.fic-divider::after,
+#workskin .userstuff hr.scene-break::after,
+#workskin .userstuff hr.scene-break-ocean::after,
+#workskin .userstuff hr.scene-break-symbol::after {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+/* parts of phone screens that must read left or right */
+#workskin .userstuff .do-call .call-lines,
+#workskin .userstuff .do-call .call-line,
+#workskin .userstuff .do-lock .lock-notifs,
+#workskin .userstuff .notif-list,
+#workskin .userstuff .notif,
+#workskin .userstuff .notif p { text-align: left; }
+#workskin .userstuff .do-call .call-line-out,
+#workskin .userstuff .do-right,
+#workskin .userstuff .do-right p { text-align: right; }
 
 /* ==========================================================
    12. RESPONSIVE — one set of rules, two breakpoints
@@ -1064,25 +1169,100 @@
   #workskin .do-alert { width: 100%; max-width: 17em; }
   #workskin .do-email .email-key { display: block; min-width: 0; }
 }
-
 </style>
-<!-- Preview-only styles. Not needed on AO3. -->
+<!-- Reading effects, print and reader toolbar. HTML page only, not for AO3. -->
 <style>
-  body { margin: 0; background: #0C5F66; }
-  #workskin { max-width: none; }
-  .preview-bar { text-align: center; padding: 12px; font-family: Inter, Arial, sans-serif; background: #07292E; border-bottom: 3px solid #E3DAC8; }
-  .preview-bar span { display: block; margin-bottom: 4px; color: #BDECF0; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-  .preview-bar button { margin: 3px; padding: 8px 16px; border: 1px solid #46C6D1; border-radius: 2em; background: #F7FAFC; color: #0C5F66; cursor: pointer; font-size: 14px; font-weight: 600; }
-  .preview-bar button.on { background: #46C6D1; color: #07292E; }
+/* Print: plain paper, no sea. HTML page only, not in the AO3 skin. */
+@media print {
+  #workskin::before { display: none; }
+  #workskin { background: #FFFFFF; padding: 0; color: #000000; }
+  #workskin .preface, #workskin #chapters, #workskin .afterword, #workskin .fic-page { background: #FFFFFF; border: 0; box-shadow: none; max-width: none; padding: 0; }
+}
+/* ==========================================================
+   READING EFFECTS (HTML page only; AO3 does not allow these) — scroll-driven, readable at every moment
+   Text starts slightly softened as it rises into view and finishes fully
+   crisp at normal contrast. Only runs where the browser supports scroll
+   timelines and the reader has not asked for reduced motion.
+   ========================================================== */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes tide-in { from { opacity: .35; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes thought-clear { from { opacity: .4; filter: blur(1.2px); letter-spacing: .05em; } to { opacity: 1; filter: none; letter-spacing: normal; } }
+    @keyframes title-settle { from { opacity: .3; letter-spacing: .14em; } to { opacity: 1; letter-spacing: .02em; } }
+    @keyframes ornament-open { from { opacity: .15; transform: scaleX(.6); } to { opacity: 1; transform: none; } }
+
+    #workskin .chapter-content > p,
+    #workskin .chapter-content > .do-book p,
+    #workskin .chapter-content > ol,
+    #workskin .chapter-content > .insert,
+    #workskin .chapter-content > .memory,
+    #workskin .chapter-content > blockquote,
+    #workskin .chapter-content > .fic-figure {
+      animation: tide-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    #workskin .thought-block,
+    #workskin .thought-stream,
+    #workskin p .thought {
+      animation: thought-clear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    #workskin .chapter-title {
+      animation: title-settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+    #workskin hr.fic-divider,
+    #workskin hr.scene-break,
+    #workskin hr.scene-break-ocean,
+    #workskin hr.scene-break-symbol {
+      animation: ornament-open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+    /* keep the cursor-free, tap-free parts steady: phone screens fade only */
+    #workskin .chapter-content > .do-call,
+    #workskin .chapter-content > .do-lock { animation-name: tide-in; }
+  }
+}
+
+/* Fallback used by the HTML page's small script in browsers without scroll timelines */
+@media (prefers-reduced-motion: no-preference) {
+  html.js-reveal #workskin .reveal { opacity: .35; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  html.js-reveal #workskin .reveal.seen { opacity: 1; transform: none; }
+}
+
+@media print { #workskin * { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; filter: none !important; } }
+
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: #05323A; }
+  .reader-bar { position: sticky; top: 0; z-index: 50; padding: 8px 10px 10px; text-align: center; font-family: Inter, Arial, sans-serif; background: rgba(7,41,46,.96); border-bottom: 2px solid #E3DAC8; }
+  .reader-bar .grp { display: inline-block; margin: 2px 8px; white-space: nowrap; }
+  .reader-bar .lbl { margin-right: 4px; color: #BDECF0; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+  .reader-bar button { margin: 2px; padding: 6px 13px; border: 1px solid #46C6D1; border-radius: 2em; background: #F7FAFC; color: #0C5F66; cursor: pointer; font-size: 13px; font-weight: 600; }
+  .reader-bar button.on { background: #46C6D1; color: #07292E; }
+  .reader-bar button:focus-visible { outline: 2px solid #F7FAFC; outline-offset: 2px; }
+  .progress { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: #46C6D1; }
+  html.no-fx #workskin * { animation: none !important; }
+  html.no-fx #workskin .reveal { opacity: 1 !important; transform: none !important; }
+  .to-top { position: fixed; right: 14px; bottom: 14px; z-index: 50; padding: 8px 12px; border: 1px solid #46C6D1; border-radius: 2em; background: #F7FAFC; color: #0C5F66; font: 600 13px Inter, Arial, sans-serif; text-decoration: none; }
+  @media print { .reader-bar, .to-top { display: none; } body { background: #fff; } }
 </style>
 </head>
 <body>
 
-<div class="preview-bar">
-  <span>Chapter one panel mode</span>
-  <button type="button" class="on" onclick="setMode('', this)">Sand (default)</button>
-  <button type="button" onclick="setMode('mode-light', this)">Light</button>
-  <button type="button" onclick="setMode('mode-dark', this)">Dark</button>
+<a id="top"></a>
+<div class="reader-bar" role="toolbar" aria-label="Reading options">
+  <span class="grp"><span class="lbl">Panel</span>
+    <button type="button" class="on" data-mode="">Sand</button><button type="button" data-mode="mode-light">Light</button><button type="button" data-mode="mode-dark">Dark</button></span>
+  <span class="grp"><span class="lbl">Text</span>
+    <button type="button" id="smaller" aria-label="Smaller text">A&minus;</button><button type="button" id="larger" aria-label="Larger text">A+</button></span>
+  <span class="grp"><span class="lbl">Effects</span><button type="button" id="fx" class="on">On</button></span>
+  <span class="grp"><button type="button" onclick="window.print()">Print</button></span>
+  <div class="progress" id="progress"></div>
 </div>
 
 <!-- ============ PASTE-READY MARKUP STARTS HERE ============
@@ -1098,7 +1278,8 @@
   Notes       .fic-metadata (.fic-facts .fic-tags)  .fic-warning  .author-note  .end-notes  .chapter-nav  .fic-credit
   Inserts     .do-chat .do-email .do-post .do-notify .do-system .do-letter .do-diary .do-doc .do-transcript
               .do-call .do-lock .notif-list .do-alert  (all but the phone ones also carry class "insert")
-  Panels      <div class="fic-page mode-light"> or "mode-dark" around any part of the chapter text
+  Title block .fic-header (.fic-kicker .fic-title .fic-subtitle)   Rules: .insert-rule   Call screens: .call-buttons-single
+  Panels      <div class="fic-page mode-light"> or "mode-dark" around any part of the chapter text. Do not nest one panel inside another.
 ============================================================ -->
 <div id="workskin">
 
@@ -1411,6 +1592,8 @@
       <p>Mara started the engine. In the mirror, the pier lamps went out one by one, as if something was walking the length of it, switching them off behind itself.</p>
 
     </div>
+      </div>
+      <div class="fic-page">
 
     <hr class="fic-divider">
 
@@ -1469,6 +1652,70 @@
     </div>
 
       </div>
+      <div class="fic-page">
+
+    <hr class="scene-break-line">
+
+    <div class="chapter-header">
+      <p class="chapter-number">Chapter Three</p>
+      <h2 class="chapter-title">Tide Tables</h2>
+      <p class="chapter-subtitle">Every format on one page, for copying into your own chapters.</p>
+    </div>
+
+    <div class="chapter-content">
+
+      <div class="fic-header">
+        <p class="fic-kicker">Part Two</p>
+        <h2 class="fic-title">The Long Way Back</h2>
+        <p class="fic-subtitle">A title block you can drop in front of any arc.</p>
+      </div>
+
+      <p class="timestamp">Text styles &middot; Wednesday, 07:15</p>
+
+      <p>Plain narration reads left. <span class="smallcaps">Small caps work for names and places</span>, <span class="whisper">whispers sit lower and softer</span>, and <span class="shout">shouts stand up straight</span>. <span class="sfx">Crash</span> marks a sound.</p>
+      <div class="do-right"><p>&mdash; and a right-aligned sign-off, like a signature.</p></div>
+      <div class="do-center"><p><em>A centred line, for a song title or a place name.</em></p></div>
+
+      <h4>Every scene break</h4>
+      <hr class="fic-divider">
+      <hr class="scene-break">
+      <hr class="scene-break-ocean">
+      <hr class="scene-break-symbol">
+      <hr class="scene-break-line">
+
+      <div class="memory">
+        <span class="memory-label">Memory</span>
+        <p>Her mother's voice, low and certain: <em>the sea gives back what it keeps, but never on your schedule.</em></p>
+      </div>
+
+      <!-- Outgoing call, one button -->
+      <div class="insert do-call">
+        <div class="call-top">
+          <p class="call-name">Jun</p>
+          <p class="call-number">Mobile</p>
+          <span class="call-avatar">J</span>
+          <p class="call-state">Calling&hellip;</p>
+        </div>
+        <div class="call-buttons call-buttons-single"><span class="call-btn call-decline">&#10005;</span></div>
+      </div>
+
+      <!-- Email with a divider -->
+      <div class="insert do-email">
+        <div class="insert-head">
+          <p class="email-row"><span class="email-key">From</span>Harbour Office</p>
+          <p class="email-row"><span class="email-key">To</span>Mara</p>
+          <p class="email-row"><span class="email-key">Subject</span><span class="email-subject">Keys ready for collection</span></p>
+        </div>
+        <div class="insert-body">
+          <p>The boathouse keys are at the front desk until Friday.</p>
+          <hr class="insert-rule">
+          <p class="email-sig">Harbour Office</p>
+        </div>
+      </div>
+
+    </div>
+
+      </div>
     </div>
   </div>
 
@@ -1495,15 +1742,56 @@
 </div>
 <!-- ============ PASTE-READY MARKUP ENDS HERE ============ -->
 
+<a class="to-top" href="#top">Top &uarr;</a>
+
 <script>
-  /* Preview only: switches the mode class on the chapter wrapper. Not used on AO3. */
-  function setMode(cls, btn) {
+  /* Reader toolbar. Preview only: not used on AO3. */
+  (function () {
+    var root = document.documentElement, size = 1.05;
     var page = document.getElementById('ficpage');
-    page.className = 'fic-page' + (cls ? ' ' + cls : '');
-    var bs = document.querySelectorAll('.preview-bar button');
-    for (var i = 0; i < bs.length; i++) bs[i].className = '';
-    btn.className = 'on';
-  }
+    var chapters = document.getElementById('chapters');
+
+    /* panel mode on chapter one */
+    var modeBtns = document.querySelectorAll('[data-mode]');
+    for (var i = 0; i < modeBtns.length; i++) modeBtns[i].onclick = function () {
+      page.className = 'fic-page' + (this.getAttribute('data-mode') ? ' ' + this.getAttribute('data-mode') : '');
+      for (var j = 0; j < modeBtns.length; j++) modeBtns[j].className = '';
+      this.className = 'on';
+    };
+
+    /* text size */
+    function setSize(v) { size = Math.max(.9, Math.min(1.4, v)); chapters.style.fontSize = size + 'em'; }
+    document.getElementById('smaller').onclick = function () { setSize(size - .08); };
+    document.getElementById('larger').onclick = function () { setSize(size + .08); };
+
+    /* effects on/off */
+    var fx = document.getElementById('fx');
+    fx.onclick = function () {
+      var off = root.classList.toggle('no-fx');
+      fx.textContent = off ? 'Off' : 'On';
+      fx.className = off ? '' : 'on';
+    };
+
+    /* reading progress */
+    var bar = document.getElementById('progress');
+    function prog() {
+      var h = root.scrollHeight - root.clientHeight;
+      bar.style.width = (h > 0 ? (root.scrollTop || document.body.scrollTop) / h * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', prog, { passive: true }); prog();
+
+    /* fallback reveal for browsers without scroll timelines */
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var native = window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
+    if (!native && !calm && 'IntersectionObserver' in window) {
+      root.classList.add('js-reveal');
+      var els = document.querySelectorAll('#workskin .chapter-content > p, #workskin .chapter-content > .insert, #workskin .chapter-content > .memory, #workskin .chapter-content > blockquote, #workskin .thought-block, #workskin .thought-stream');
+      var io = new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('seen'); io.unobserve(x.target); } });
+      }, { threshold: .12 });
+      for (var k = 0; k < els.length; k++) { els[k].classList.add('reveal'); io.observe(els[k]); }
+    }
+  })();
 </script>
 </body>
 </html>
