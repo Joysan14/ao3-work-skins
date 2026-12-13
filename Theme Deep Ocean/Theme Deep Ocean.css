@@ -85,9 +85,9 @@
   text-align:center;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-title,
-#workskin .fic-page:not(.mode-parchment) .do-title,
-#workskin .fic-page:not(.mode-parchment) .preface .title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .fic-title,
+#workskin:not(.mode-parchment) .do-title,
+#workskin:not(.mode-parchment) .preface .title { color:#FFFFFF; }
 #workskin .mode-parchment .fic-title,
 #workskin .mode-parchment .do-title,
 #workskin .mode-parchment .preface .title { color:#3A377C; }
@@ -104,8 +104,8 @@
   text-align:center;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .chapter-title,
-#workskin .fic-page:not(.mode-parchment) .do-chapter-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .chapter-title,
+#workskin:not(.mode-parchment) .do-chapter-title { color:#FFFFFF; }
 #workskin .mode-parchment .chapter-title,
 #workskin .mode-parchment .do-chapter-title { color:#3A377C; }
 #workskin .fic-subtitle,
@@ -121,10 +121,10 @@
   text-align:center;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-subtitle,
-#workskin .fic-page:not(.mode-parchment) .chapter-subtitle,
-#workskin .fic-page:not(.mode-parchment) .do-subtitle,
-#workskin .fic-page:not(.mode-parchment) .do-chapter-sub { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .fic-subtitle,
+#workskin:not(.mode-parchment) .chapter-subtitle,
+#workskin:not(.mode-parchment) .do-subtitle,
+#workskin:not(.mode-parchment) .do-chapter-sub { color:#B4C6E2; }
 #workskin .mode-parchment .fic-subtitle,
 #workskin .mode-parchment .chapter-subtitle,
 #workskin .mode-parchment .do-subtitle,
@@ -152,17 +152,17 @@
   text-transform:uppercase;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-kicker,
-#workskin .fic-page:not(.mode-parchment) .chapter-number,
-#workskin .fic-page:not(.mode-parchment) .do-chapter-num,
-#workskin .fic-page:not(.mode-parchment) .note-label,
-#workskin .fic-page:not(.mode-parchment) .fic-label,
-#workskin .fic-page:not(.mode-parchment) .end-notes-label,
-#workskin .fic-page:not(.mode-parchment) .insert-label,
-#workskin .fic-page:not(.mode-parchment) .do-tag,
-#workskin .fic-page:not(.mode-parchment) .do-note-title,
-#workskin .fic-page:not(.mode-parchment) .do-label,
-#workskin .fic-page:not(.mode-parchment) .do-pov { color:#82D7E1; }
+#workskin:not(.mode-parchment) .fic-kicker,
+#workskin:not(.mode-parchment) .chapter-number,
+#workskin:not(.mode-parchment) .do-chapter-num,
+#workskin:not(.mode-parchment) .note-label,
+#workskin:not(.mode-parchment) .fic-label,
+#workskin:not(.mode-parchment) .end-notes-label,
+#workskin:not(.mode-parchment) .insert-label,
+#workskin:not(.mode-parchment) .do-tag,
+#workskin:not(.mode-parchment) .do-note-title,
+#workskin:not(.mode-parchment) .do-label,
+#workskin:not(.mode-parchment) .do-pov { color:#82D7E1; }
 #workskin .mode-parchment .fic-kicker,
 #workskin .mode-parchment .chapter-number,
 #workskin .mode-parchment .do-chapter-num,
@@ -186,14 +186,14 @@
   border-radius:1em;
   font-size:1em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-label { background:#1F4477; }
+#workskin:not(.mode-parchment) .do-label { background:#1F4477; }
 #workskin .mode-parchment .do-label { background:#EFE3F0; }
 #workskin .fic-kicker a,
 #workskin .fic-kicker a:link {
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-kicker a,
-#workskin .fic-page:not(.mode-parchment) .fic-kicker a:link { color:#82D7E1; }
+#workskin:not(.mode-parchment) .fic-kicker a,
+#workskin:not(.mode-parchment) .fic-kicker a:link { color:#82D7E1; }
 #workskin .mode-parchment .fic-kicker a,
 #workskin .mode-parchment .fic-kicker a:link { color:#1B5F83; }
 #workskin .do-pov {
@@ -201,7 +201,7 @@
   margin:2em 0 1.2em;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .do-pov { color:#D2BCF0; }
+#workskin:not(.mode-parchment) .do-pov { color:#D2BCF0; }
 #workskin .mode-parchment .do-pov { color:#5A3B7C; }
 #workskin .do-pov:before,
 #workskin .do-pov:after {
@@ -219,14 +219,14 @@
   border-top:2px solid #2483B3;
   border-bottom:2px solid #CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chapter { border-top:2px solid #82D7E1; border-bottom:2px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-chapter { border-top:2px solid #82D7E1; border-bottom:2px solid #CB9FBF; }
 #workskin .mode-parchment .do-chapter { border-top:2px solid #2483B3; border-bottom:2px solid #B9779F; }
 #workskin .do-chapter-orn {
   display:block;
   color:#634585;
   letter-spacing:.6em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chapter-orn { color:#D2BCF0; }
+#workskin:not(.mode-parchment) .do-chapter-orn { color:#D2BCF0; }
 #workskin .mode-parchment .do-chapter-orn { color:#5A3B7C; }
 
 /* ===== METADATA, NOTES ===== */
@@ -243,8 +243,8 @@
   line-height:1.6;
   text-align:left;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-metadata,
-#workskin .fic-page:not(.mode-parchment) .do-meta { background:#1F4477; border:1px solid #3D639A; border-top:3px solid #82D7E1; }
+#workskin:not(.mode-parchment) .fic-metadata,
+#workskin:not(.mode-parchment) .do-meta { background:#1F4477; border:1px solid #3D639A; border-top:3px solid #82D7E1; }
 #workskin .mode-parchment .fic-metadata,
 #workskin .mode-parchment .do-meta { background:#EFE3F0; border:1px solid #D3BCD6; border-top:3px solid #2483B3; }
 #workskin .fic-section {
@@ -269,9 +269,9 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-metadata dt,
-#workskin .fic-page:not(.mode-parchment) .do-meta dt,
-#workskin .fic-page:not(.mode-parchment) .do-dossier dt { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .fic-metadata dt,
+#workskin:not(.mode-parchment) .do-meta dt,
+#workskin:not(.mode-parchment) .do-dossier dt { color:#B4C6E2; }
 #workskin .mode-parchment .fic-metadata dt,
 #workskin .mode-parchment .do-meta dt,
 #workskin .mode-parchment .do-dossier dt { color:#56507A; }
@@ -295,8 +295,8 @@
   border-radius:1em;
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-tag,
-#workskin .fic-page:not(.mode-parchment) .do-chip { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .fic-tag,
+#workskin:not(.mode-parchment) .do-chip { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .fic-tag,
 #workskin .mode-parchment .do-chip { background:#FFFFFF; border:1px solid #D3BCD6; color:#1D1F42; }
 #workskin .author-note,
@@ -312,10 +312,10 @@
   line-height:1.65;
   text-align:left;
 }
-#workskin .fic-page:not(.mode-parchment) .author-note,
-#workskin .fic-page:not(.mode-parchment) .do-note,
-#workskin .fic-page:not(.mode-parchment) .end-notes,
-#workskin .fic-page:not(.mode-parchment) .do-endnotes { background:#163665; border:1px solid #3D639A; border-top:3px solid #B79AD6; }
+#workskin:not(.mode-parchment) .author-note,
+#workskin:not(.mode-parchment) .do-note,
+#workskin:not(.mode-parchment) .end-notes,
+#workskin:not(.mode-parchment) .do-endnotes { background:#163665; border:1px solid #3D639A; border-top:3px solid #B79AD6; }
 #workskin .mode-parchment .author-note,
 #workskin .mode-parchment .do-note,
 #workskin .mode-parchment .end-notes,
@@ -328,14 +328,14 @@
   text-align:center;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .author-note h3 { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .author-note h3 { color:#FFFFFF; }
 #workskin .mode-parchment .author-note h3 { color:#3A377C; }
 #workskin .note-ending {
   text-align:center;
   font-style:italic;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .note-ending { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .note-ending { color:#FFFFFF; }
 #workskin .mode-parchment .note-ending { color:#3A377C; }
 #workskin .end-notes .end-notes,
 #workskin .end-notes blockquote {
@@ -353,7 +353,7 @@
   font-size:.8em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-disclaimer { border-top:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-disclaimer { border-top:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .do-disclaimer { border-top:1px solid #D3BCD6; color:#56507A; }
 
 /* ===== 2. NARRATION AND DIALOGUE (upright, ink) ===== */
@@ -367,8 +367,8 @@
   line-height:.85;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) p.dropcap::first-letter,
-#workskin .fic-page:not(.mode-parchment) .do-dropcap { color:#D2BCF0; }
+#workskin:not(.mode-parchment) p.dropcap::first-letter,
+#workskin:not(.mode-parchment) .do-dropcap { color:#D2BCF0; }
 #workskin .mode-parchment p.dropcap::first-letter,
 #workskin .mode-parchment .do-dropcap { color:#5A3B7C; }
 #workskin .do-lead {
@@ -395,8 +395,8 @@
   font-style:italic;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .thought,
-#workskin .fic-page:not(.mode-parchment) .do-th { color:#D2BCF0; }
+#workskin:not(.mode-parchment) .thought,
+#workskin:not(.mode-parchment) .do-th { color:#D2BCF0; }
 #workskin .mode-parchment .thought,
 #workskin .mode-parchment .do-th { color:#5A3B7C; }
 #workskin .thought-plain,
@@ -407,8 +407,8 @@
   font-style:italic;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .thought-plain,
-#workskin .fic-page:not(.mode-parchment) p.do-thought { color:#D2BCF0; }
+#workskin:not(.mode-parchment) .thought-plain,
+#workskin:not(.mode-parchment) p.do-thought { color:#D2BCF0; }
 #workskin .mode-parchment .thought-plain,
 #workskin .mode-parchment p.do-thought { color:#5A3B7C; }
 #workskin p.thought,
@@ -420,8 +420,8 @@
   font-style:italic;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) p.thought,
-#workskin .fic-page:not(.mode-parchment) p.do-thought-bar { border-left:3px solid #B79AD6; color:#D2BCF0; }
+#workskin:not(.mode-parchment) p.thought,
+#workskin:not(.mode-parchment) p.do-thought-bar { border-left:3px solid #B79AD6; color:#D2BCF0; }
 #workskin .mode-parchment p.thought,
 #workskin .mode-parchment p.do-thought-bar { border-left:3px solid #906FAC; color:#5A3B7C; }
 #workskin .thought-block {
@@ -431,7 +431,7 @@
   font-style:italic;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .thought-block { border-left:4px dotted #B79AD6; color:#D2BCF0; }
+#workskin:not(.mode-parchment) .thought-block { border-left:4px dotted #B79AD6; color:#D2BCF0; }
 #workskin .mode-parchment .thought-block { border-left:4px dotted #906FAC; color:#5A3B7C; }
 #workskin .thought-who {
   display:block;
@@ -444,7 +444,7 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .thought-who { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .thought-who { color:#B4C6E2; }
 #workskin .mode-parchment .thought-who { color:#56507A; }
 #workskin .thought-stream {
   max-width:26em;
@@ -457,7 +457,7 @@
   letter-spacing:.06em;
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .thought-stream { border-top:2px dotted #B79AD6; border-bottom:2px dotted #B79AD6; color:#D2BCF0; }
+#workskin:not(.mode-parchment) .thought-stream { border-top:2px dotted #B79AD6; border-bottom:2px dotted #B79AD6; color:#D2BCF0; }
 #workskin .mode-parchment .thought-stream { border-top:2px dotted #906FAC; border-bottom:2px dotted #906FAC; color:#5A3B7C; }
 #workskin .thought-block p:last-child,
 #workskin .thought-stream p:last-child {
@@ -477,8 +477,8 @@
   font-style:normal;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-quote,
-#workskin .fic-page:not(.mode-parchment) blockquote.fic-quote { background:#173F63; border-left:6px solid #82D7E1; color:#FFFFFF; }
+#workskin:not(.mode-parchment) .fic-quote,
+#workskin:not(.mode-parchment) blockquote.fic-quote { background:#173F63; border-left:6px solid #82D7E1; color:#FFFFFF; }
 #workskin .mode-parchment .fic-quote,
 #workskin .mode-parchment blockquote.fic-quote { background:#E3F2F5; border-left:6px solid #2483B3; color:#3A377C; }
 #workskin .fic-quote p:last-child {
@@ -496,9 +496,9 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .fic-quote cite,
-#workskin .fic-page:not(.mode-parchment) .do-epigraph cite,
-#workskin .fic-page:not(.mode-parchment) .do-pull cite { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .fic-quote cite,
+#workskin:not(.mode-parchment) .do-epigraph cite,
+#workskin:not(.mode-parchment) .do-pull cite { color:#B4C6E2; }
 #workskin .mode-parchment .fic-quote cite,
 #workskin .mode-parchment .do-epigraph cite,
 #workskin .mode-parchment .do-pull cite { color:#56507A; }
@@ -510,7 +510,7 @@
   font-style:italic;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-epigraph { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-epigraph { color:#B4C6E2; }
 #workskin .mode-parchment .do-epigraph { color:#56507A; }
 #workskin .do-pull {
   margin:2em 0;
@@ -526,7 +526,7 @@
   text-align:center;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-pull { border-top:3px double #CB9FBF; border-bottom:3px double #CB9FBF; color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-pull { border-top:3px double #CB9FBF; border-bottom:3px double #CB9FBF; color:#EDBBDB; }
 #workskin .mode-parchment .do-pull { border-top:3px double #B9779F; border-bottom:3px double #B9779F; color:#85396B; }
 
 /* ===== 5. TIME SHIFTS AND VERSE ===== */
@@ -537,12 +537,12 @@
   border:0;
   border-left:4px solid #CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-flashback { background:#3A2F58; border-left:4px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-flashback { background:#3A2F58; border-left:4px solid #CB9FBF; }
 #workskin .mode-parchment .do-flashback { background:#F3E1ED; border-left:4px solid #B9779F; }
 #workskin .do-flashback .do-tag {
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-flashback .do-tag { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-flashback .do-tag { color:#EDBBDB; }
 #workskin .mode-parchment .do-flashback .do-tag { color:#85396B; }
 #workskin .do-memory {
   margin:1.8em 0;
@@ -552,7 +552,7 @@
   border-radius:1em;
   font-style:italic;
 }
-#workskin .fic-page:not(.mode-parchment) .do-memory { background:#2A2F68; }
+#workskin:not(.mode-parchment) .do-memory { background:#2A2F68; }
 #workskin .mode-parchment .do-memory { background:#EAE2F3; }
 #workskin .do-dream {
   margin:1.8em 0;
@@ -564,7 +564,7 @@
   font-style:italic;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-dream { background:#2A2F68; border:2px dashed #B79AD6; color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-dream { background:#2A2F68; border:2px dashed #B79AD6; color:#FFFFFF; }
 #workskin .mode-parchment .do-dream { background:#EAE2F3; border:2px dashed #906FAC; color:#3A377C; }
 #workskin .do-poem {
   max-width:28em;
@@ -577,7 +577,7 @@
   font-style:italic;
   line-height:1.9;
 }
-#workskin .fic-page:not(.mode-parchment) .do-poem { border-left:2px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-poem { border-left:2px solid #CB9FBF; }
 #workskin .mode-parchment .do-poem { border-left:2px solid #B9779F; }
 #workskin .do-poem-title {
   display:block;
@@ -586,7 +586,7 @@
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-poem-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-poem-title { color:#FFFFFF; }
 #workskin .mode-parchment .do-poem-title { color:#3A377C; }
 
 /* ===== 6. SCENE BREAKS ===== */
@@ -607,11 +607,11 @@
   line-height:1;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) hr.fic-divider,
-#workskin .fic-page:not(.mode-parchment) hr.scene-break,
-#workskin .fic-page:not(.mode-parchment) hr.scene-break-ocean,
-#workskin .fic-page:not(.mode-parchment) hr.scene-break-symbol,
-#workskin .fic-page:not(.mode-parchment) hr.do-break { color:#82D7E1; }
+#workskin:not(.mode-parchment) hr.fic-divider,
+#workskin:not(.mode-parchment) hr.scene-break,
+#workskin:not(.mode-parchment) hr.scene-break-ocean,
+#workskin:not(.mode-parchment) hr.scene-break-symbol,
+#workskin:not(.mode-parchment) hr.do-break { color:#82D7E1; }
 #workskin .mode-parchment hr.fic-divider,
 #workskin .mode-parchment hr.scene-break,
 #workskin .mode-parchment hr.scene-break-ocean,
@@ -650,8 +650,8 @@
   border:0;
   border-top:2px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) hr.scene-break-line,
-#workskin .fic-page:not(.mode-parchment) hr.do-break.do-break-line { border-top:2px solid #82D7E1; }
+#workskin:not(.mode-parchment) hr.scene-break-line,
+#workskin:not(.mode-parchment) hr.do-break.do-break-line { border-top:2px solid #82D7E1; }
 #workskin .mode-parchment hr.scene-break-line,
 #workskin .mode-parchment hr.do-break.do-break-line { border-top:2px solid #2483B3; }
 #workskin hr.do-break.do-break-line::after {
@@ -687,21 +687,21 @@
   text-align:left;
   overflow-wrap:anywhere;
 }
-#workskin .fic-page:not(.mode-parchment) .insert,
-#workskin .fic-page:not(.mode-parchment) .do-chat,
-#workskin .fic-page:not(.mode-parchment) .do-post,
-#workskin .fic-page:not(.mode-parchment) .do-email,
-#workskin .fic-page:not(.mode-parchment) .do-doc,
-#workskin .fic-page:not(.mode-parchment) .do-transcript,
-#workskin .fic-page:not(.mode-parchment) .do-notify,
-#workskin .fic-page:not(.mode-parchment) .do-system,
-#workskin .fic-page:not(.mode-parchment) .do-letter,
-#workskin .fic-page:not(.mode-parchment) .do-diary,
-#workskin .fic-page:not(.mode-parchment) .do-warn,
-#workskin .fic-page:not(.mode-parchment) .do-cert,
-#workskin .fic-page:not(.mode-parchment) .do-receipt,
-#workskin .fic-page:not(.mode-parchment) .do-frame,
-#workskin .fic-page:not(.mode-parchment) .do-signature-sheet { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .insert,
+#workskin:not(.mode-parchment) .do-chat,
+#workskin:not(.mode-parchment) .do-post,
+#workskin:not(.mode-parchment) .do-email,
+#workskin:not(.mode-parchment) .do-doc,
+#workskin:not(.mode-parchment) .do-transcript,
+#workskin:not(.mode-parchment) .do-notify,
+#workskin:not(.mode-parchment) .do-system,
+#workskin:not(.mode-parchment) .do-letter,
+#workskin:not(.mode-parchment) .do-diary,
+#workskin:not(.mode-parchment) .do-warn,
+#workskin:not(.mode-parchment) .do-cert,
+#workskin:not(.mode-parchment) .do-receipt,
+#workskin:not(.mode-parchment) .do-frame,
+#workskin:not(.mode-parchment) .do-signature-sheet { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .insert,
 #workskin .mode-parchment .do-chat,
 #workskin .mode-parchment .do-post,
@@ -729,16 +729,16 @@
   border-bottom:1px solid #B9CFE0;
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .insert-head,
-#workskin .fic-page:not(.mode-parchment) .do-chat-head,
-#workskin .fic-page:not(.mode-parchment) .do-email-head { background:#1F4477; border-bottom:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .insert-head,
+#workskin:not(.mode-parchment) .do-chat-head,
+#workskin:not(.mode-parchment) .do-email-head { background:#1F4477; border-bottom:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .insert-head,
 #workskin .mode-parchment .do-chat-head,
 #workskin .mode-parchment .do-email-head { background:#EFE3F0; border-bottom:1px solid #D3BCD6; color:#1D1F42; }
 #workskin .insert-head strong {
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .insert-head strong { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .insert-head strong { color:#FFFFFF; }
 #workskin .mode-parchment .insert-head strong { color:#3A377C; }
 #workskin .insert-body,
 #workskin .do-email-body {
@@ -754,13 +754,13 @@
   color:#475A7A;
   font-size:.85em;
 }
-#workskin .fic-page:not(.mode-parchment) .insert-meta,
-#workskin .fic-page:not(.mode-parchment) .do-time,
-#workskin .fic-page:not(.mode-parchment) .do-ts,
-#workskin .fic-page:not(.mode-parchment) .do-dateline,
-#workskin .fic-page:not(.mode-parchment) .do-ref,
-#workskin .fic-page:not(.mode-parchment) .doc-ref,
-#workskin .fic-page:not(.mode-parchment) .do-handle { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .insert-meta,
+#workskin:not(.mode-parchment) .do-time,
+#workskin:not(.mode-parchment) .do-ts,
+#workskin:not(.mode-parchment) .do-dateline,
+#workskin:not(.mode-parchment) .do-ref,
+#workskin:not(.mode-parchment) .doc-ref,
+#workskin:not(.mode-parchment) .do-handle { color:#B4C6E2; }
 #workskin .mode-parchment .insert-meta,
 #workskin .mode-parchment .do-time,
 #workskin .mode-parchment .do-ts,
@@ -773,7 +773,7 @@
   border:0;
   border-top:1px solid #B9CFE0;
 }
-#workskin .fic-page:not(.mode-parchment) .insert-rule { border-top:1px solid #3D639A; }
+#workskin:not(.mode-parchment) .insert-rule { border-top:1px solid #3D639A; }
 #workskin .mode-parchment .insert-rule { border-top:1px solid #D3BCD6; }
 
 /* ===== MESSAGES ===== */
@@ -787,7 +787,7 @@
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chat-head { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-chat-head { color:#FFFFFF; }
 #workskin .mode-parchment .do-chat-head { color:#3A377C; }
 #workskin .do-chat-head p {
   margin:0;
@@ -797,7 +797,7 @@
   font-weight:normal;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chat-head small { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-chat-head small { color:#B4C6E2; }
 #workskin .mode-parchment .do-chat-head small { color:#56507A; }
 #workskin .do-chat-body {
   overflow:hidden;
@@ -818,7 +818,7 @@
   letter-spacing:.08em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-day { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-day { color:#B4C6E2; }
 #workskin .mode-parchment .do-day { color:#56507A; }
 #workskin .do-msg,
 #workskin .do-out {
@@ -832,8 +832,8 @@
   border-radius:1em 1em 1em .2em;
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .do-msg,
-#workskin .fic-page:not(.mode-parchment) .do-out { background:#1F4477; border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-msg,
+#workskin:not(.mode-parchment) .do-out { background:#1F4477; border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .do-msg,
 #workskin .mode-parchment .do-out { background:#EFE3F0; border:1px solid #D3BCD6; color:#1D1F42; }
 #workskin .do-msg.do-out,
@@ -843,8 +843,8 @@
   border-color:#2483B3;
   border-radius:1em 1em .2em 1em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-msg.do-out,
-#workskin .fic-page:not(.mode-parchment) .do-out { background:#173F63; border-color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-msg.do-out,
+#workskin:not(.mode-parchment) .do-out { background:#173F63; border-color:#82D7E1; }
 #workskin .mode-parchment .do-msg.do-out,
 #workskin .mode-parchment .do-out { background:#E3F2F5; border-color:#2483B3; }
 #workskin .do-msg p,
@@ -858,17 +858,17 @@
   font-weight:bold;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sender { color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-sender { color:#82D7E1; }
 #workskin .mode-parchment .do-sender { color:#1B5F83; }
 #workskin .do-sender.do-s2 {
   color:#634585;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sender.do-s2 { color:#D2BCF0; }
+#workskin:not(.mode-parchment) .do-sender.do-s2 { color:#D2BCF0; }
 #workskin .mode-parchment .do-sender.do-s2 { color:#5A3B7C; }
 #workskin .do-sender.do-s3 {
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sender.do-s3 { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-sender.do-s3 { color:#EDBBDB; }
 #workskin .mode-parchment .do-sender.do-s3 { color:#85396B; }
 #workskin .do-time {
   display:block;
@@ -880,7 +880,7 @@
   font-size:.85em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-typing { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-typing { color:#B4C6E2; }
 #workskin .mode-parchment .do-typing { color:#56507A; }
 #workskin .do-chat-foot {
   padding:0 .8em .6em;
@@ -888,7 +888,7 @@
   font-size:.85em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chat-foot { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-chat-foot { color:#B4C6E2; }
 #workskin .mode-parchment .do-chat-foot { color:#56507A; }
 #workskin .do-wa .do-chat-head {
   background:#163665;
@@ -941,7 +941,7 @@
   width:32em;
   border-top:4px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-email { border-top:4px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-email { border-top:4px solid #82D7E1; }
 #workskin .mode-parchment .do-email { border-top:4px solid #2483B3; }
 #workskin .email-row {
   margin:0 0 .3em;
@@ -951,15 +951,15 @@
   min-width:4.5em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .email-key { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .email-key { color:#B4C6E2; }
 #workskin .mode-parchment .email-key { color:#56507A; }
 #workskin .email-subject,
 #workskin .do-email-subject {
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .email-subject,
-#workskin .fic-page:not(.mode-parchment) .do-email-subject { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .email-subject,
+#workskin:not(.mode-parchment) .do-email-subject { color:#FFFFFF; }
 #workskin .mode-parchment .email-subject,
 #workskin .mode-parchment .do-email-subject { color:#3A377C; }
 #workskin .email-sig,
@@ -969,8 +969,8 @@
   border-top:1px solid #B9CFE0;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .email-sig,
-#workskin .fic-page:not(.mode-parchment) .email-attach { border-top:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .email-sig,
+#workskin:not(.mode-parchment) .email-attach { border-top:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .email-sig,
 #workskin .mode-parchment .email-attach { border-top:1px solid #D3BCD6; color:#56507A; }
 #workskin .do-k {
@@ -980,7 +980,7 @@
   font-weight:bold;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-k { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-k { color:#B4C6E2; }
 #workskin .mode-parchment .do-k { color:#56507A; }
 #workskin .do-v,
 #workskin .do-email-subject {
@@ -1012,14 +1012,14 @@
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-name,
-#workskin .fic-page:not(.mode-parchment) .post-user { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-name,
+#workskin:not(.mode-parchment) .post-user { color:#FFFFFF; }
 #workskin .mode-parchment .do-name,
 #workskin .mode-parchment .post-user { color:#3A377C; }
 #workskin .post-handle {
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .post-handle { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .post-handle { color:#B4C6E2; }
 #workskin .mode-parchment .post-handle { color:#56507A; }
 #workskin .do-post-body {
   margin:.7em 0;
@@ -1033,8 +1033,8 @@
   color:#475A7A;
   font-size:.85em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-post-stats,
-#workskin .fic-page:not(.mode-parchment) .post-actions { border-top:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-post-stats,
+#workskin:not(.mode-parchment) .post-actions { border-top:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .do-post-stats,
 #workskin .mode-parchment .post-actions { border-top:1px solid #D3BCD6; color:#56507A; }
 #workskin .do-notify {
@@ -1042,15 +1042,15 @@
   padding:.8em 1em;
   border-left:5px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-notify { border-left:5px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-notify { border-left:5px solid #82D7E1; }
 #workskin .mode-parchment .do-notify { border-left:5px solid #2483B3; }
 #workskin .do-notify b,
 #workskin .do-system b {
   color:#163665;
   margin-right:.5em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-notify b,
-#workskin .fic-page:not(.mode-parchment) .do-system b { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-notify b,
+#workskin:not(.mode-parchment) .do-system b { color:#FFFFFF; }
 #workskin .mode-parchment .do-notify b,
 #workskin .mode-parchment .do-system b { color:#3A377C; }
 #workskin .do-system {
@@ -1061,7 +1061,7 @@
   text-align:center;
   font-family:Consolas,Menlo,"Courier New",monospace;
 }
-#workskin .fic-page:not(.mode-parchment) .do-system { background:#1F4477; border:2px dashed #82D7E1; }
+#workskin:not(.mode-parchment) .do-system { background:#1F4477; border:2px dashed #82D7E1; }
 #workskin .mode-parchment .do-system { background:#EFE3F0; border:2px dashed #2483B3; }
 #workskin .do-call {
   width:18em;
@@ -1364,7 +1364,7 @@
   line-height:1.4;
   text-align:left;
 }
-#workskin .fic-page:not(.mode-parchment) .notif { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .notif { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .notif { background:#FFFFFF; border:1px solid #D3BCD6; color:#1D1F42; }
 #workskin .notif-head {
   overflow:hidden;
@@ -1373,7 +1373,7 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .notif-head { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .notif-head { color:#B4C6E2; }
 #workskin .mode-parchment .notif-head { color:#56507A; }
 #workskin .notif-icon {
   display:inline-block;
@@ -1425,7 +1425,7 @@
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .notif .notif-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .notif .notif-title { color:#FFFFFF; }
 #workskin .mode-parchment .notif .notif-title { color:#3A377C; }
 #workskin .notif .notif-text,
 #workskin .notif .notif-bal {
@@ -1434,7 +1434,7 @@
 #workskin .notif .notif-bal {
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .notif .notif-bal { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .notif .notif-bal { color:#B4C6E2; }
 #workskin .mode-parchment .notif .notif-bal { color:#56507A; }
 #workskin .notif .notif-text-clip {
   overflow:hidden;
@@ -1449,7 +1449,7 @@
   border-radius:50%;
   background:#2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .notif-dot { background:#82D7E1; }
+#workskin:not(.mode-parchment) .notif-dot { background:#82D7E1; }
 #workskin .mode-parchment .notif-dot { background:#2483B3; }
 #workskin .notif-amount {
   font-weight:bold;
@@ -1458,16 +1458,16 @@
 #workskin .do-bank-dr {
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .notif-debit,
-#workskin .fic-page:not(.mode-parchment) .do-bank-dr { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .notif-debit,
+#workskin:not(.mode-parchment) .do-bank-dr { color:#EDBBDB; }
 #workskin .mode-parchment .notif-debit,
 #workskin .mode-parchment .do-bank-dr { color:#85396B; }
 #workskin .notif-credit,
 #workskin .do-bank-cr {
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .notif-credit,
-#workskin .fic-page:not(.mode-parchment) .do-bank-cr { color:#82D7E1; }
+#workskin:not(.mode-parchment) .notif-credit,
+#workskin:not(.mode-parchment) .do-bank-cr { color:#82D7E1; }
 #workskin .mode-parchment .notif-credit,
 #workskin .mode-parchment .do-bank-cr { color:#1B5F83; }
 #workskin .do-alert {
@@ -1483,7 +1483,7 @@
   font-size:.85em;
   text-align:center;
 }
-#workskin .fic-page:not(.mode-parchment) .do-alert { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-alert { background:#163665; border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .do-alert { background:#FFFFFF; border:1px solid #D3BCD6; color:#1D1F42; }
 #workskin .alert-body {
   padding:.9em;
@@ -1493,20 +1493,20 @@
   font-size:1.25em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .alert-batt { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .alert-batt { color:#B4C6E2; }
 #workskin .mode-parchment .alert-batt { color:#56507A; }
 #workskin .do-alert .alert-title {
   margin:0;
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-alert .alert-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-alert .alert-title { color:#FFFFFF; }
 #workskin .mode-parchment .do-alert .alert-title { color:#3A377C; }
 #workskin .do-alert .alert-text {
   margin:0;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-alert .alert-text { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-alert .alert-text { color:#B4C6E2; }
 #workskin .mode-parchment .do-alert .alert-text { color:#56507A; }
 #workskin .alert-btn {
   display:block;
@@ -1515,7 +1515,7 @@
   font-weight:bold;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .alert-btn { border-top:1px solid #3D639A; color:#82D7E1; }
+#workskin:not(.mode-parchment) .alert-btn { border-top:1px solid #3D639A; color:#82D7E1; }
 #workskin .mode-parchment .alert-btn { border-top:1px solid #D3BCD6; color:#1B5F83; }
 
 /* ===== BANK ===== */
@@ -1532,7 +1532,7 @@
   font-size:.9em;
   line-height:1.5;
 }
-#workskin .fic-page:not(.mode-parchment) .do-bank { background:#163665; border:1px solid #3D639A; border-left:5px solid #82D7E1; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-bank { background:#163665; border:1px solid #3D639A; border-left:5px solid #82D7E1; color:#E8F2FA; }
 #workskin .mode-parchment .do-bank { background:#FFFFFF; border:1px solid #D3BCD6; border-left:5px solid #2483B3; color:#1D1F42; }
 #workskin .do-bank.do-bank p {
   margin:0 0 .4em;
@@ -1546,7 +1546,7 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-bank-app { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-bank-app { color:#B4C6E2; }
 #workskin .mode-parchment .do-bank-app { color:#56507A; }
 #workskin .do-bank-icon {
   display:none;
@@ -1559,7 +1559,7 @@
   font-weight:bold;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-bank-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-bank-title { color:#FFFFFF; }
 #workskin .mode-parchment .do-bank-title { color:#3A377C; }
 #workskin .do-bank-amt {
   font-weight:bold;
@@ -1572,13 +1572,13 @@
   font-family:Consolas,Menlo,"Courier New",monospace;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-bank.do-bank p.do-bank-bal { border-top:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-bank.do-bank p.do-bank-bal { border-top:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .do-bank.do-bank p.do-bank-bal { border-top:1px solid #D3BCD6; color:#56507A; }
 #workskin .do-bank.do-bank-alert {
   border-left-color:#CB9FBF;
   background:#F8EDF4;
 }
-#workskin .fic-page:not(.mode-parchment) .do-bank.do-bank-alert { border-left-color:#CB9FBF; background:#3A2F58; }
+#workskin:not(.mode-parchment) .do-bank.do-bank-alert { border-left-color:#CB9FBF; background:#3A2F58; }
 #workskin .mode-parchment .do-bank.do-bank-alert { border-left-color:#B9779F; background:#F3E1ED; }
 #workskin .do-bank.do-bank-dark {
   background:#163665;
@@ -1607,7 +1607,7 @@
   font-size:1em;
   line-height:1.75;
 }
-#workskin .fic-page:not(.mode-parchment) .do-letter { border-top:4px solid #B79AD6; }
+#workskin:not(.mode-parchment) .do-letter { border-top:4px solid #B79AD6; }
 #workskin .mode-parchment .do-letter { border-top:4px solid #906FAC; }
 #workskin .letter-date,
 #workskin .do-sig,
@@ -1616,9 +1616,9 @@
   font-style:italic;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .letter-date,
-#workskin .fic-page:not(.mode-parchment) .do-sig,
-#workskin .fic-page:not(.mode-parchment) .letter-signoff { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .letter-date,
+#workskin:not(.mode-parchment) .do-sig,
+#workskin:not(.mode-parchment) .letter-signoff { color:#B4C6E2; }
 #workskin .mode-parchment .letter-date,
 #workskin .mode-parchment .do-sig,
 #workskin .mode-parchment .letter-signoff { color:#56507A; }
@@ -1631,7 +1631,7 @@
   font-family:Georgia,"Times New Roman",serif;
   font-size:1em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-diary { background:#3A2F58; border-left:4px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-diary { background:#3A2F58; border-left:4px solid #CB9FBF; }
 #workskin .mode-parchment .do-diary { background:#F3E1ED; border-left:4px solid #B9779F; }
 #workskin .do-date,
 #workskin .diary-date {
@@ -1644,8 +1644,8 @@
   text-transform:uppercase;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-date,
-#workskin .fic-page:not(.mode-parchment) .diary-date { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-date,
+#workskin:not(.mode-parchment) .diary-date { color:#EDBBDB; }
 #workskin .mode-parchment .do-date,
 #workskin .mode-parchment .diary-date { color:#85396B; }
 #workskin .do-warn {
@@ -1653,7 +1653,7 @@
   background:#F8EDF4;
   border-left:6px solid #CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-warn { background:#3A2F58; border-left:6px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-warn { background:#3A2F58; border-left:6px solid #CB9FBF; }
 #workskin .mode-parchment .do-warn { background:#F3E1ED; border-left:6px solid #B9779F; }
 #workskin .do-warn-title {
   display:block;
@@ -1662,7 +1662,7 @@
   text-transform:uppercase;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-warn-title { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-warn-title { color:#EDBBDB; }
 #workskin .mode-parchment .do-warn-title { color:#85396B; }
 
 /* ===== DOCUMENTS ===== */
@@ -1671,7 +1671,7 @@
   padding:1.2em;
   border-top:4px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc { border-top:4px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-doc { border-top:4px solid #82D7E1; }
 #workskin .mode-parchment .do-doc { border-top:4px solid #2483B3; }
 #workskin .doc-title,
 #workskin .do-doc-title {
@@ -1683,8 +1683,8 @@
   line-height:1.35;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .doc-title,
-#workskin .fic-page:not(.mode-parchment) .do-doc-title { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .doc-title,
+#workskin:not(.mode-parchment) .do-doc-title { color:#FFFFFF; }
 #workskin .mode-parchment .doc-title,
 #workskin .mode-parchment .do-doc-title { color:#3A377C; }
 #workskin .doc-row {
@@ -1697,7 +1697,7 @@
   font-weight:bold;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .doc-key { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .doc-key { color:#B4C6E2; }
 #workskin .mode-parchment .doc-key { color:#56507A; }
 #workskin .doc-val {
   display:block;
@@ -1715,7 +1715,7 @@
   text-transform:uppercase;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc-label { border-bottom:1px solid #3D639A; color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-doc-label { border-bottom:1px solid #3D639A; color:#82D7E1; }
 #workskin .mode-parchment .do-doc-label { border-bottom:1px solid #D3BCD6; color:#1B5F83; }
 #workskin .do-lh {
   margin:0 0 1em;
@@ -1730,14 +1730,14 @@
   text-transform:uppercase;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-lh { border-bottom:3px double #FFFFFF; color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-lh { border-bottom:3px double #FFFFFF; color:#FFFFFF; }
 #workskin .mode-parchment .do-lh { border-bottom:3px double #3A377C; color:#3A377C; }
 #workskin .do-lh small {
   display:block;
   font-weight:normal;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-lh small { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-lh small { color:#B4C6E2; }
 #workskin .mode-parchment .do-lh small { color:#56507A; }
 #workskin .do-docmeta {
   margin:0 0 1em;
@@ -1748,7 +1748,7 @@
   border-bottom:1px solid #B9CFE0;
   border-radius:0;
 }
-#workskin .fic-page:not(.mode-parchment) .do-docmeta { border-top:1px solid #3D639A; border-bottom:1px solid #3D639A; }
+#workskin:not(.mode-parchment) .do-docmeta { border-top:1px solid #3D639A; border-bottom:1px solid #3D639A; }
 #workskin .mode-parchment .do-docmeta { border-top:1px solid #D3BCD6; border-bottom:1px solid #D3BCD6; }
 #workskin .do-docmeta span {
   display:inline-block;
@@ -1758,7 +1758,7 @@
   margin-right:.4em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-docmeta b { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-docmeta b { color:#B4C6E2; }
 #workskin .mode-parchment .do-docmeta b { color:#56507A; }
 #workskin .do-sect {
   margin:1.4em 0 .6em;
@@ -1772,7 +1772,7 @@
   text-transform:uppercase;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sect { border-bottom:1px solid #3D639A; color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-sect { border-bottom:1px solid #3D639A; color:#82D7E1; }
 #workskin .mode-parchment .do-sect { border-bottom:1px solid #D3BCD6; color:#1B5F83; }
 #workskin .do-photo {
   float:right;
@@ -1785,7 +1785,7 @@
   text-align:center;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-photo { background:#1F4477; border:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-photo { background:#1F4477; border:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .do-photo { background:#EFE3F0; border:1px solid #D3BCD6; color:#56507A; }
 #workskin .do-dossier {
   margin:1em 0;
@@ -1796,7 +1796,7 @@
   padding-bottom:.3em;
   border-bottom:1px dotted #B9CFE0;
 }
-#workskin .fic-page:not(.mode-parchment) .do-dossier dd { border-bottom:1px dotted #3D639A; }
+#workskin:not(.mode-parchment) .do-dossier dd { border-bottom:1px dotted #3D639A; }
 #workskin .mode-parchment .do-dossier dd { border-bottom:1px dotted #D3BCD6; }
 #workskin .do-doc table {
   width:100%;
@@ -1809,15 +1809,15 @@
   border:1px solid #B9CFE0;
   text-align:left;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc th,
-#workskin .fic-page:not(.mode-parchment) .do-doc td { border:1px solid #3D639A; }
+#workskin:not(.mode-parchment) .do-doc th,
+#workskin:not(.mode-parchment) .do-doc td { border:1px solid #3D639A; }
 #workskin .mode-parchment .do-doc th,
 #workskin .mode-parchment .do-doc td { border:1px solid #D3BCD6; }
 #workskin .do-doc th {
   background:#E6F1F8;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc th { background:#1F4477; color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-doc th { background:#1F4477; color:#FFFFFF; }
 #workskin .mode-parchment .do-doc th { background:#EFE3F0; color:#3A377C; }
 #workskin .do-sigline {
   display:inline-block;
@@ -1827,7 +1827,7 @@
   padding-top:.3em;
   border-top:1px solid #163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sigline { border-top:1px solid #FFFFFF; }
+#workskin:not(.mode-parchment) .do-sigline { border-top:1px solid #FFFFFF; }
 #workskin .mode-parchment .do-sigline { border-top:1px solid #3A377C; }
 #workskin .do-dist {
   margin:1.4em 0 0;
@@ -1837,13 +1837,13 @@
   border-top:1px solid #B9CFE0;
   border-radius:0;
 }
-#workskin .fic-page:not(.mode-parchment) .do-dist { border-top:1px solid #3D639A; }
+#workskin:not(.mode-parchment) .do-dist { border-top:1px solid #3D639A; }
 #workskin .mode-parchment .do-dist { border-top:1px solid #D3BCD6; }
 #workskin .do-dist b {
   display:block;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-dist b { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-dist b { color:#B4C6E2; }
 #workskin .mode-parchment .do-dist b { color:#56507A; }
 #workskin .do-chainlist {
   list-style:none;
@@ -1855,69 +1855,69 @@
   padding:.3em 0 .3em 1em;
   border-left:3px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-chainlist li { border-left:3px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-chainlist li { border-left:3px solid #82D7E1; }
 #workskin .mode-parchment .do-chainlist li { border-left:3px solid #2483B3; }
 #workskin .do-doc.do-d-personnel {
   border-left:6px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-personnel { border-left:6px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-doc.do-d-personnel { border-left:6px solid #82D7E1; }
 #workskin .mode-parchment .do-doc.do-d-personnel { border-left:6px solid #2483B3; }
 #workskin .do-doc.do-d-service {
   border-left:6px double #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-service { border-left:6px double #82D7E1; }
+#workskin:not(.mode-parchment) .do-doc.do-d-service { border-left:6px double #82D7E1; }
 #workskin .mode-parchment .do-doc.do-d-service { border-left:6px double #2483B3; }
 #workskin .do-doc.do-d-intel {
   border-top-color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-intel { border-top-color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-doc.do-d-intel { border-top-color:#FFFFFF; }
 #workskin .mode-parchment .do-doc.do-d-intel { border-top-color:#3A377C; }
 #workskin .do-doc.do-d-brief {
   border-top:6px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-brief { border-top:6px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-doc.do-d-brief { border-top:6px solid #82D7E1; }
 #workskin .mode-parchment .do-doc.do-d-brief { border-top:6px solid #2483B3; }
 #workskin .do-doc.do-d-field {
   border-left:6px solid #B9CFE0;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-field { border-left:6px solid #3D639A; }
+#workskin:not(.mode-parchment) .do-doc.do-d-field { border-left:6px solid #3D639A; }
 #workskin .mode-parchment .do-doc.do-d-field { border-left:6px solid #D3BCD6; }
 #workskin .do-doc.do-d-incident {
   border-top-color:#CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-incident { border-top-color:#CB9FBF; }
+#workskin:not(.mode-parchment) .do-doc.do-d-incident { border-top-color:#CB9FBF; }
 #workskin .mode-parchment .do-doc.do-d-incident { border-top-color:#B9779F; }
 #workskin .do-doc.do-d-medical {
   border-top:6px solid #906FAC;
   border-left:1px solid #906FAC;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-medical { border-top:6px solid #B79AD6; border-left:1px solid #B79AD6; }
+#workskin:not(.mode-parchment) .do-doc.do-d-medical { border-top:6px solid #B79AD6; border-left:1px solid #B79AD6; }
 #workskin .mode-parchment .do-doc.do-d-medical { border-top:6px solid #906FAC; border-left:1px solid #906FAC; }
 #workskin .do-doc.do-d-inv {
   border-left:6px solid #163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-inv { border-left:6px solid #FFFFFF; }
+#workskin:not(.mode-parchment) .do-doc.do-d-inv { border-left:6px solid #FFFFFF; }
 #workskin .mode-parchment .do-doc.do-d-inv { border-left:6px solid #3A377C; }
 #workskin .do-doc.do-d-interrog {
   border-top:6px solid #163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-interrog { border-top:6px solid #FFFFFF; }
+#workskin:not(.mode-parchment) .do-doc.do-d-interrog { border-top:6px solid #FFFFFF; }
 #workskin .mode-parchment .do-doc.do-d-interrog { border-top:6px solid #3A377C; }
 #workskin .do-doc.do-d-casualty {
   border-top:4px solid #CB9FBF;
   border-left:6px solid #CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-casualty { border-top:4px solid #CB9FBF; border-left:6px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-doc.do-d-casualty { border-top:4px solid #CB9FBF; border-left:6px solid #CB9FBF; }
 #workskin .mode-parchment .do-doc.do-d-casualty { border-top:4px solid #B9779F; border-left:6px solid #B9779F; }
 #workskin .do-doc.do-d-chain {
   border-left:6px double #906FAC;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-chain { border-left:6px double #B79AD6; }
+#workskin:not(.mode-parchment) .do-doc.do-d-chain { border-left:6px double #B79AD6; }
 #workskin .mode-parchment .do-doc.do-d-chain { border-left:6px double #906FAC; }
 #workskin .do-doc.do-d-corr {
   border-top:6px double #906FAC;
 }
-#workskin .fic-page:not(.mode-parchment) .do-doc.do-d-corr { border-top:6px double #B79AD6; }
+#workskin:not(.mode-parchment) .do-doc.do-d-corr { border-top:6px double #B79AD6; }
 #workskin .mode-parchment .do-doc.do-d-corr { border-top:6px double #906FAC; }
 #workskin .do-doc.do-news {
   font-family:Georgia,"Times New Roman",serif;
@@ -1928,7 +1928,7 @@
   border-bottom:3px double #B9CFE0;
   padding-bottom:.4em;
 }
-#workskin .fic-page:not(.mode-parchment) .do-news .do-doc-title { border-bottom:3px double #3D639A; }
+#workskin:not(.mode-parchment) .do-news .do-doc-title { border-bottom:3px double #3D639A; }
 #workskin .mode-parchment .do-news .do-doc-title { border-bottom:3px double #D3BCD6; }
 #workskin .do-dateline,
 #workskin .do-ref {
@@ -1943,8 +1943,8 @@
   letter-spacing:.05em;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-spk,
-#workskin .fic-page:not(.mode-parchment) .speaker { color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-spk,
+#workskin:not(.mode-parchment) .speaker { color:#82D7E1; }
 #workskin .mode-parchment .do-spk,
 #workskin .mode-parchment .speaker { color:#1B5F83; }
 #workskin .do-transcript {
@@ -1952,7 +1952,7 @@
   padding:1em;
   border-left:4px solid #906FAC;
 }
-#workskin .fic-page:not(.mode-parchment) .do-transcript { border-left:4px solid #B79AD6; }
+#workskin:not(.mode-parchment) .do-transcript { border-left:4px solid #B79AD6; }
 #workskin .mode-parchment .do-transcript { border-left:4px solid #906FAC; }
 
 /* ===== RADIO, RECEIPT, CERTIFICATE, FRAME ===== */
@@ -1984,7 +1984,7 @@
   border-radius:0;
   font-family:Consolas,Menlo,"Courier New",monospace;
 }
-#workskin .fic-page:not(.mode-parchment) .do-receipt { border:2px dashed #3D639A; }
+#workskin:not(.mode-parchment) .do-receipt { border:2px dashed #3D639A; }
 #workskin .mode-parchment .do-receipt { border:2px dashed #D3BCD6; }
 #workskin .do-receipt table {
   width:100%;
@@ -2003,14 +2003,14 @@
   text-align:center;
   font-family:Georgia,"Times New Roman",serif;
 }
-#workskin .fic-page:not(.mode-parchment) .do-cert { border:6px double #B79AD6; }
+#workskin:not(.mode-parchment) .do-cert { border:6px double #B79AD6; }
 #workskin .mode-parchment .do-cert { border:6px double #906FAC; }
 #workskin .do-frame {
   padding:1.2em 1.4em .5em;
   border:3px double #2483B3;
   font-family:Georgia,"Times New Roman",serif;
 }
-#workskin .fic-page:not(.mode-parchment) .do-frame { border:3px double #82D7E1; }
+#workskin:not(.mode-parchment) .do-frame { border:3px double #82D7E1; }
 #workskin .mode-parchment .do-frame { border:3px double #2483B3; }
 
 /* ===== STAMPS, CLASSIFICATION, REDACTION, HIGHLIGHTS ===== */
@@ -2045,7 +2045,7 @@
   border-color:#8C3F72;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-stamp.do-stamp-r { border-color:#EDBBDB; color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-stamp.do-stamp-r { border-color:#EDBBDB; color:#EDBBDB; }
 #workskin .mode-parchment .do-stamp.do-stamp-r { border-color:#85396B; color:#85396B; }
 #workskin .do-class.do-class-ts,
 #workskin .do-stamp.do-stamp-ts {
@@ -2059,8 +2059,8 @@
   border:3px double #8C3F72;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-class.do-class-s,
-#workskin .fic-page:not(.mode-parchment) .do-stamp.do-stamp-s { border:3px double #EDBBDB; color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-class.do-class-s,
+#workskin:not(.mode-parchment) .do-stamp.do-stamp-s { border:3px double #EDBBDB; color:#EDBBDB; }
 #workskin .mode-parchment .do-class.do-class-s,
 #workskin .mode-parchment .do-stamp.do-stamp-s { border:3px double #85396B; color:#85396B; }
 #workskin .do-class.do-class-c,
@@ -2079,8 +2079,8 @@
   border-color:#1B6489;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-class.do-class-dc,
-#workskin .fic-page:not(.mode-parchment) .do-stamp.do-stamp-dc { border-color:#82D7E1; color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-class.do-class-dc,
+#workskin:not(.mode-parchment) .do-stamp.do-stamp-dc { border-color:#82D7E1; color:#82D7E1; }
 #workskin .mode-parchment .do-class.do-class-dc,
 #workskin .mode-parchment .do-stamp.do-stamp-dc { border-color:#1B5F83; color:#1B5F83; }
 #workskin .do-class.do-class-fouo,
@@ -2089,8 +2089,8 @@
   border:2px dashed #163665;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-class.do-class-fouo,
-#workskin .fic-page:not(.mode-parchment) .do-stamp.do-stamp-fouo { border:2px dashed #FFFFFF; color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-class.do-class-fouo,
+#workskin:not(.mode-parchment) .do-stamp.do-stamp-fouo { border:2px dashed #FFFFFF; color:#FFFFFF; }
 #workskin .mode-parchment .do-class.do-class-fouo,
 #workskin .mode-parchment .do-stamp.do-stamp-fouo { border:2px dashed #3A377C; color:#3A377C; }
 #workskin .do-status-open,
@@ -2105,10 +2105,10 @@
   font-size:.85em;
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .do-status-open,
-#workskin .fic-page:not(.mode-parchment) .do-status-closed,
-#workskin .fic-page:not(.mode-parchment) .do-status-hold,
-#workskin .fic-page:not(.mode-parchment) dd .do-status { border:1px solid #3D639A; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-status-open,
+#workskin:not(.mode-parchment) .do-status-closed,
+#workskin:not(.mode-parchment) .do-status-hold,
+#workskin:not(.mode-parchment) dd .do-status { border:1px solid #3D639A; color:#E8F2FA; }
 #workskin .mode-parchment .do-status-open,
 #workskin .mode-parchment .do-status-closed,
 #workskin .mode-parchment .do-status-hold,
@@ -2127,7 +2127,7 @@
   border-color:#8C3F72;
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) dd .do-status.do-status-hold { border-color:#EDBBDB; color:#EDBBDB; }
+#workskin:not(.mode-parchment) dd .do-status.do-status-hold { border-color:#EDBBDB; color:#EDBBDB; }
 #workskin .mode-parchment dd .do-status.do-status-hold { border-color:#85396B; color:#85396B; }
 #workskin .do-redact,
 #workskin .do-redact-name,
@@ -2136,9 +2136,9 @@
   background:#14233F;
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .do-redact,
-#workskin .fic-page:not(.mode-parchment) .do-redact-name,
-#workskin .fic-page:not(.mode-parchment) .do-redact-block { background:#02070F; color:#02070F; }
+#workskin:not(.mode-parchment) .do-redact,
+#workskin:not(.mode-parchment) .do-redact-name,
+#workskin:not(.mode-parchment) .do-redact-block { background:#02070F; color:#02070F; }
 #workskin .mode-parchment .do-redact,
 #workskin .mode-parchment .do-redact-name,
 #workskin .mode-parchment .do-redact-block { background:#1D1F42; color:#1D1F42; }
@@ -2159,21 +2159,21 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-missing { border:1px dashed #B4C6E2; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-missing { border:1px dashed #B4C6E2; color:#B4C6E2; }
 #workskin .mode-parchment .do-missing { border:1px dashed #56507A; color:#56507A; }
 #workskin .do-hl {
   background:#F8EDF4;
   padding:0 .15em;
   border-bottom:2px solid #CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-hl { background:#3A2F58; border-bottom:2px solid #CB9FBF; }
+#workskin:not(.mode-parchment) .do-hl { background:#3A2F58; border-bottom:2px solid #CB9FBF; }
 #workskin .mode-parchment .do-hl { background:#F3E1ED; border-bottom:2px solid #B9779F; }
 #workskin .do-hl-sea {
   background:#E4F6F8;
   padding:0 .15em;
   border-bottom:2px solid #2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-hl-sea { background:#173F63; border-bottom:2px solid #82D7E1; }
+#workskin:not(.mode-parchment) .do-hl-sea { background:#173F63; border-bottom:2px solid #82D7E1; }
 #workskin .mode-parchment .do-hl-sea { background:#E3F2F5; border-bottom:2px solid #2483B3; }
 #workskin .do-fnref {
   font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -2182,7 +2182,7 @@
   line-height:0;
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-fnref { color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-fnref { color:#82D7E1; }
 #workskin .mode-parchment .do-fnref { color:#1B5F83; }
 #workskin .do-footnotes {
   margin-top:2em;
@@ -2192,12 +2192,12 @@
   font-size:.85em;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-footnotes { border-top:1px solid #3D639A; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-footnotes { border-top:1px solid #3D639A; color:#B4C6E2; }
 #workskin .mode-parchment .do-footnotes { border-top:1px solid #D3BCD6; color:#56507A; }
 #workskin .do-brand-mark {
   border:2px solid #B9CFE0;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand-mark { border:2px solid #3D639A; }
+#workskin:not(.mode-parchment) .do-brand-mark { border:2px solid #3D639A; }
 #workskin .mode-parchment .do-brand-mark { border:2px solid #D3BCD6; }
 #workskin .notif-app,
 #workskin .do-tick {
@@ -2225,24 +2225,24 @@
   padding:0 .2em;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sign,
-#workskin .fic-page:not(.mode-parchment) .do-signature-name { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-sign,
+#workskin:not(.mode-parchment) .do-signature-name { color:#FFFFFF; }
 #workskin .mode-parchment .do-sign,
 #workskin .mode-parchment .do-signature-name { color:#3A377C; }
 #workskin .do-sign.do-sign-blue {
   color:#1B6489;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sign.do-sign-blue { color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-sign.do-sign-blue { color:#82D7E1; }
 #workskin .mode-parchment .do-sign.do-sign-blue { color:#1B5F83; }
 #workskin .do-sign.do-sign-red {
   color:#8C3F72;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sign.do-sign-red { color:#EDBBDB; }
+#workskin:not(.mode-parchment) .do-sign.do-sign-red { color:#EDBBDB; }
 #workskin .mode-parchment .do-sign.do-sign-red { color:#85396B; }
 #workskin .do-sign.do-sign-black {
   color:#E8F2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .do-sign.do-sign-black { color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-sign.do-sign-black { color:#E8F2FA; }
 #workskin .mode-parchment .do-sign.do-sign-black { color:#1D1F42; }
 #workskin .do-sign.do-sign-light {
   color:#E8F2FA;
@@ -2292,8 +2292,8 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-signature-line,
-#workskin .fic-page:not(.mode-parchment) .do-signature-caption { border-top:1px solid #FFFFFF; color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-signature-line,
+#workskin:not(.mode-parchment) .do-signature-caption { border-top:1px solid #FFFFFF; color:#B4C6E2; }
 #workskin .mode-parchment .do-signature-line,
 #workskin .mode-parchment .do-signature-caption { border-top:1px solid #3A377C; color:#56507A; }
 #workskin .do-signature-line small {
@@ -2302,18 +2302,18 @@
 #workskin .do-signature-blue .do-signature-line {
   border-top-color:#2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-signature-blue .do-signature-line { border-top-color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-signature-blue .do-signature-line { border-top-color:#82D7E1; }
 #workskin .mode-parchment .do-signature-blue .do-signature-line { border-top-color:#2483B3; }
 #workskin .do-signature-red .do-signature-line {
   border-top-color:#CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-signature-red .do-signature-line { border-top-color:#CB9FBF; }
+#workskin:not(.mode-parchment) .do-signature-red .do-signature-line { border-top-color:#CB9FBF; }
 #workskin .mode-parchment .do-signature-red .do-signature-line { border-top-color:#B9779F; }
 #workskin .do-signature-x::before {
   content:"\00D7";
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-signature-x::before { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-signature-x::before { color:#B4C6E2; }
 #workskin .mode-parchment .do-signature-x::before { color:#56507A; }
 #workskin .do-signature-sheet {
   width:28em;
@@ -2386,7 +2386,7 @@
   color:#E8F2FA;
   text-align:left;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand { background:#163665; border:1px solid #3D639A; border-top:5px solid #FFFFFF; color:#E8F2FA; }
+#workskin:not(.mode-parchment) .do-brand { background:#163665; border:1px solid #3D639A; border-top:5px solid #FFFFFF; color:#E8F2FA; }
 #workskin .mode-parchment .do-brand { background:#FFFFFF; border:1px solid #D3BCD6; border-top:5px solid #3A377C; color:#1D1F42; }
 #workskin .do-brand-mark {
   display:block;
@@ -2412,7 +2412,7 @@
   text-transform:uppercase;
   color:#163665;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand-name { color:#FFFFFF; }
+#workskin:not(.mode-parchment) .do-brand-name { color:#FFFFFF; }
 #workskin .mode-parchment .do-brand-name { color:#3A377C; }
 #workskin .do-brand-tag,
 #workskin .do-brand-ref {
@@ -2423,8 +2423,8 @@
   text-transform:uppercase;
   color:#475A7A;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand-tag,
-#workskin .fic-page:not(.mode-parchment) .do-brand-ref { color:#B4C6E2; }
+#workskin:not(.mode-parchment) .do-brand-tag,
+#workskin:not(.mode-parchment) .do-brand-ref { color:#B4C6E2; }
 #workskin .mode-parchment .do-brand-tag,
 #workskin .mode-parchment .do-brand-ref { color:#56507A; }
 #workskin .do-brand-ref {
@@ -2434,7 +2434,7 @@
 #workskin .do-brand.do-brand-blue {
   border-top-color:#2483B3;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand.do-brand-blue { border-top-color:#82D7E1; }
+#workskin:not(.mode-parchment) .do-brand.do-brand-blue { border-top-color:#82D7E1; }
 #workskin .mode-parchment .do-brand.do-brand-blue { border-top-color:#2483B3; }
 #workskin .do-brand-blue .do-brand-mark {
   background:#1B6489;
@@ -2442,7 +2442,7 @@
 #workskin .do-brand.do-brand-red {
   border-top-color:#CB9FBF;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand.do-brand-red { border-top-color:#CB9FBF; }
+#workskin:not(.mode-parchment) .do-brand.do-brand-red { border-top-color:#CB9FBF; }
 #workskin .mode-parchment .do-brand.do-brand-red { border-top-color:#B9779F; }
 #workskin .do-brand-red .do-brand-mark {
   background:#8C3F72;
@@ -2450,7 +2450,7 @@
 #workskin .do-brand.do-brand-black {
   border-top-color:#906FAC;
 }
-#workskin .fic-page:not(.mode-parchment) .do-brand.do-brand-black { border-top-color:#B79AD6; }
+#workskin:not(.mode-parchment) .do-brand.do-brand-black { border-top-color:#B79AD6; }
 #workskin .mode-parchment .do-brand.do-brand-black { border-top-color:#906FAC; }
 #workskin .do-brand-black .do-brand-mark {
   background:#0B1830;
@@ -2472,33 +2472,33 @@
   font-family:Georgia,"Times New Roman",serif;
   letter-spacing:normal;
 }
-#workskin .fic-page:not(.mode-parchment),
-#workskin .fic-page:not(.mode-parchment) p,
-#workskin .fic-page:not(.mode-parchment) li,
-#workskin .fic-page:not(.mode-parchment) blockquote,
-#workskin .fic-page:not(.mode-parchment) dd,
-#workskin .fic-page:not(.mode-parchment) dt {
+#workskin:not(.mode-parchment),
+#workskin:not(.mode-parchment) p,
+#workskin:not(.mode-parchment) li,
+#workskin:not(.mode-parchment) blockquote,
+#workskin:not(.mode-parchment) dd,
+#workskin:not(.mode-parchment) dt {
   color:#EAF2FA;
 }
-#workskin .fic-page:not(.mode-parchment) a,
-#workskin .fic-page:not(.mode-parchment) a:link,
-#workskin .fic-page:not(.mode-parchment) a:visited {
+#workskin:not(.mode-parchment) a,
+#workskin:not(.mode-parchment) a:link,
+#workskin:not(.mode-parchment) a:visited {
   color:#8DE3EC;
   text-decoration:underline;
   text-decoration-color:#4C9EBA;
   text-underline-offset:.16em;
 }
-#workskin .fic-page:not(.mode-parchment) .chapter .title,
-#workskin .fic-page:not(.mode-parchment) .chapter .title a,
-#workskin .fic-page:not(.mode-parchment) .chapter .title a:link,
-#workskin .fic-page:not(.mode-parchment) .chapter .title a:visited,
-#workskin .fic-page:not(.mode-parchment) h1,
-#workskin .fic-page:not(.mode-parchment) h2,
-#workskin .fic-page:not(.mode-parchment) h3 {
+#workskin:not(.mode-parchment) .chapter .title,
+#workskin:not(.mode-parchment) .chapter .title a,
+#workskin:not(.mode-parchment) .chapter .title a:link,
+#workskin:not(.mode-parchment) .chapter .title a:visited,
+#workskin:not(.mode-parchment) h1,
+#workskin:not(.mode-parchment) h2,
+#workskin:not(.mode-parchment) h3 {
   color:#F3F7FC;
 }
-#workskin .fic-page:not(.mode-parchment) .chapter .title,
-#workskin .fic-page:not(.mode-parchment) .chapter .title a {
+#workskin:not(.mode-parchment) .chapter .title,
+#workskin:not(.mode-parchment) .chapter .title a {
   font-family:"Palatino Linotype",Palatino,Georgia,serif;
   font-size:1.7em;
   line-height:1.3;
@@ -2508,20 +2508,20 @@
   border-bottom:1px solid #4C9EBA;
   padding-bottom:.35em;
 }
-#workskin .fic-page:not(.mode-parchment) .end-notes,
-#workskin .fic-page:not(.mode-parchment) .notes,
-#workskin .fic-page:not(.mode-parchment) .preface {
+#workskin:not(.mode-parchment) .end-notes,
+#workskin:not(.mode-parchment) .notes,
+#workskin:not(.mode-parchment) .preface {
   color:#EAF2FA;
 }
-#workskin .fic-page:not(.mode-parchment) .end-notes-label,
-#workskin .fic-page:not(.mode-parchment) .note-label {
+#workskin:not(.mode-parchment) .end-notes-label,
+#workskin:not(.mode-parchment) .note-label {
   color:#A6EAF0;
 }
-#workskin .fic-page:not(.mode-parchment) blockquote,
-#workskin .fic-page:not(.mode-parchment) .userstuff blockquote {
+#workskin:not(.mode-parchment) blockquote,
+#workskin:not(.mode-parchment) .userstuff blockquote {
   color:#DCEAF7;
 }
-#workskin .fic-page:not(.mode-parchment) hr {
+#workskin:not(.mode-parchment) hr {
   border:0;
   border-top:1px solid #456487;
 }
@@ -2532,8 +2532,8 @@
     border-radius:7px;
     font-size:1em;
   }
-  #workskin .fic-page:not(.mode-parchment) .chapter .title,
-  #workskin .fic-page:not(.mode-parchment) .chapter .title a {
+  #workskin:not(.mode-parchment) .chapter .title,
+  #workskin:not(.mode-parchment) .chapter .title a {
     font-size:1.45em;
   }
 }
