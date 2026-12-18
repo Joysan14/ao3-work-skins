@@ -1,51 +1,94 @@
+/* =====================================================================
+   WESTEROSI — Targaryen red / iron / silver — Game of Thrones edition
+   Version 2.0 · 2026-12-18
+   Scope: #workskin (unchanged). All class names from v1 are kept.
+   AO3 notes: no position:fixed, pointer-events, gap, grid, calc() or min().
+   Untested on AO3 until uploaded: gradients in background-image, multiple
+   inset box-shadows, :before/:after content glyphs.
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. STAGE — iron-grey castle stone, a faint ember glow at the foot
+   --------------------------------------------------------------------- */
 #workskin {
-  background-color: #171719;
-  box-shadow: inset 0 160px 180px -70px rgba(184,187,192,.2),inset 0 -160px 180px -70px rgba(1,10,23,.82),inset 0 0 220px rgba(1,10,23,.68);
-  padding: 4em 1.5em 3em;
-  border-radius: 6px;
+  background-color: #141417;
+  background-image:
+    radial-gradient(ellipse at 0% 50%, rgba(176,48,66,.26) 0, rgba(87,29,40,.11) 32%, transparent 60%),
+    radial-gradient(ellipse at 100% 50%, rgba(176,48,66,.26) 0, rgba(87,29,40,.11) 32%, transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(155,38,56,.30) 0, rgba(87,29,40,.14) 38%, transparent 72%),
+    radial-gradient(ellipse at 50% 0%, rgba(146,150,157,.10) 0, transparent 55%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,.34) 0, rgba(0,0,0,.34) 2px, transparent 2px, transparent 74px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0, rgba(255,255,255,.04) 1px, transparent 1px, transparent 113px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.2) 0, rgba(0,0,0,.2) 2px, transparent 2px, transparent 190px),
+    linear-gradient(180deg, #1D1D21 0%, #141417 55%, #1E1114 100%);
+  background-size: 100% 1100px, 100% 1100px, auto, auto, auto, auto, auto, auto;
+  background-position: 0 0, 0 550px, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0;
+  background-repeat: repeat-y, repeat-y, no-repeat, no-repeat, repeat, repeat, repeat, no-repeat;
+  border: 1px solid #5B5F66;
+  box-shadow: inset 0 0 90px rgba(0,0,0,.55);
+  padding: 2.4em 1.2em 1.8em;
+  border-radius: 0;
+  color: #E4DECF;
   font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
 }
 
+/* ---------------------------------------------------------------------
+   2. PARCHMENT CONTAINERS — preface, chapters, afterword
+   --------------------------------------------------------------------- */
 #workskin .preface,
 #workskin #chapters,
 #workskin .afterword {
   box-sizing: border-box;
   max-width: 760px;
   margin: 0 auto 1.6em;
-  background-color: #F4F2F0;
-  color: #29272A;
-  border: 1px solid #BFC3C9;
-  box-shadow: 0 24px 64px rgba(1,10,23,.78),0 2px 8px rgba(1,10,23,.62),inset 0 0 0 6px #F4F2F0,inset 0 0 0 7px #E4E3E1;
-  padding: 3.2em 3.4em;
+  padding: 2.6em 2.8em;
+  background-color: #F6F1E4;
+  background-image: radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.45) 0, rgba(255,255,255,0) 70%);
+  color: #231F20;
+  border: 1px solid #8B8F97;
+  box-shadow:
+    0 0 0 3px #17171A,
+    0 0 0 4px #7A2938,
+    0 12px 26px rgba(0,0,0,.55),
+    inset 0 0 0 5px #F6F1E4,
+    inset 0 0 0 6px #BDB4A0;
   font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
   font-size: 1.0625em;
-  line-height: 1.75;
-  letter-spacing: .004em;
+  line-height: 1.7;
+  letter-spacing: 0;
   word-wrap: break-word;
   overflow-wrap: break-word;
 }
 
+/* A preface or afterword inside #chapters is NOT its own box. */
 #workskin #chapters .preface,
 #workskin #chapters .afterword {
   max-width: none;
-  margin: 0;
+  margin: 0 0 1.6em;
+  padding: 0;
   background: none;
   border: 0;
   box-shadow: none;
-  padding: 0;
 }
 
 #workskin .userstuff {
+  color: #231F20;
   font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
 }
 
 #workskin .userstuff p {
   margin: 0 0 .95em;
   text-indent: 0;
+  color: #231F20;
 }
 
 #workskin .userstuff p+p {
   margin-top: 0;
+}
+
+#workskin .userstuff li,
+#workskin .userstuff blockquote {
+  color: #231F20;
 }
 
 #workskin .do-book p+p {
@@ -67,14 +110,32 @@
   max-width: 100%;
 }
 
-#workskin .userstuff a {
-  color: #9B2638;
+/* Links: dragon red, with deliberate hover / focus / visited / active */
+#workskin .userstuff a,
+#workskin .preface a,
+#workskin .afterword a {
+  color: #8D2638;
   text-decoration: underline;
-  text-decoration-color: #92969D;
+  text-decoration-color: #8B8F97;
 }
 
-#workskin .userstuff a:hover {
+#workskin .userstuff a:visited,
+#workskin .preface a:visited,
+#workskin .afterword a:visited {
+  color: #6A2B50;
+}
+
+#workskin .userstuff a:hover,
+#workskin .preface a:hover,
+#workskin .afterword a:hover {
   color: #571D28;
+  text-decoration-color: #571D28;
+}
+
+#workskin .userstuff a:active,
+#workskin .preface a:active,
+#workskin .afterword a:active {
+  color: #2E0D14;
 }
 
 #workskin .userstuff a:focus,
@@ -84,39 +145,52 @@
   outline-offset: 2px;
 }
 
+/* ---------------------------------------------------------------------
+   3. TITLES, BYLINE, MODULES
+   --------------------------------------------------------------------- */
 #workskin .preface {
   text-align: center;
 }
 
 #workskin .preface .title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-weight: 600;
-  font-size: 2.9em;
-  line-height: 1.08;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Copperplate Gothic Light","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-weight: bold;
+  font-size: 2.3em;
+  line-height: 1.15;
+  letter-spacing: .05em;
+  text-transform: uppercase;
   color: #571D28;
-  letter-spacing: .01em;
-  margin: .1em 0 .25em;
+  margin: .1em 0 .3em;
   text-align: center;
+}
+
+#workskin .preface .title:after {
+  content: "\265B";
+  display: block;
+  margin-top: .2em;
+  font-size: .5em;
+  letter-spacing: 0;
+  color: #9B2638;
 }
 
 #workskin .preface .byline {
   font-family: Arial,Helvetica,sans-serif;
-  font-weight: 400;
-  font-size: .76em;
-  letter-spacing: .22em;
+  font-weight: bold;
+  font-size: .82em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   text-align: center;
-  margin: 0 0 1.8em;
+  margin: 0 0 1.6em;
 }
 
 #workskin .preface .byline a {
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .preface .module {
   text-align: left;
-  border-top: 1px solid #BFC3C9;
+  border-top: 1px solid #BDB4A0;
   margin-top: 1.5em;
   padding-top: 1.1em;
 }
@@ -124,11 +198,11 @@
 #workskin .preface .module h3.heading,
 #workskin .afterword .module h3.heading {
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
+  font-size: .8em;
   font-weight: bold;
-  letter-spacing: .2em;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   margin: 0 0 .6em;
 }
 
@@ -136,12 +210,12 @@
   margin: 0;
   padding: 0;
   border: 0;
-  font-style: italic;
+  font-style: normal;
 }
 
 #workskin .preface .notes,
 #workskin .preface .summary {
-  font-size: .95em;
+  font-size: 1em;
 }
 
 #workskin #chapters .preface {
@@ -150,29 +224,33 @@
 }
 
 #workskin #chapters .preface .title {
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-weight: normal;
-  font-size: 1.55em;
-  line-height: 1.3;
-  letter-spacing: 0;
+  font-size: 1.5em;
+  line-height: 1.25;
+  letter-spacing: .04em;
   margin: 0 0 .3em;
 }
 
+#workskin #chapters .preface .title:after {
+  content: none;
+}
+
 #workskin .do-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2.9em;
-  font-weight: 600;
-  line-height: 1.08;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Copperplate Gothic Light","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-size: 2.3em;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: .05em;
+  text-transform: uppercase;
   color: #571D28;
   text-align: center;
-  margin: 0 0 .15em;
+  margin: 0 0 .2em;
 }
 
 #workskin .do-subtitle {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
+  font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   font-style: italic;
-  font-size: 1.35em;
-  color: #63323A;
+  font-size: 1.25em;
+  color: #4A3F42;
   text-align: center;
   margin: 0 0 1.2em;
 }
@@ -182,7 +260,7 @@
   margin: 1.6em auto;
   text-align: center;
   font-style: italic;
-  color: #63323A;
+  color: #4A3F42;
 }
 
 #workskin .do-epigraph cite {
@@ -190,19 +268,24 @@
   margin-top: .4em;
   font-family: Arial,Helvetica,sans-serif;
   font-style: normal;
-  font-size: .72em;
-  letter-spacing: .18em;
+  font-size: .8em;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
+/* ---------------------------------------------------------------------
+   4. STORY METADATA, CHAPTER HEADINGS, TEXT HELPERS
+   --------------------------------------------------------------------- */
 #workskin .do-meta {
   margin: 1.8em 0;
   padding: 1.1em 1.3em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
+  background: #EBE3D0;
+  border: 1px solid #BDB4A0;
+  border-left: 4px solid #7A2938;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
+  font-size: .9em;
   line-height: 1.6;
   overflow: hidden;
 }
@@ -210,24 +293,26 @@
 #workskin .do-meta dt {
   float: left;
   clear: left;
-  width: 8em;
+  width: 7.5em;
   font-weight: bold;
-  font-size: .84em;
-  letter-spacing: .14em;
+  font-size: .9em;
+  letter-spacing: .1em;
   text-transform: uppercase;
-  color: #63323A;
-  padding-top: .16em;
+  color: #6B2432;
+  padding-top: .12em;
 }
 
 #workskin .do-meta dd {
-  margin: 0 0 .45em 8.5em;
+  margin: 0 0 .45em 8em;
+  color: #231F20;
 }
 
 #workskin .do-chip {
   display: inline-block;
-  border: 1px solid #BFC3C9;
-  background: #FCFBFA;
-  padding: .04em .6em;
+  border: 1px solid #BDB4A0;
+  background: #FBF8F0;
+  color: #231F20;
+  padding: .08em .6em;
   margin: .1em .25em .1em 0;
   border-radius: 2px;
 }
@@ -240,36 +325,49 @@
 #workskin .do-chapter-num {
   display: block;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .74em;
-  letter-spacing: .34em;
+  font-weight: bold;
+  font-size: .82em;
+  letter-spacing: .26em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .do-chapter-title {
   display: block;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-weight: normal;
-  font-size: 1.75em;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Copperplate Gothic Light","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-weight: bold;
+  font-size: 1.6em;
   line-height: 1.25;
+  letter-spacing: .05em;
+  text-transform: uppercase;
   color: #571D28;
   margin: .3em 0 .15em;
 }
 
 #workskin .do-chapter-sub {
   display: block;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
+  font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   font-style: italic;
-  font-size: 1.2em;
-  color: #63323A;
+  font-size: 1.15em;
+  color: #4A3F42;
 }
 
 #workskin .do-chapter-orn {
   display: block;
   margin-top: .7em;
-  color: #92969D;
-  letter-spacing: .7em;
-  padding-left: .7em;
+  color: #9B2638;
+  letter-spacing: .42em;
+  padding-left: .42em;
+}
+
+#workskin .do-chapter-orn:before {
+  content: "\265B\00a0\00a0";
+  color: #6E727A;
+}
+
+#workskin .do-chapter-orn:after {
+  content: "\00a0\00a0\265B";
+  color: #6E727A;
 }
 
 #workskin .do-dialogue {
@@ -278,86 +376,89 @@
 
 #workskin .do-thought {
   font-style: italic;
-  color: #63323A;
+  color: #5A2F37;
   padding: 0 1.5em;
 }
 
 #workskin .do-dropcap {
   float: left;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-weight: 600;
-  font-size: 4.3em;
-  line-height: .78;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-weight: bold;
+  font-size: 4em;
+  line-height: .8;
   padding: .06em .1em 0 0;
-  color: #571D28;
+  color: #7A2938;
 }
 
 #workskin .do-lead {
   font-variant: small-caps;
-  letter-spacing: .08em;
+  letter-spacing: .06em;
 }
 
 #workskin .do-pov {
   text-align: center;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .74em;
-  letter-spacing: .3em;
+  font-weight: bold;
+  font-size: .82em;
+  letter-spacing: .22em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   margin: 1.6em 0 1.2em;
 }
 
 #workskin .do-pov:before,
 #workskin .do-pov:after {
   content: "\2014";
-  color: #92969D;
+  color: #6E727A;
   padding: 0 .9em;
 }
 
 #workskin .do-tag {
   display: block;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em;
-  letter-spacing: .2em;
+  font-weight: bold;
+  font-size: .8em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   margin-bottom: .5em;
 }
 
 #workskin .do-flashback {
   margin: 1.8em 0;
   padding: .4em 0 .2em 1.4em;
-  border-left: 3px solid #BFC3C9;
+  border-left: 3px solid #8B8F97;
 }
 
 #workskin .do-memory {
   margin: 1.8em 0;
   padding: 1em 1.4em;
-  background: #E4E3E1;
-  border-left: 3px solid #92969D;
+  background: #EBE3D0;
+  border-left: 3px solid #8B8F97;
+  color: #231F20;
   font-style: italic;
 }
 
 #workskin .do-dream {
   margin: 1.8em 0;
   padding: 1.1em 1.5em;
-  background: #E4E3E1;
-  border: 1px dashed #63323A;
+  background: #EBE3D0;
+  border: 1px dashed #6B2432;
   font-style: italic;
-  color: #63323A;
+  color: #3B2A2E;
 }
 
 #workskin .do-pull {
   margin: 2em 1.5em;
   padding: 1em 0;
-  border-top: 1px solid #63323A;
-  border-bottom: 1px solid #63323A;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
+  border-top: 3px double #7A2938;
+  border-bottom: 3px double #7A2938;
+  font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   font-style: italic;
-  font-size: 1.6em;
+  font-size: 1.5em;
   line-height: 1.3;
   text-align: center;
-  color: #171719;
+  color: #231F20;
 }
 
 #workskin .do-pull cite {
@@ -365,10 +466,10 @@
   margin-top: .5em;
   font-family: Arial,Helvetica,sans-serif;
   font-style: normal;
-  font-size: .5em;
-  letter-spacing: .2em;
+  font-size: .62em;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin hr.do-break {
@@ -378,7 +479,7 @@
   margin: 2.2em 0;
   text-align: center;
   background: none;
-  color: #92969D;
+  color: #6E727A;
   font-size: 1.1em;
   line-height: 1;
 }
@@ -396,7 +497,7 @@
 }
 
 #workskin hr.do-break-line {
-  border-top: 1px solid #BFC3C9;
+  border-top: 1px solid #8B8F97;
   width: 30%;
   margin: 2.2em auto;
 }
@@ -405,25 +506,29 @@
   content: "";
 }
 
+/* ---------------------------------------------------------------------
+   5. NOTES, WARNINGS, LETTERS, DIARIES, POEMS
+   --------------------------------------------------------------------- */
 #workskin .do-note,
 #workskin .do-endnotes {
   margin: 2em 0;
-  padding: 1.2em 1.5em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
-  border-top: 3px solid #63323A;
-  font-size: .92em;
+  padding: 1.4em 1.6em;
+  background: #EBE3D0;
+  border: 1px solid #BDB4A0;
+  border-top: 3px double #7A2938;
+  color: #231F20;
+  font-size: .95em;
   line-height: 1.65;
 }
 
 #workskin .do-note-title {
   display: block;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
+  font-size: .85em;
   font-weight: bold;
-  letter-spacing: .2em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   margin-bottom: .6em;
 }
 
@@ -434,35 +539,37 @@
 
 #workskin .do-endnotes li {
   margin-bottom: .45em;
+  color: #231F20;
 }
 
 #workskin .do-warn {
   margin: 1.6em 0;
-  padding: 1em 1.3em;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
-  border-left: 6px solid #9B2638;
+  padding: 1.1em 1.4em;
+  background: #FBF8F0;
+  border: 1px solid #BDB4A0;
+  border-left: 6px double #9B2638;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
+  font-size: .92em;
   line-height: 1.6;
 }
 
 #workskin .do-warn-title {
   display: block;
   font-weight: bold;
-  letter-spacing: .18em;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: #9B2638;
+  color: #8D2638;
   margin-bottom: .3em;
 }
 
 #workskin .do-disclaimer {
   margin: 1.6em 0;
   padding-top: .9em;
-  border-top: 1px solid #BFC3C9;
-  font-size: .82em;
+  border-top: 1px solid #BDB4A0;
+  font-size: .9em;
   font-style: italic;
-  color: #63323A;
+  color: #4A3F42;
   line-height: 1.6;
 }
 
@@ -470,16 +577,18 @@
   max-width: 34em;
   margin: 2em auto;
   padding: 2em 2.3em;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
-  box-shadow: 0 1px 4px rgba(9,24,43,.28),0 8px 18px -10px rgba(9,24,43,.35);
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 1.18em;
-  line-height: 1.65;
+  background: #FAF6EA;
+  border: 3px double #BDB4A0;
+  color: #231F20;
+  box-shadow: 0 2px 8px rgba(35,31,32,.22);
+  font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-size: 1.08em;
+  line-height: 1.7;
 }
 
 #workskin .do-letter p {
   margin-bottom: .9em;
+  color: #231F20;
 }
 
 #workskin .do-sig {
@@ -490,22 +599,24 @@
 #workskin .do-diary {
   margin: 2em 0;
   padding: 1.2em 1.6em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
-  border-left: 6px double #92969D;
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 1.12em;
+  background: #EBE3D0;
+  border: 1px solid #BDB4A0;
+  border-left: 6px double #8B8F97;
+  color: #231F20;
+  font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-size: 1.05em;
   font-style: italic;
 }
 
 #workskin .do-date {
   display: block;
   font-family: Arial,Helvetica,sans-serif;
+  font-weight: bold;
   font-style: normal;
-  font-size: .68em;
-  letter-spacing: .2em;
+  font-size: .8em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   margin-bottom: .6em;
 }
 
@@ -513,9 +624,9 @@
   max-width: 28em;
   margin: 2em auto;
   padding-left: 1.5em;
-  border-left: 1px solid #92969D;
+  border-left: 2px solid #8B8F97;
   font-style: italic;
-  line-height: 1.9;
+  line-height: 1.85;
 }
 
 #workskin .do-poem p {
@@ -525,28 +636,35 @@
 #workskin .do-poem-title {
   display: block;
   font-style: normal;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-size: .9em;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-weight: bold;
+  font-size: .95em;
+  letter-spacing: .08em;
+  text-transform: uppercase;
   margin-bottom: .6em;
   color: #571D28;
 }
 
+/* ---------------------------------------------------------------------
+   6. CHAT, POST, EMAIL, PHONE UI
+   --------------------------------------------------------------------- */
 #workskin .do-chat {
   max-width: 420px;
   margin: 2em auto;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
+  background: #E4DECF;
+  border: 1px solid #BDB4A0;
   border-radius: 14px;
   overflow: hidden;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .86em;
+  font-size: .92em;
   line-height: 1.45;
   text-indent: 0;
 }
 
 #workskin .do-chat-head {
-  background: #171719;
-  color: #F4F2F0;
+  background: #17171A;
+  color: #F6F1E4;
   padding: .75em 1em;
   font-weight: bold;
   letter-spacing: .04em;
@@ -555,8 +673,8 @@
 #workskin .do-chat-head small {
   display: block;
   font-weight: normal;
-  font-size: .82em;
-  color: #BFC3C9;
+  font-size: .85em;
+  color: #D6D8DC;
 }
 
 #workskin .do-chat-body {
@@ -568,10 +686,10 @@
   margin: 0 auto .8em;
   padding: .15em .8em;
   background: #BFC3C9;
-  color: #171719;
+  color: #17171A;
   border-radius: 10px;
-  font-size: .78em;
-  letter-spacing: .06em;
+  font-size: .85em;
+  letter-spacing: .04em;
 }
 
 #workskin .do-msg {
@@ -579,51 +697,51 @@
   max-width: 82%;
   margin: 0 0 .55em;
   padding: .5em .8em;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
+  background: #FBF8F0;
+  border: 1px solid #BDB4A0;
   border-radius: 12px 12px 12px 3px;
-  color: #29272A;
+  color: #231F20;
 }
 
 #workskin .do-out {
   margin-left: auto;
-  background: #171719;
-  border-color: #171719;
+  background: #571D28;
+  border-color: #571D28;
   border-radius: 12px 12px 3px 12px;
-  color: #F4F2F0;
+  color: #FBF8F0;
 }
 
 #workskin .do-sender {
   display: block;
-  font-size: .76em;
+  font-size: .82em;
   font-weight: bold;
-  letter-spacing: .06em;
+  letter-spacing: .05em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .do-s2 {
-  color: #9B2638;
+  color: #8D2638;
 }
 
 #workskin .do-s3 {
-  color: #76515A;
+  color: #5B4048;
 }
 
 #workskin .do-out .do-sender {
-  color: #BFC3C9;
+  color: #E6D9DC;
 }
 
 #workskin .do-time {
   display: block;
   margin-top: .15em;
   text-align: right;
-  font-size: .72em;
-  color: #63323A;
+  font-size: .8em;
+  color: #5B4048;
 }
 
 #workskin .do-out .do-time {
-  color: #BFC3C9;
+  color: #E6D9DC;
 }
 
 #workskin .do-tick {
@@ -631,27 +749,36 @@
 }
 
 #workskin .do-wa {
-  background: #E4E3E1;
+  background: #E4DECF;
 }
 
 #workskin .do-wa .do-out {
   background: #BFC3C9;
   border-color: #BFC3C9;
-  color: #571D28;
+  color: #231F20;
 }
 
 #workskin .do-wa .do-out .do-time,
 #workskin .do-wa .do-out .do-sender {
-  color: #171719;
+  color: #231F20;
 }
 
 #workskin .do-wa .do-chat-head {
   background: #571D28;
 }
 
+#workskin .do-secure {
+  background: #E4DECF;
+  border-color: #6B2432;
+}
+
+#workskin .do-secure .do-chat-head {
+  background: #571D28;
+}
+
 #workskin .do-typing {
-  font-size: .78em;
-  color: #63323A;
+  font-size: .85em;
+  color: #4A3F42;
   font-style: italic;
   padding: 0 .3em .6em;
 }
@@ -660,11 +787,12 @@
   max-width: 470px;
   margin: 2em auto;
   padding: 1.1em 1.2em;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
+  background: #FBF8F0;
+  border: 1px solid #BDB4A0;
   border-radius: 10px;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .88em;
+  font-size: .94em;
   line-height: 1.5;
   text-indent: 0;
 }
@@ -676,8 +804,8 @@
   line-height: 2.4em;
   margin-right: .6em;
   border-radius: 50%;
-  background: #171719;
-  color: #F4F2F0;
+  background: #17171A;
+  color: #F6F1E4;
   text-align: center;
   font-weight: bold;
   vertical-align: middle;
@@ -689,11 +817,12 @@
 }
 
 #workskin .do-handle {
-  color: #63323A;
+  color: #5B4048;
 }
 
 #workskin .do-post-body {
   margin: .7em 0 .2em;
+  color: #231F20;
   font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
   font-size: 1.08em;
 }
@@ -701,26 +830,27 @@
 #workskin .do-post-stats {
   margin-top: .8em;
   padding-top: .5em;
-  border-top: 1px solid #BFC3C9;
-  font-size: .84em;
-  letter-spacing: .04em;
-  color: #63323A;
+  border-top: 1px solid #BDB4A0;
+  font-size: .88em;
+  letter-spacing: .03em;
+  color: #5B4048;
 }
 
 #workskin .do-email {
   margin: 2em 0;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
+  background: #FBF8F0;
+  border: 1px solid #BDB4A0;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .88em;
+  font-size: .94em;
   line-height: 1.55;
   text-indent: 0;
 }
 
 #workskin .do-email-head {
   padding: .8em 1.2em;
-  background: #E4E3E1;
-  border-bottom: 1px solid #BFC3C9;
+  background: #E4DECF;
+  border-bottom: 1px solid #BDB4A0;
   overflow: hidden;
 }
 
@@ -729,10 +859,10 @@
   clear: left;
   width: 5.2em;
   font-weight: bold;
-  font-size: .82em;
-  letter-spacing: .1em;
+  font-size: .85em;
+  letter-spacing: .08em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
   padding-top: .15em;
 }
 
@@ -756,26 +886,28 @@
 
 #workskin .do-email-body p {
   margin-bottom: .8em;
+  color: #231F20;
 }
 
 #workskin .do-email .do-email {
   margin: 1em 0 0 .4em;
   border: 0;
-  border-left: 3px solid #92969D;
+  border-left: 3px solid #8B8F97;
   font-size: .94em;
-  background: #E4E3E1;
+  background: #E4DECF;
 }
 
 #workskin .do-notify {
   max-width: 430px;
   margin: 1.8em auto;
   padding: .8em 1.1em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
-  border-left: 4px solid #92969D;
+  background: #E4DECF;
+  border: 1px solid #BDB4A0;
+  border-left: 4px solid #8B8F97;
   border-radius: 6px;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
+  font-size: .9em;
   line-height: 1.5;
   text-indent: 0;
 }
@@ -789,18 +921,18 @@
   max-width: 430px;
   margin: 1.8em auto;
   padding: .9em 1.2em;
-  background: #171719;
-  border: 1px solid #63323A;
-  color: #BFC3C9;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .82em;
+  background: #17171A;
+  border: 1px solid #6B2432;
+  color: #D6D8DC;
+  font-family: Consolas,"Lucida Console","Courier New",Courier,monospace;
+  font-size: .9em;
   line-height: 1.6;
   text-indent: 0;
 }
 
 #workskin .do-system b {
-  color: #FCFBFA;
-  letter-spacing: .14em;
+  color: #FBF8F0;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
 
@@ -808,11 +940,12 @@
   max-width: 380px;
   margin: 1.8em auto;
   padding: .9em 1.2em;
-  background: #FCFBFA;
-  border: 1px solid #BFC3C9;
+  background: #FBF8F0;
+  border: 1px solid #BDB4A0;
   border-radius: 10px;
+  color: #231F20;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .86em;
+  font-size: .92em;
   line-height: 1.5;
   text-indent: 0;
 }
@@ -824,7 +957,7 @@
 }
 
 #workskin .do-missed {
-  color: #9B2638;
+  color: #8D2638;
   font-weight: bold;
 }
 
@@ -832,54 +965,60 @@
   max-width: 380px;
   margin: 1.8em auto;
   padding: .8em 1.1em;
-  background: #171719;
+  background: #17171A;
   border-radius: 24px;
-  color: #F4F2F0;
+  color: #F6F1E4;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .84em;
+  font-size: .9em;
   text-indent: 0;
 }
 
 #workskin .do-wave {
   letter-spacing: .12em;
-  color: #BFC3C9;
+  color: #D6D8DC;
   font-size: 1.15em;
 }
 
+/* ---------------------------------------------------------------------
+   7. DOCUMENTS, NEWS, TRANSCRIPTS, RECEIPTS, CERTIFICATES
+   --------------------------------------------------------------------- */
 #workskin .do-doc {
   margin: 2.2em 0;
   padding: 1.7em 1.9em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
-  border-top: 4px double #63323A;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
+  background: #EBE3D0;
+  border: 1px solid #BDB4A0;
+  border-top: 4px double #6B2432;
+  color: #231F20;
+  font-family: Consolas,"Lucida Console","Courier New",Courier,monospace;
+  font-size: .9em;
   line-height: 1.65;
-  color: #171719;
   text-indent: 0;
   overflow-wrap: break-word;
 }
 
 #workskin .do-doc p {
   margin-bottom: .8em;
+  color: #231F20;
 }
 
 #workskin .do-doc-label {
   margin-bottom: 1.1em;
   padding-bottom: .6em;
-  border-bottom: 1px solid #BFC3C9;
+  border-bottom: 1px solid #BDB4A0;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  letter-spacing: .2em;
+  font-weight: bold;
+  font-size: .85em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .do-doc-title {
   display: block;
   margin: 0 0 .8em;
-  font-family: "Libre Baskerville",Baskerville,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
-  font-size: 1.25em;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-weight: bold;
+  font-size: 1.2em;
   line-height: 1.3;
   color: #571D28;
 }
@@ -893,18 +1032,19 @@
 #workskin .do-doc th,
 #workskin .do-doc td {
   padding: .4em .6em;
-  border: 1px solid #BFC3C9;
+  border: 1px solid #BDB4A0;
   text-align: left;
   vertical-align: top;
+  color: #231F20;
 }
 
 #workskin .do-doc th {
-  background: #F4F2F0;
+  background: #F6F1E4;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .8em;
-  letter-spacing: .1em;
+  font-size: .88em;
+  letter-spacing: .08em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .do-stamp {
@@ -912,14 +1052,15 @@
   padding: .1em .8em;
   background: #571D28;
   border: 2px solid #571D28;
-  color: #F4F2F0;
+  color: #F6F1E4;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .85em;
+  font-size: .9em;
   font-weight: bold;
-  letter-spacing: .24em;
+  letter-spacing: .18em;
   text-transform: uppercase;
 }
 
+/* Redactions are black bars on purpose: text and fill share a colour. */
 #workskin .do-redact {
   padding: 0 .25em;
   background: #571D28;
@@ -929,25 +1070,26 @@
 
 #workskin .do-news {
   font-family: Georgia,Palatino,"Palatino Linotype","Book Antiqua",serif;
-  font-size: .95em;
-  background: #F4F2F0;
+  font-size: 1em;
+  background: #F6F1E4;
 }
 
 #workskin .do-news .do-doc-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2em;
-  font-weight: 600;
-  line-height: 1.1;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-size: 1.9em;
+  font-weight: bold;
+  line-height: 1.15;
   text-transform: uppercase;
-  letter-spacing: .02em;
+  letter-spacing: .03em;
 }
 
 #workskin .do-dateline {
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
-  letter-spacing: .14em;
+  font-weight: bold;
+  font-size: .85em;
+  letter-spacing: .12em;
   text-transform: uppercase;
-  color: #63323A;
+  color: #6B2432;
 }
 
 #workskin .do-transcript p {
@@ -956,7 +1098,7 @@
 
 #workskin .do-spk {
   font-weight: bold;
-  letter-spacing: .06em;
+  letter-spacing: .05em;
   text-transform: uppercase;
   color: #571D28;
 }
@@ -965,10 +1107,11 @@
   max-width: 320px;
   margin: 2em auto;
   padding: 1.4em;
-  background: #FCFBFA;
-  border: 1px dashed #63323A;
-  font-family: "Courier New",Courier,monospace;
-  font-size: .84em;
+  background: #FBF8F0;
+  border: 1px dashed #6B2432;
+  color: #231F20;
+  font-family: Consolas,"Lucida Console","Courier New",Courier,monospace;
+  font-size: .9em;
   line-height: 1.6;
   text-indent: 0;
 }
@@ -981,6 +1124,7 @@
 #workskin .do-receipt td {
   padding: .1em 0;
   border: 0;
+  color: #231F20;
 }
 
 #workskin .do-receipt td+td {
@@ -990,656 +1134,375 @@
 #workskin .do-cert {
   margin: 2.2em 0;
   padding: 2em 1.6em;
-  background: #FCFBFA;
-  border: 6px double #92969D;
+  background: #EBE3D0;
+  border: 6px double #8B8F97;
+  color: #231F20;
   text-align: center;
   text-indent: 0;
 }
 
 #workskin .do-cert .do-doc-title {
-  font-family: "Cormorant Garamond",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;
-  font-size: 2em;
-  font-weight: 600;
+  font-size: 1.8em;
+  font-weight: bold;
 }
 
 #workskin .do-frame {
   margin: 2em 0;
   padding: 1.4em 1.6em;
-  border: 1px solid #92969D;
-  box-shadow: 0 0 0 4px #F4F2F0,0 0 0 5px #BFC3C9;
+  border: 1px solid #8B8F97;
+  box-shadow: 0 0 0 4px #F6F1E4, 0 0 0 5px #BDB4A0;
 }
 
 #workskin .do-hl {
-  background-color: #E6E7E9;
+  background-color: #E6E1D3;
   padding: 0 .15em;
 }
 
 #workskin .do-hl-sea {
-  background-color: #D6D6D5;
+  background-color: #D3D1CB;
   padding: 0 .15em;
 }
 
 #workskin .do-fnref {
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
+  font-weight: bold;
+  font-size: .8em;
   vertical-align: super;
   line-height: 0;
-  color: #9B2638;
+  color: #8D2638;
 }
 
 #workskin .do-footnotes {
   margin-top: 2em;
   padding-top: .8em;
-  border-top: 1px solid #BFC3C9;
+  border-top: 1px solid #BDB4A0;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em;
+  font-size: .86em;
   line-height: 1.6;
-  color: #63323A;
+  color: #4A3F42;
 }
 
 #workskin .do-label {
   display: inline-block;
   padding: .1em .7em;
-  background: #E4E3E1;
-  border: 1px solid #BFC3C9;
-  color: #171719;
+  background: #E4DECF;
+  border: 1px solid #BDB4A0;
+  color: #17171A;
   font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em;
-  letter-spacing: .16em;
+  font-size: .78em;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
 
-#workskin {
-  padding: 2.4em .9em 2em;
+/* ---------------------------------------------------------------------
+   8. GENERAL HELPERS
+   --------------------------------------------------------------------- */
+#workskin .do-center {
+  text-align: center;
 }
 
-#workskin .preface,
-#workskin #chapters,
-#workskin .afterword {
-  padding: 2.4em 2.2em;
+#workskin .do-th,
+#workskin .thought {
+  color: #5A2F37;
+  font-style: italic;
 }
 
-#workskin .preface .title,
-#workskin .do-title {
-  font-size: 2.4em;
+#workskin .thought-plain {
+  font-style: italic;
 }
 
-#workskin {
-  padding: .8em .35em .5em;
-  border-radius: 0;
-}
-
-#workskin .preface,
-#workskin #chapters,
-#workskin .afterword {
-  padding: 1.7em 1.15em;
-  margin-bottom: .8em;
-  box-shadow: 0 12px 32px rgba(1,10,23,.74),inset 0 0 0 4px #F4F2F0,inset 0 0 0 5px #E4E3E1;
-}
-
-#workskin .preface .title,
-#workskin .do-title {
-  font-size: 2.05em;
-}
-
-#workskin .do-chapter-title {
-  font-size: 1.5em;
-}
-
-#workskin .do-meta dt {
-  float: none;
-  width: auto;
-}
-
-#workskin .do-meta dd {
-  margin-left: 0;
-}
-
-#workskin .do-msg {
-  max-width: 92%;
-}
-
-#workskin .do-pull {
-  margin: 1.6em 0;
-  font-size: 1.3em;
-}
-
-#workskin .do-letter,
-#workskin .do-doc,
-#workskin .do-cert {
-  padding: 1.2em 1em;
-}
-
-#workskin .do-k {
-  float: none;
-  width: auto;
-}
-
-#workskin .do-v,
-#workskin .do-email-subject {
-  margin-left: 0;
-}
-
-#workskin .do-thought {
-  padding: 0 .8em;
-}
-
-#workskin .do-dropcap {
-  font-size: 3.6em;
-}
-
-#workskin .do-poem {
-  margin: 2em 0;
-}
-
-
-
-/* =========================================================
-   MIDNIGHT BLUE — SUPPORT FOR ALL COMPONENTS IN THIS HTML
-   Palette follows the supplied stylesheet: midnight charcoal,
-   cool silver, warm ivory, and muted burgundy accents.
-   AO3-friendly layout: no CSS Grid or gap declarations.
-   ========================================================= */
-
-/* General helpers */
-#workskin .do-center { text-align: center; }
-#workskin .do-th, #workskin .thought { color: #63323A; font-style: italic; }
-#workskin .thought-plain { font-style: italic; }
 #workskin .do-thought-bar {
-  margin: 1.5em 0; padding: .5em 1em;
-  border-left: 3px solid #9B2638; color: #63323A; font-style: italic;
-}
-#workskin .do-lh {
-  margin: 0 0 1em; padding-bottom: .55em;
-  border-bottom: 2px solid #92969D; color: #171719;
-  font-family: Georgia,Palatino,serif; font-size: 1.25em;
-  font-weight: bold; letter-spacing: .04em;
-}
-#workskin .do-lh small {
-  display: block; margin-top: .25em; color: #92969D;
-  font-family: Arial,Helvetica,sans-serif; font-size: .62em;
-  font-weight: normal; letter-spacing: .14em; text-transform: uppercase;
+  margin: 1.5em 0;
+  padding: .5em 1em;
+  border-left: 3px solid #9B2638;
+  color: #5A2F37;
+  font-style: italic;
 }
 
-/* Organisation banners */
-#workskin .do-banner {
-  margin: 1.8em 0; padding: 1.5em 1.2em;
-  border: 1px solid #92969D; border-top: 5px solid #9B2638;
-  background: #171719; color: #F4F2F0; text-align: center;
+#workskin .do-lh {
+  margin: 0 0 1em;
+  padding-bottom: .55em;
+  border-bottom: 2px solid #8B8F97;
+  color: #17171A;
+  font-family: Georgia,Palatino,serif;
+  font-size: 1.25em;
+  font-weight: bold;
+  letter-spacing: .04em;
+}
+
+#workskin .do-lh small {
+  display: block;
+  margin-top: .25em;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .68em;
+  font-weight: normal;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
-#workskin .do-banner-blue { background: #3E2228; border-top-color: #BFC3C9; }
-#workskin .do-banner-red { background: #261B1E; border-top-color: #9B2638; }
-#workskin .do-banner-black { background: #571D28; border-top-color: #BFC3C9; }
+
+/* ---------------------------------------------------------------------
+   9. ORGANISATION BANNERS AND BRAND MARKS
+   --------------------------------------------------------------------- */
+#workskin .do-banner {
+  margin: 1.8em 0;
+  padding: 1.5em 1.2em;
+  border: 1px solid #6E727A;
+  border-top: 5px solid #9B2638;
+  background: #17171A;
+  color: #F6F1E4;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#workskin .do-banner-blue {
+  background: #3E2228;
+  border-top-color: #BFC3C9;
+}
+
+#workskin .do-banner-red {
+  background: #261B1E;
+  border-top-color: #9B2638;
+}
+
+#workskin .do-banner-black {
+  background: #571D28;
+  border-top-color: #BFC3C9;
+}
+
 #workskin .do-banner-name {
-  display: block; font-family: Georgia,Palatino,serif;
-  font-size: 1.45em; font-weight: bold; letter-spacing: .1em;
+  display: block;
+  font-family: Cinzel,"Trajan Pro","Cormorant SC",Copperplate,"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  font-size: 1.4em;
+  font-weight: bold;
+  letter-spacing: .08em;
 }
+
 #workskin .do-banner-tag {
-  display: block; margin-top: .45em; font-family: Arial,Helvetica,sans-serif;
-  font-size: .72em; letter-spacing: .2em;
+  display: block;
+  margin-top: .45em;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .8em;
+  letter-spacing: .16em;
 }
+
 #workskin .do-banner-est {
-  display: block; margin-top: .9em; padding-top: .55em;
-  border-top: 1px solid rgba(243,241,236,.3); color: #BFC3C9;
-  font-family: Arial,Helvetica,sans-serif; font-size: .65em; letter-spacing: .24em;
+  display: block;
+  margin-top: .9em;
+  padding-top: .55em;
+  border-top: 1px solid rgba(246,241,228,.3);
+  color: #D6D8DC;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .75em;
+  letter-spacing: .2em;
 }
 
-/* Compact brand marks */
 #workskin .do-brand {
-  margin: 1.5em 0; padding: .9em 1em;
-  border: 1px solid #BFC3C9; border-left: 5px solid #9B2638;
-  background: #E4E3E1; color: #29272A; overflow: hidden;
+  margin: 1.5em 0;
+  padding: .9em 1em;
+  border: 1px solid #BDB4A0;
+  border-left: 5px solid #9B2638;
+  background: #E4DECF;
+  color: #231F20;
+  overflow: hidden;
 }
+
 #workskin .do-brand-mark {
-  display: inline-block; min-width: 2.6em; margin-right: .8em; padding: .55em .45em;
-  background: #171719; color: #F4F2F0; font-family: Arial,Helvetica,sans-serif;
-  font-size: .82em; font-weight: bold; letter-spacing: .08em;
-  text-align: center; vertical-align: middle;
+  display: inline-block;
+  min-width: 2.6em;
+  margin-right: .8em;
+  padding: .55em .45em;
+  background: #17171A;
+  color: #F6F1E4;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .9em;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-align: center;
+  vertical-align: middle;
 }
-#workskin .do-brand-body { display: inline-block; vertical-align: middle; }
-#workskin .do-brand-name { display: block; color: #571D28; font-weight: bold; letter-spacing: .04em; }
+
+#workskin .do-brand-body {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+#workskin .do-brand-name {
+  display: block;
+  color: #571D28;
+  font-weight: bold;
+  letter-spacing: .03em;
+}
+
 #workskin .do-brand-tag {
-  display: block; margin-top: .15em; color: #92969D;
-  font-family: Arial,Helvetica,sans-serif; font-size: .72em;
-  letter-spacing: .08em; text-transform: uppercase;
+  display: block;
+  margin-top: .15em;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .8em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
 }
+
 #workskin .do-brand-ref {
-  float: right; margin: .6em 0 0 .5em; color: #92969D;
-  font-family: Arial,Helvetica,sans-serif; font-size: .68em; letter-spacing: .14em;
+  float: right;
+  margin: .6em 0 0 .5em;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .78em;
+  letter-spacing: .12em;
 }
-#workskin .do-brand-blue { border-left-color: #63323A; }
-#workskin .do-brand-blue .do-brand-mark { background: #63323A; }
-#workskin .do-brand-red { border-left-color: #9B2638; }
-#workskin .do-brand-red .do-brand-mark { background: #9B2638; }
 
-/* Bank notification cards */
+#workskin .do-brand-blue {
+  border-left-color: #63323A;
+}
+
+#workskin .do-brand-blue .do-brand-mark {
+  background: #63323A;
+}
+
+#workskin .do-brand-red {
+  border-left-color: #9B2638;
+}
+
+#workskin .do-brand-red .do-brand-mark {
+  background: #9B2638;
+}
+
+/* ---------------------------------------------------------------------
+   10. BANK / NOTIFICATION CARDS
+   --------------------------------------------------------------------- */
 #workskin .do-bank {
-  max-width: 440px; margin: 1.8em auto; padding: 1.1em 1.2em;
-  border: 1px solid #BFC3C9; border-top: 4px solid #92969D;
-  background: #FCFBFA; color: #29272A;
-  font-family: Arial,Helvetica,sans-serif; font-size: .88em;
-  line-height: 1.5; text-indent: 0;
+  max-width: 440px;
+  margin: 1.8em auto;
+  padding: 1.1em 1.2em;
+  border: 1px solid #BDB4A0;
+  border-top: 4px solid #8B8F97;
+  background: #FBF8F0;
+  color: #231F20;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .94em;
+  line-height: 1.5;
+  text-indent: 0;
 }
+
 #workskin .do-bank-app {
-  margin: 0 0 .8em; padding-bottom: .6em; border-bottom: 1px solid #E4E3E1;
-  color: #63323A; font-size: .78em; font-weight: bold;
-  letter-spacing: .08em; text-transform: uppercase;
+  margin: 0 0 .8em;
+  padding-bottom: .6em;
+  border-bottom: 1px solid #DDD3BD;
+  color: #6B2432;
+  font-size: .85em;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
 }
+
 #workskin .do-bank-icon {
-  display: inline-block; width: .8em; height: .8em; margin-right: .55em;
-  border-radius: 50%; background: #92969D;
+  display: inline-block;
+  width: .8em;
+  height: .8em;
+  margin-right: .55em;
+  border-radius: 50%;
+  background: #8B8F97;
 }
-#workskin .do-bank-time { float: right; color: #92969D; font-weight: normal; }
-#workskin .do-bank-title { margin: .2em 0 .4em; color: #571D28; font-size: 1.08em; font-weight: bold; }
-#workskin .do-bank-text { margin: 0 0 .5em; }
-#workskin .do-bank-amt { font-weight: bold; white-space: nowrap; }
-#workskin .do-bank-cr { color: #70434A; }
-#workskin .do-bank-dr { color: #9B2638; }
+
+#workskin .do-bank-time {
+  float: right;
+  color: #4A3F42;
+  font-weight: normal;
+}
+
+#workskin .do-bank-title {
+  margin: .2em 0 .4em;
+  color: #571D28;
+  font-size: 1.08em;
+  font-weight: bold;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#workskin .do-bank-text {
+  margin: 0 0 .5em;
+  color: #231F20;
+}
+
+#workskin .do-bank-amt {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+#workskin .do-bank-cr {
+  color: #4A3F42;
+}
+
+#workskin .do-bank-dr {
+  color: #9B2638;
+}
+
 #workskin .do-bank-bal {
-  margin: .8em 0 0; padding-top: .6em; border-top: 1px solid #E4E3E1;
-  color: #92969D; font-size: .82em;
+  margin: .8em 0 0;
+  padding-top: .6em;
+  border-top: 1px solid #DDD3BD;
+  color: #4A3F42;
+  font-size: .88em;
 }
-#workskin .do-bank-alert { border-top-color: #9B2638; }
+
+#workskin .do-bank-alert {
+  border-top-color: #9B2638;
+}
+
+/* Dark variant: deep wine panel, pale text */
 #workskin .do-bank-dark {
-  border-color: #63323A; background: #171719; color: #E4E3E1;
-}
-#workskin .do-bank-dark .do-bank-app,
-#workskin .do-bank-dark .do-bank-title { color: #F4F2F0; }
-#workskin .do-bank-dark .do-bank-bal { border-color: #63323A; color: #BFC3C9; }
-
-/* Dossier and document variations */
-#workskin .do-d-brief { border-top: 5px solid #63323A; }
-#workskin .do-d-casualty { border-top: 3px solid #9B2638; border-left: 4px solid #9B2638; }
-#workskin .do-d-chain { border-left: 4px double #92969D; }
-#workskin .do-d-corr { border-top: 5px double #9B2638; background: #E6E7E9; }
-#workskin .do-d-field { border-left: 5px solid #BFC3C9; background: #E4E3E1; }
-#workskin .do-d-incident { border-top: 5px solid #9B2638; }
-#workskin .do-d-intel { border-top: 4px solid #92969D; }
-#workskin .do-d-interrog { border-top: 5px solid #63323A; }
-#workskin .do-d-inv { border-left: 5px solid #63323A; }
-#workskin .do-d-medical { border-top: 5px solid #92969D; border-left: 2px solid #92969D; }
-#workskin .do-d-personnel { border-left: 5px solid #92969D; }
-#workskin .do-d-service { border-left: 5px double #92969D; }
-#workskin .do-docmeta {
-  margin: 0 0 1.2em; padding: .55em 0;
-  border-top: 1px solid #63323A; border-bottom: 1px solid #63323A;
-}
-#workskin .do-docmeta span { display: inline-block; margin-right: 1.2em; }
-#workskin .do-docmeta b {
-  margin-right: .4em; color: #63323A; font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em; letter-spacing: .1em; text-transform: uppercase;
-}
-#workskin .do-ref {
-  display: block; margin-bottom: .5em; color: #63323A;
-  font-family: Arial,Helvetica,sans-serif; font-size: .76em;
-  letter-spacing: .16em; text-transform: uppercase;
-}
-#workskin .do-sect {
-  margin: 1.4em 0 .6em; padding-bottom: .25em;
-  border-bottom: 1px solid #92969D; color: #63323A;
-  font-family: Arial,Helvetica,sans-serif; font-size: .78em;
-  font-weight: bold; letter-spacing: .18em; text-transform: uppercase;
-}
-#workskin .do-dossier {
-  margin: 1em 0; padding: .8em 1em; border: 1px solid #BFC3C9;
-  background: #F4F2F0; overflow: hidden;
-}
-#workskin .do-dossier dt {
-  float: left; clear: left; width: 7em; margin: 0 0 .45em;
-  color: #92969D; font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em; font-weight: bold; letter-spacing: .08em; text-transform: uppercase;
-}
-#workskin .do-dossier dd { margin: 0 0 .45em 7.4em; color: #29272A; }
-#workskin .do-photo {
-  float: right; width: 5.2em; height: 6.2em; margin: .2em 0 .8em 1em;
-  border: 1px solid #92969D; background: #D6D6D5; color: #92969D;
-  font-family: Arial,Helvetica,sans-serif; font-size: .72em;
-  line-height: 6.2em; text-align: center; text-transform: uppercase;
-}
-#workskin .do-status {
-  display: inline-block; margin: .1em .2em .1em 0; padding: .12em .5em;
-  border: 1px solid #BFC3C9; background: #E4E3E1; color: #63323A;
-  font-family: Arial,Helvetica,sans-serif; font-size: .72em;
-  letter-spacing: .06em; text-transform: uppercase;
-}
-#workskin .do-status-open { border-color: #92969D; color: #70434A; }
-#workskin .do-status-hold { border-color: #9B2638; color: #9B2638; }
-#workskin .do-status-closed { background: #63323A; border-color: #63323A; color: #F4F2F0; }
-#workskin .do-redact-name { display: inline-block; padding: 0 .3em; background: #571D28; color: #571D28; }
-#workskin .do-redact-block {
-  display: block; margin: .8em 0; padding: .65em .8em;
-  background: #571D28; color: #F4F2F0; font-family: Arial,Helvetica,sans-serif;
-  font-size: .78em; letter-spacing: .08em; text-transform: uppercase;
-}
-#workskin .do-missing { color: #9B2638; font-weight: bold; text-transform: uppercase; }
-#workskin .do-chainlist { margin: .5em 0; padding-left: 1.5em; }
-#workskin .do-chainlist li { margin: 0 0 .45em; padding-left: .25em; }
-#workskin .do-dist {
-  margin: 1.2em 0; padding: .6em .8em;
-  border-top: 1px solid #BFC3C9; border-bottom: 1px solid #BFC3C9;
-  color: #92969D; font-family: Arial,Helvetica,sans-serif;
-  font-size: .75em; letter-spacing: .08em; text-transform: uppercase;
-}
-#workskin .do-dist b { margin-right: .7em; color: #63323A; }
-#workskin .do-radio {
-  margin: 1.5em 0; padding: 1em 1.2em;
-  border: 1px solid #92969D; border-left: 5px solid #9B2638;
-  background: #171719; color: #E4E3E1;
-  font-family: "Courier New",Courier,monospace; font-size: .84em;
-  line-height: 1.65; text-indent: 0;
-}
-#workskin .do-radio p { margin: 0 0 .5em; }
-#workskin .do-ts { display: inline-block; margin-right: .8em; color: #BFC3C9; }
-#workskin .do-cs { display: inline-block; min-width: 5em; margin-right: .6em; color: #BFC3C9; font-weight: bold; text-transform: uppercase; }
-
-/* Classification labels and stamps */
-#workskin .do-class {
-  display: block; margin: 0 0 1.2em; padding: .25em .8em;
-  background: #63323A; color: #F4F2F0;
-  font-family: Arial,Helvetica,sans-serif; font-size: .76em;
-  font-weight: bold; letter-spacing: .3em; text-align: center; text-transform: uppercase;
-}
-#workskin .do-class-c { background: #92969D; }
-#workskin .do-class-dc { background: #BFC3C9; color: #171719; }
-#workskin .do-class-fouo { background: #9B2638; }
-#workskin .do-class-rs { background: #9B2638; }
-#workskin .do-class-s { background: #63323A; }
-#workskin .do-class-ts { background: #571D28; border: 1px solid #9B2638; }
-#workskin .do-stamp-c { background: #92969D; border-color: #92969D; }
-#workskin .do-stamp-dc { background: #BFC3C9; border-color: #BFC3C9; color: #171719; }
-#workskin .do-stamp-fouo { background: #9B2638; border-color: #9B2638; }
-#workskin .do-stamp-r { background: transparent; border-color: #9B2638; color: #9B2638; }
-#workskin .do-stamp-rs { background: transparent; border-color: #9B2638; color: #9B2638; }
-#workskin .do-stamp-s { background: #63323A; border-color: #63323A; }
-#workskin .do-stamp-ts { background: #571D28; border-color: #9B2638; }
-#workskin .do-stamp-y { background: #BFC3C9; border-color: #BFC3C9; color: #171719; }
-
-/* Signature elements */
-#workskin .do-sign {
-  display: inline-block; margin: .2em .4em .5em 0;
-  font-family: "Brush Script MT","Segoe Script",cursive;
-  font-size: 1.65em; font-style: italic; line-height: 1.1;
-}
-#workskin .do-sign-blue { color: #873044; }
-#workskin .do-sign-red { color: #9B2638; }
-#workskin .do-signature {
-  margin: 1em 0; padding: .8em 1em;
-  border: 1px solid #BFC3C9; background: #FCFBFA;
-}
-#workskin .do-signature-blue { border-left: 4px solid #873044; }
-#workskin .do-signature-red { border-left: 4px solid #9B2638; }
-#workskin .do-signature-line {
-  display: block; max-width: 18em; margin-top: .5em; padding-top: .35em;
-  border-top: 1px solid #92969D; color: #63323A; font-size: .82em;
-}
-#workskin .do-signature-line small { display: block; color: #92969D; font-size: .82em; }
-#workskin .do-signature-entry {
-  display: inline-block; width: 44%; min-width: 10em;
-  margin: 1em 3% .5em 0; vertical-align: top;
-}
-#workskin .do-signature-name { display: block; min-height: 1.8em; color: #29272A; font-style: italic; }
-#workskin .do-signature-caption {
-  display: block; padding-top: .3em; border-top: 1px solid #92969D;
-  color: #92969D; font-family: Arial,Helvetica,sans-serif;
-  font-size: .7em; letter-spacing: .12em; text-transform: uppercase;
-}
-#workskin .do-signature-sheet {
-  margin: 1.5em 0; padding: 1.4em;
-  border: 3px double #92969D; background: #F4F2F0; text-align: center;
-}
-#workskin .do-signature-sheet .do-doc-title { display: block; margin-bottom: 1em; }
-#workskin .do-sigline {
-  display: inline-block; min-width: 12em; max-width: 100%;
-  margin: 1.8em 1.5em 0 0; padding-top: .3em;
-  border-top: 1px solid #29272A; font-size: .88em; vertical-align: top;
+  background-color: #401624;
+  background-image: linear-gradient(145deg, #552033 0%, #3B1422 58%, #2D101B 100%);
+  border-color: #B9A4AB;
+  border-top-color: #C7AEB5;
+  color: #F8EEF0;
 }
 
-/* Secure chat variant */
-#workskin .do-secure { background: #E4E3E1; border-color: #63323A; }
-#workskin .do-secure .do-chat-head { background: #571D28; }
-
-/* Narrow-screen layout */
-@media screen and (max-width: 600px) {
-  #workskin .do-dossier dt { float: none; width: auto; margin-bottom: .1em; }
-  #workskin .do-dossier dd { margin-left: 0; margin-bottom: .7em; }
-  #workskin .do-photo { width: 4.2em; height: 5em; line-height: 5em; }
-  #workskin .do-signature-entry { display: block; width: 100%; margin-right: 0; }
-  #workskin .do-brand-ref { float: none; display: block; margin-left: 0; }
+#workskin .do-bank-dark .do-bank-app {
+  color: #F2DDE3;
+  border-bottom-color: rgba(231,205,212,.5);
 }
 
-
-
-/* ==========================================================
-   HOUSE TARGARYEN — DRAGON RED / IRON / SILVER
-   High-contrast colour pass for the complete AO3 sampler.
-   ========================================================== */
-#workskin {
-  background-color: #171719 !important;
-  color: #F4F2F0 !important;
-  background-image:
-    radial-gradient(rgba(191,195,201,.08) .7px, transparent .7px),
-    linear-gradient(135deg, rgba(155,38,56,.10), transparent 48%, rgba(255,255,255,.025)) !important;
-  background-size: 18px 18px, auto !important;
-  border: 1px solid #92969D !important;
-  box-shadow: inset 0 0 110px rgba(0,0,0,.48), 0 18px 42px rgba(0,0,0,.35) !important;
+#workskin .do-bank-dark .do-bank-time {
+  color: #E0CDD3;
 }
 
-/* Reading surfaces stay light, with dark readable text. */
-#workskin .preface,
-#workskin #chapters,
-#workskin .afterword {
-  background-color: #F4F2F0 !important;
-  color: #29272A !important;
-  border-color: #BFC3C9 !important;
-  box-shadow: 0 22px 50px rgba(0,0,0,.48), inset 0 0 0 5px #F4F2F0, inset 0 0 0 6px #E4E3E1 !important;
+#workskin .do-bank-dark .do-bank-icon {
+  background: #C9B6BC;
 }
 
-#workskin .preface *,
-#workskin #chapters .userstuff,
-#workskin #chapters .userstuff *,
-#workskin .afterword *,
-#workskin .do-meta *,
-#workskin .do-memory *,
-#workskin .do-dream *,
-#workskin .do-note *,
-#workskin .do-endnotes *,
-#workskin .do-letter *,
-#workskin .do-diary *,
-#workskin .do-email *,
-#workskin .do-post *,
-#workskin .do-call *,
-#workskin .do-doc *,
-#workskin .do-signature-sheet * {
-  text-shadow: none !important;
-  opacity: 1 !important;
+#workskin .do-bank-dark .do-bank-title {
+  color: #FFF7F8;
 }
 
-#workskin .preface,
-#workskin .preface p,
-#workskin .preface li,
-#workskin .preface blockquote,
-#workskin #chapters .userstuff,
-#workskin #chapters .userstuff p,
-#workskin #chapters .userstuff li,
-#workskin #chapters .userstuff blockquote,
-#workskin .afterword,
-#workskin .afterword p,
-#workskin .afterword li {
-  color: #29272A !important;
+#workskin .do-bank-dark .do-bank-text {
+  color: #F8EEF0;
 }
 
-#workskin .preface .title,
-#workskin .do-title,
-#workskin .do-chapter-title,
-#workskin .do-poem-title {
-  color: #571D28 !important;
-  text-shadow: none !important;
-}
-#workskin .preface .byline,
-#workskin .preface .module h3.heading,
-#workskin .afterword .module h3.heading,
-#workskin .do-subtitle,
-#workskin .do-epigraph,
-#workskin .do-epigraph cite,
-#workskin .do-chapter-num,
-#workskin .do-chapter-sub,
-#workskin .do-tag,
-#workskin .do-date,
-#workskin .do-disclaimer {
-  color: #63323A !important;
-  text-shadow: none !important;
+#workskin .do-bank-dark .do-bank-amt,
+#workskin .do-bank-dark .do-bank-dr {
+  color: #FF9AAE;
 }
 
-/* Silver filigree, rules, and borders. */
-#workskin .do-chapter-orn,
-#workskin hr.do-break,
-#workskin .do-pov:before,
-#workskin .do-pov:after {
-  color: #92969D !important;
-}
-#workskin .do-flashback,
-#workskin .do-memory,
-#workskin .do-poem,
-#workskin hr.do-break-line {
-  border-color: #92969D !important;
+#workskin .do-bank-dark .do-bank-cr {
+  color: #E8D1A9;
 }
 
-/* Dark dragon-red / iron interface elements use silver-white text. */
-#workskin .do-chat-head,
-#workskin .do-system,
-#workskin .do-voice,
-#workskin .do-out,
-#workskin .do-avatar {
-  background-color: #571D28 !important;
-  color: #FCFBFA !important;
-  border-color: #92969D !important;
-}
-#workskin .do-chat-head *,
-#workskin .do-system *,
-#workskin .do-voice *,
-#workskin .do-out *,
-#workskin .do-avatar {
-  color: #FCFBFA !important;
-  text-shadow: none !important;
-}
-#workskin .do-chat-head small,
-#workskin .do-out .do-time,
-#workskin .do-out .do-sender,
-#workskin .do-wave {
-  color: #D6D8DC !important;
+#workskin .do-bank-dark .do-bank-bal {
+  border-top-color: rgba(205,151,166,.6);
+  color: #EBDDE1;
 }
 
-/* Light inserts remain cool silver with charcoal lettering. */
-#workskin .do-chat,
-#workskin .do-wa,
-#workskin .do-msg,
-#workskin .do-post,
-#workskin .do-email,
-#workskin .do-notify,
-#workskin .do-call,
-#workskin .do-doc,
-#workskin .do-letter,
-#workskin .do-memory,
-#workskin .do-dream,
-#workskin .do-note,
-#workskin .do-endnotes,
-#workskin .do-diary,
-#workskin .do-meta,
-#workskin .do-signature-sheet {
-  color: #29272A !important;
-  border-color: #BFC3C9 !important;
-}
-#workskin .do-msg,
-#workskin .do-post,
-#workskin .do-email,
-#workskin .do-call,
-#workskin .do-letter,
-#workskin .do-doc {
-  background-color: #FCFBFA !important;
-}
-#workskin .do-chat,
-#workskin .do-wa,
-#workskin .do-meta,
-#workskin .do-memory,
-#workskin .do-dream,
-#workskin .do-note,
-#workskin .do-endnotes,
-#workskin .do-diary,
-#workskin .do-email-head,
-#workskin .do-notify {
-  background-color: #E4E3E1 !important;
-}
-#workskin .do-msg,
-#workskin .do-post,
-#workskin .do-email,
-#workskin .do-call,
-#workskin .do-letter,
-#workskin .do-doc,
-#workskin .do-meta,
-#workskin .do-memory,
-#workskin .do-dream,
-#workskin .do-note,
-#workskin .do-endnotes,
-#workskin .do-diary,
-#workskin .do-notify,
-#workskin .do-signature-sheet {
-  color: #29272A !important;
-}
-#workskin .do-msg p,
-#workskin .do-post p,
-#workskin .do-email p,
-#workskin .do-call p,
-#workskin .do-letter p,
-#workskin .do-doc p,
-#workskin .do-memory p,
-#workskin .do-dream p,
-#workskin .do-note p,
-#workskin .do-endnotes li,
-#workskin .do-diary p,
-#workskin .do-meta dd,
-#workskin .do-signature-sheet p {
-  color: #29272A !important;
-  text-shadow: none !important;
+#workskin .do-bank-dark.do-bank-alert {
+  border-top-color: #E18A9E;
 }
 
-/* Crimson markers and headings on light components. */
-#workskin .do-meta dt,
-#workskin .do-k,
-#workskin .do-note-title,
-#workskin .do-warn-title,
-#workskin .do-sender,
-#workskin .do-time,
-#workskin .do-name,
-#workskin .do-handle,
-#workskin .do-post-stats,
-#workskin .do-typing,
-#workskin .do-date,
-#workskin .do-signature-caption {
-  color: #7A2938 !important;
-  text-shadow: none !important;
-}
-#workskin a,
-#workskin .userstuff a {
-  color: #8D2638 !important;
-  text-decoration-color: #92969D !important;
-}
-#workskin a:hover,
-#workskin .userstuff a:hover {
-  color: #571D28 !important;
-}
-#workskin .do-wa .do-out {
-  background-color: #BFC3C9 !important;
-  border-color: #92969D !important;
-  color: #29272A !important;
-}
-#workskin .do-wa .do-out *,
-#workskin .do-wa .do-out .do-time,
-#workskin .do-wa .do-out .do-sender {
-  color: #29272A !important;
-}
-
-/* WESTEROSI ROYAL ORNAMENTS — heraldic frames, parchment details and sigil-inspired flourishes */
+/* ---------------------------------------------------------------------
+   11. ROYAL ORNAMENTS — heraldic frame + finial on text panels
+   Placed BEFORE the document variants so the variants can override it.
+   --------------------------------------------------------------------- */
 #workskin .do-letter,
 #workskin .do-note,
 #workskin .do-endnotes,
@@ -1650,15 +1513,33 @@
 #workskin .do-doc,
 #workskin .do-signature-sheet {
   position: relative;
-  border: 1px solid #AFA7A2 !important;
-  outline: 1px solid rgba(87,29,40,.28);
-  outline-offset: -5px;
-  box-shadow: inset 0 0 0 1px rgba(191,195,201,.72),
-              inset 0 0 22px rgba(87,29,40,.055),
-              0 3px 12px rgba(23,23,25,.13);
 }
 
-/* Crown-and-sword inspired finial at the head of each royal text panel. */
+#workskin .do-note,
+#workskin .do-endnotes,
+#workskin .do-dossier,
+#workskin .do-doc,
+#workskin .do-signature-sheet {
+  box-shadow: inset 0 0 0 4px #EBE3D0, inset 0 0 0 5px rgba(122,41,56,.38), 0 2px 8px rgba(35,31,32,.18);
+}
+
+#workskin .do-letter {
+  box-shadow: inset 0 0 0 4px #FAF6EA, inset 0 0 0 5px rgba(122,41,56,.32), 0 2px 8px rgba(35,31,32,.22);
+}
+
+#workskin .do-warn,
+#workskin .do-bank {
+  box-shadow: inset 0 0 0 4px #FBF8F0, inset 0 0 0 5px rgba(122,41,56,.28), 0 2px 8px rgba(35,31,32,.16);
+}
+
+#workskin .do-cert {
+  box-shadow: inset 0 0 0 4px #EBE3D0, 0 2px 8px rgba(35,31,32,.18);
+}
+
+#workskin .do-bank-dark {
+  box-shadow: inset 0 0 0 4px rgba(201,170,180,.14), 0 6px 16px rgba(12,0,5,.45);
+}
+
 #workskin .do-letter:before,
 #workskin .do-note:before,
 #workskin .do-endnotes:before,
@@ -1668,19 +1549,17 @@
 #workskin .do-bank:before,
 #workskin .do-doc:before,
 #workskin .do-signature-sheet:before {
-  content: "✦  ⚔  ✦";
+  content: "\2726\00a0\00a0\2694\FE0E\00a0\00a0\2726";
   display: block;
-  margin: -.45em auto .85em;
+  margin: 0 auto .8em;
   text-align: center;
-  color: #8B6870;
+  color: #7A2938;
   font-family: Georgia,serif;
-  font-size: .82em;
-  letter-spacing: .38em;
+  font-size: .9em;
+  letter-spacing: .3em;
   line-height: 1.2;
-  text-shadow: 0 1px 0 #FFFFFF;
 }
 
-/* Twin heraldic corner marks and a fine inner frame. */
 #workskin .do-letter:after,
 #workskin .do-note:after,
 #workskin .do-endnotes:after,
@@ -1690,120 +1569,473 @@
 #workskin .do-bank:after,
 #workskin .do-doc:after,
 #workskin .do-signature-sheet:after {
-  content: "❧                                         ❧";
+  content: "\2767\00a0\00a0\2726\00a0\00a0\2767";
   display: block;
-  margin: .85em auto -.35em;
+  margin: .8em auto 0;
   text-align: center;
   color: #9B2638;
   font-family: Georgia,serif;
-  font-size: .9em;
-  letter-spacing: .18em;
+  font-size: .95em;
+  letter-spacing: .3em;
   line-height: 1;
-  white-space: pre;
-  opacity: .82;
 }
 
-#workskin .do-letter {
-  border: 3px double #AFA7A2 !important;
-  background-image: linear-gradient(rgba(255,255,255,.34),rgba(255,255,255,.34));
+#workskin .do-letter:before {
+  content: "\2727\00a0\00a0 BY THE CROWN\00a0\00a0\2727";
+  letter-spacing: .2em;
 }
-#workskin .do-letter:before { content: "✧  BY THE CROWN  ✧"; letter-spacing: .24em; }
-#workskin .do-note,
-#workskin .do-endnotes,
-#workskin .do-dossier,
-#workskin .do-cert,
-#workskin .do-doc,
-#workskin .do-signature-sheet { border-top: 3px double #7A2938 !important; }
-#workskin .do-warn { border-left: 6px double #9B2638 !important; }
+
 #workskin .do-note-title,
 #workskin .do-warn-title,
 #workskin .do-doc-title,
 #workskin .do-bank-title {
-  letter-spacing: .16em;
+  letter-spacing: .14em;
   text-transform: uppercase;
 }
 
-/* Chapter headings receive a restrained royal divider. */
-#workskin .do-chapter-orn {
-  color: #9B2638 !important;
-  letter-spacing: .42em;
-  text-shadow: 0 1px 0 #FFFFFF;
+#workskin .do-warn {
+  border-left: 6px double #9B2638;
 }
-#workskin .do-chapter-orn:before { content: "♛  "; color: #92969D; }
-#workskin .do-chapter-orn:after { content: "  ♛"; color: #92969D; }
 
-/* Aged vellum tone for letters and archival inserts, without sacrificing contrast. */
-#workskin .do-letter,
-#workskin .do-note,
-#workskin .do-endnotes,
 #workskin .do-dossier,
-#workskin .do-cert,
-#workskin .do-doc,
 #workskin .do-signature-sheet {
-  background-color: #F4F0E9 !important;
-  color: #29272A !important;
-}
-#workskin .do-letter p,
-#workskin .do-note p,
-#workskin .do-endnotes li,
-#workskin .do-dossier dd,
-#workskin .do-doc p,
-#workskin .do-cert p,
-#workskin .do-signature-sheet p { color: #29272A !important; }
-
-
-
-/* BURGUNDY VELVET + HIGH-CONTRAST NOTIFICATION FIX */
-#workskin {
-  background-color: #35101D !important;
-  background-image:
-    radial-gradient(ellipse at 18% 12%, rgba(153,54,78,.32) 0, rgba(91,24,43,.12) 34%, transparent 62%),
-    radial-gradient(ellipse at 82% 78%, rgba(126,35,59,.30) 0, rgba(55,13,29,.10) 42%, transparent 68%),
-    repeating-linear-gradient(96deg, rgba(255,220,225,.025) 0, rgba(255,220,225,.025) 1px, transparent 1px, transparent 4px),
-    repeating-linear-gradient(4deg, rgba(8,0,4,.09) 0, rgba(8,0,4,.09) 1px, transparent 1px, transparent 5px),
-    linear-gradient(135deg, #4B1729 0%, #32101D 48%, #571D32 100%) !important;
-  background-attachment: local;
-  box-shadow: inset 0 0 140px rgba(10,0,5,.58), inset 0 1px 0 rgba(231,190,199,.12) !important;
+  border-top: 3px double #7A2938;
 }
 
-/* Notification cards: no near-black text on near-black surfaces. */
-#workskin .do-bank.do-bank-dark {
-  background-color: #401624 !important;
-  background-image:
-    repeating-linear-gradient(115deg, rgba(255,255,255,.018) 0, rgba(255,255,255,.018) 1px, transparent 1px, transparent 5px),
-    linear-gradient(145deg, #552033 0%, #3B1422 58%, #2D101B 100%) !important;
-  color: #F8EEF0 !important;
-  border: 1px solid #C2AAB0 !important;
-  border-top: 4px solid #C7AEB5 !important;
-  outline: 1px solid rgba(201,170,180,.5) !important;
-  box-shadow: inset 0 0 0 4px rgba(201,170,180,.12), 0 8px 22px rgba(12,0,5,.42) !important;
+/* A dossier nested inside a document does not repeat the finial. */
+#workskin .do-doc .do-dossier:before,
+#workskin .do-doc .do-dossier:after {
+  content: none;
 }
-#workskin .do-bank.do-bank-dark p,
-#workskin .do-bank.do-bank-dark .do-bank-text,
-#workskin .do-bank.do-bank-dark .do-bank-title,
-#workskin .do-bank.do-bank-dark .do-bank-app,
-#workskin .do-bank.do-bank-dark .do-bank-bal {
-  color: #F8EEF0 !important;
-  opacity: 1 !important;
-  text-shadow: none !important;
+
+#workskin .do-bank-dark:before {
+  color: #E7CBD2;
 }
-#workskin .do-bank.do-bank-dark .do-bank-app {
-  border-bottom: 1px solid rgba(231,205,212,.48) !important;
-  color: #F2DDE3 !important;
+
+#workskin .do-bank-dark:after {
+  color: #E6A5B5;
 }
-#workskin .do-bank.do-bank-dark .do-bank-time { color: #D9C4CA !important; }
-#workskin .do-bank.do-bank-dark .do-bank-icon { background: #C9B6BC !important; }
-#workskin .do-bank.do-bank-dark .do-bank-title {
-  color: #FFF7F8 !important;
-  letter-spacing: .16em;
+
+/* ---------------------------------------------------------------------
+   12. DOCUMENT VARIANTS, DOSSIERS, REDACTION, RADIO LOG
+   --------------------------------------------------------------------- */
+#workskin .do-d-brief { border-top: 5px solid #63323A; }
+#workskin .do-d-casualty { border-top: 3px solid #9B2638; border-left: 4px solid #9B2638; }
+#workskin .do-d-chain { border-left: 4px double #8B8F97; }
+#workskin .do-d-corr { border-top: 5px double #9B2638; background: #E3E0D6; }
+#workskin .do-d-field { border-left: 5px solid #8B8F97; background: #E2DBC6; }
+#workskin .do-d-incident { border-top: 5px solid #9B2638; }
+#workskin .do-d-intel { border-top: 4px solid #8B8F97; }
+#workskin .do-d-interrog { border-top: 5px solid #63323A; }
+#workskin .do-d-inv { border-left: 5px solid #63323A; }
+#workskin .do-d-medical { border-top: 5px solid #8B8F97; border-left: 2px solid #8B8F97; }
+#workskin .do-d-personnel { border-left: 5px solid #8B8F97; }
+#workskin .do-d-service { border-left: 5px double #8B8F97; }
+
+#workskin .do-docmeta {
+  margin: 0 0 1.2em;
+  padding: .55em 0;
+  border-top: 1px solid #6B2432;
+  border-bottom: 1px solid #6B2432;
 }
-#workskin .do-bank.do-bank-dark .do-bank-amt,
-#workskin .do-bank.do-bank-dark .do-bank-dr { color: #FF9AAE !important; }
-#workskin .do-bank.do-bank-dark .do-bank-cr { color: #E8D1A9 !important; }
-#workskin .do-bank.do-bank-dark .do-bank-bal {
-  border-top: 1px solid rgba(205,151,166,.62) !important;
-  color: #E6D5DA !important;
+
+#workskin .do-docmeta span {
+  display: inline-block;
+  margin-right: 1.2em;
 }
-#workskin .do-bank.do-bank-dark:before { color: #E7CBD2 !important; text-shadow: 0 1px 2px #210812 !important; }
-#workskin .do-bank.do-bank-dark:after { color: #E6A5B5 !important; }
-#workskin .do-bank.do-bank-dark.do-bank-alert { border-top-color: #E18A9E !important; }
+
+#workskin .do-docmeta b {
+  margin-right: .4em;
+  color: #6B2432;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#workskin .do-ref {
+  display: block;
+  margin-bottom: .5em;
+  color: #6B2432;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#workskin .do-sect {
+  margin: 1.4em 0 .6em;
+  padding-bottom: .25em;
+  border-bottom: 1px solid #8B8F97;
+  color: #6B2432;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  font-weight: bold;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+#workskin .do-dossier {
+  margin: 1em 0;
+  padding: .8em 1em;
+  border: 1px solid #BDB4A0;
+  background: #F6F1E4;
+  color: #231F20;
+  overflow: hidden;
+}
+
+#workskin .do-dossier dt {
+  float: left;
+  clear: left;
+  width: 7em;
+  margin: 0 0 .45em;
+  color: #6B2432;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+#workskin .do-dossier dd {
+  margin: 0 0 .45em 7.4em;
+  color: #231F20;
+}
+
+#workskin .do-photo {
+  float: right;
+  width: 5.2em;
+  height: 6.2em;
+  margin: .2em 0 .8em 1em;
+  border: 1px solid #8B8F97;
+  background: #D9D3C3;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  line-height: 5.9em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#workskin .do-status {
+  display: inline-block;
+  margin: .1em .2em .1em 0;
+  padding: .12em .5em;
+  border: 1px solid #BDB4A0;
+  background: #E4DECF;
+  color: #6B2432;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+#workskin .do-status-open { border-color: #8B8F97; color: #4A3F42; }
+#workskin .do-status-hold { border-color: #9B2638; color: #8D2638; }
+#workskin .do-status-closed { background: #6B2432; border-color: #6B2432; color: #F6F1E4; }
+
+#workskin .do-redact-name {
+  display: inline-block;
+  padding: 0 .3em;
+  background: #571D28;
+  color: #571D28;
+}
+
+#workskin .do-redact-block {
+  display: block;
+  margin: .8em 0;
+  padding: .65em .8em;
+  background: #571D28;
+  color: #F6F1E4;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .85em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+#workskin .do-missing {
+  color: #8D2638;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#workskin .do-chainlist {
+  margin: .5em 0;
+  padding-left: 1.5em;
+}
+
+#workskin .do-chainlist li {
+  margin: 0 0 .45em;
+  padding-left: .25em;
+}
+
+#workskin .do-dist {
+  margin: 1.2em 0;
+  padding: .6em .8em;
+  border-top: 1px solid #BDB4A0;
+  border-bottom: 1px solid #BDB4A0;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .82em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+#workskin .do-dist b {
+  margin-right: .7em;
+  color: #6B2432;
+}
+
+#workskin .do-radio {
+  margin: 1.5em 0;
+  padding: 1em 1.2em;
+  border: 1px solid #6E727A;
+  border-left: 5px solid #9B2638;
+  background: #17171A;
+  color: #E4DECF;
+  font-family: Consolas,"Lucida Console","Courier New",Courier,monospace;
+  font-size: .9em;
+  line-height: 1.65;
+  text-indent: 0;
+}
+
+#workskin .do-radio p {
+  margin: 0 0 .5em;
+  color: #E4DECF;
+}
+
+#workskin .do-ts {
+  display: inline-block;
+  margin-right: .8em;
+  color: #BFC3C9;
+}
+
+#workskin .do-cs {
+  display: inline-block;
+  min-width: 5em;
+  margin-right: .6em;
+  color: #D6D8DC;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------------------
+   13. CLASSIFICATION LABELS AND STAMPS
+   --------------------------------------------------------------------- */
+#workskin .do-class {
+  display: block;
+  margin: 0 0 1.2em;
+  padding: .25em .8em;
+  background: #63323A;
+  color: #FBF8F0;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .82em;
+  font-weight: bold;
+  letter-spacing: .24em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+#workskin .do-class-c { background: #5C6068; }
+#workskin .do-class-dc { background: #BFC3C9; color: #17171A; }
+#workskin .do-class-fouo { background: #9B2638; }
+#workskin .do-class-rs { background: #9B2638; }
+#workskin .do-class-s { background: #63323A; }
+#workskin .do-class-ts { background: #571D28; border: 1px solid #9B2638; }
+
+#workskin .do-stamp-c { background: #5C6068; border-color: #5C6068; }
+#workskin .do-stamp-dc { background: #BFC3C9; border-color: #BFC3C9; color: #17171A; }
+#workskin .do-stamp-fouo { background: #9B2638; border-color: #9B2638; }
+#workskin .do-stamp-r { background: transparent; border-color: #8D2638; color: #8D2638; }
+#workskin .do-stamp-rs { background: transparent; border-color: #8D2638; color: #8D2638; }
+#workskin .do-stamp-s { background: #63323A; border-color: #63323A; }
+#workskin .do-stamp-ts { background: #571D28; border-color: #9B2638; }
+#workskin .do-stamp-y { background: #BFC3C9; border-color: #BFC3C9; color: #17171A; }
+
+/* ---------------------------------------------------------------------
+   14. SIGNATURES
+   --------------------------------------------------------------------- */
+#workskin .do-sign {
+  display: inline-block;
+  margin: .2em .4em .5em 0;
+  font-family: "Brush Script MT","Segoe Script","Lucida Handwriting",cursive;
+  font-size: 1.65em;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+#workskin .do-sign-blue { color: #873044; }
+#workskin .do-sign-red { color: #9B2638; }
+
+#workskin .do-signature {
+  margin: 1em 0;
+  padding: .8em 1em;
+  border: 1px solid #BDB4A0;
+  background: #FBF8F0;
+  color: #231F20;
+}
+
+#workskin .do-signature-blue { border-left: 4px solid #873044; }
+#workskin .do-signature-red { border-left: 4px solid #9B2638; }
+
+#workskin .do-signature-line {
+  display: block;
+  max-width: 18em;
+  margin-top: .5em;
+  padding-top: .35em;
+  border-top: 1px solid #8B8F97;
+  color: #6B2432;
+  font-size: .9em;
+}
+
+#workskin .do-signature-line small {
+  display: block;
+  color: #4A3F42;
+  font-size: .85em;
+}
+
+#workskin .do-signature-entry {
+  display: inline-block;
+  width: 44%;
+  min-width: 10em;
+  margin: 1em 3% .5em 0;
+  vertical-align: top;
+}
+
+#workskin .do-signature-name {
+  display: block;
+  min-height: 1.8em;
+  color: #231F20;
+  font-style: italic;
+}
+
+#workskin .do-signature-caption {
+  display: block;
+  padding-top: .3em;
+  border-top: 1px solid #8B8F97;
+  color: #4A3F42;
+  font-family: Arial,Helvetica,sans-serif;
+  font-size: .78em;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+#workskin .do-signature-sheet {
+  margin: 1.5em 0;
+  padding: 1.4em;
+  border: 3px double #8B8F97;
+  border-top: 3px double #7A2938;
+  background: #EBE3D0;
+  color: #231F20;
+  text-align: center;
+}
+
+#workskin .do-signature-sheet .do-doc-title {
+  display: block;
+  margin-bottom: 1em;
+}
+
+#workskin .do-sigline {
+  display: inline-block;
+  min-width: 12em;
+  max-width: 100%;
+  margin: 1.8em 1.5em 0 0;
+  padding-top: .3em;
+  border-top: 1px solid #231F20;
+  font-size: .92em;
+  vertical-align: top;
+}
+
+/* ---------------------------------------------------------------------
+   15. NARROW SCREENS (phones)
+   --------------------------------------------------------------------- */
+@media screen and (max-width: 600px) {
+  #workskin {
+    padding: .8em .4em .6em;
+  }
+  #workskin .preface,
+  #workskin #chapters,
+  #workskin .afterword {
+    padding: 1.6em 1.1em;
+    margin-bottom: .9em;
+  }
+  #workskin #chapters .preface,
+  #workskin #chapters .afterword {
+    padding: 0;
+    margin-bottom: 1.2em;
+  }
+  #workskin .preface .title,
+  #workskin .do-title {
+    font-size: 1.7em;
+  }
+  #workskin #chapters .preface .title {
+    font-size: 1.35em;
+  }
+  #workskin .do-chapter-title {
+    font-size: 1.35em;
+  }
+  #workskin .do-meta dt {
+    float: none;
+    width: auto;
+  }
+  #workskin .do-meta dd {
+    margin-left: 0;
+  }
+  #workskin .do-k {
+    float: none;
+    width: auto;
+  }
+  #workskin .do-v,
+  #workskin .do-email-subject {
+    margin-left: 0;
+  }
+  #workskin .do-msg {
+    max-width: 92%;
+  }
+  #workskin .do-pull {
+    margin: 1.6em 0;
+    font-size: 1.3em;
+  }
+  #workskin .do-letter,
+  #workskin .do-doc,
+  #workskin .do-cert {
+    padding: 1.3em 1.1em;
+  }
+  #workskin .do-thought {
+    padding: 0 .8em;
+  }
+  #workskin .do-dropcap {
+    font-size: 3.4em;
+  }
+  #workskin .do-poem {
+    margin: 2em 0;
+  }
+  #workskin .do-banner-name {
+    font-size: 1.15em;
+    letter-spacing: .05em;
+  }
+  #workskin .do-dossier dt {
+    float: none;
+    width: auto;
+    margin-bottom: .1em;
+  }
+  #workskin .do-dossier dd {
+    margin-left: 0;
+    margin-bottom: .7em;
+  }
+  #workskin .do-photo {
+    width: 4.2em;
+    height: 5em;
+    line-height: 5em;
+  }
+  #workskin .do-signature-entry {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+  #workskin .do-brand-ref {
+    float: none;
+    display: block;
+    margin-left: 0;
+  }
+}
